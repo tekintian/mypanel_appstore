@@ -1,0 +1,42 @@
+scripts:
+  sh:
+    - key: install-supervisor
+      sort: 10
+      groups: ""
+      interactive: false
+      name:
+        en: Install Supervisor
+        zh: 安装 Supervisor
+      description:
+        en: Install Supervisor process manager for the current platform
+        zh: 为当前平台安装 Supervisor 进程守护服务
+    - key: install-clamav
+      sort: 20
+      groups: ""
+      interactive: false
+      name:
+        en: Install ClamAV
+        zh: 安装 ClamAV
+      description:
+        en: Install ClamAV antivirus engine and update virus database
+        zh: 安装 ClamAV 病毒扫描引擎并更新病毒库
+    - key: install-pureftpd
+      sort: 30
+      groups: ""
+      interactive: false
+      name:
+        en: Install Pure-FTPd
+        zh: 安装 Pure-FTPd
+      description:
+        en: Install Pure-FTPd server with the tools needed by the FTP toolbox
+        zh: 安装 Pure-FTPd 服务及 FTP 工具箱所需系统工具
+    - key: install-fail2ban
+      sort: 40
+      groups: ""
+      interactive: false
+      name:
+        en: Install Fail2ban
+        zh: 安装 Fail2ban
+      description:
+        en: Install Fail2ban intrusion prevention service
+        zh: 安装 Fail2ban 防暴力破解入侵防护服务

@@ -1,0 +1,116 @@
+additionalProperties:
+  formFields:
+    - default: mysql
+      envKey: PANEL_DB_TYPE
+      labelEn: Database Service
+      labelZh: 数据库服务
+      label:
+        en: Database Service
+        zh: 数据库服务
+      required: true
+      type: apps
+      child:
+        default: ""
+        envKey: PANEL_DB_HOST
+        required: true
+        type: service
+      values:
+        - label: MySQL
+          value: mysql
+        - label: PostgreSQL
+          value: postgresql
+    - default: de
+      envKey: PANEL_DB_NAME
+      labelEn: Database
+      labelZh: 数据库
+      label:
+        en: Database
+        zh: 数据库
+      random: true
+      required: true
+      rule: paramCommon
+      type: text
+    - default: de
+      envKey: PANEL_DB_USER
+      labelEn: Database User
+      labelZh: 数据库用户
+      label:
+        en: Database User
+        zh: 数据库用户
+      random: true
+      required: true
+      rule: paramCommon
+      type: text
+    - default: de
+      envKey: PANEL_DB_USER_PASSWORD
+      labelEn: Database Password
+      labelZh: 数据库密码
+      label:
+        en: Database Password
+        zh: 数据库密码
+      random: true
+      required: true
+      type: password
+    - default: imap.sina.com
+      edit: true
+      envKey: IMAP_SERVER
+      labelEn: IMAP Server
+      labelZh: IMAP 服务器
+      label:
+        en: IMAP Server
+        zh: IMAP 服务器
+      required: true
+      type: text
+    - default: 143
+      edit: true
+      envKey: IMAP_SERVER_PORT
+      labelEn: IMAP Port
+      labelZh: IMAP 端口
+      label:
+        en: IMAP Port
+        zh: IMAP 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: smtp.sina.com
+      edit: true
+      envKey: SMTP_SERVER
+      labelEn: SMTP Server
+      labelZh: SMTP 服务器
+      label:
+        en: SMTP Server
+        zh: SMTP 服务器
+      required: true
+      type: text
+    - default: 587
+      edit: true
+      envKey: SMTP_SERVER_PORT
+      labelEn: SMTP Port
+      labelZh: SMTP 端口
+      label:
+        en: SMTP Port
+        zh: SMTP 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: 8080
+      envKey: PANEL_APP_PORT_HTTP
+      edit: true
+      labelEn: Port
+      labelZh: 端口
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: "5M"
+      edit: true
+      envKey: UPLOAD_MAX_FILESIZE
+      labelEn: File Upload Size Limit
+      labelZh: 文件上传大小限制
+      label:
+        en: File Upload Size Limit
+        zh: 文件上传大小限制
+      required: true
+      type: text

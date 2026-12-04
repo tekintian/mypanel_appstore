@@ -1,0 +1,26 @@
+name: GreatSQL
+tags:
+    - 数据库
+title: 可作为 MySQL 或 Percona Server for MySQL 的理想可选替换
+description: 可作为 MySQL 或 Percona Server for MySQL 的理想可选替换
+additionalProperties:
+    key: greatsql
+    name: GreatSQL
+    tags:
+        - Database
+    shortDescZh: 可作为 MySQL 或 Percona Server for MySQL 的理想可选替换
+    shortDescEn: GreatSQL is a MySQL branch originated from GreatDB
+    description:
+        en: GreatSQL is a MySQL branch originated from GreatDB
+        zh: 可作为 MySQL 或 Percona Server for MySQL 的理想可选替换
+    type: runtime
+    crossVersionUpdate: false
+    limit: 0
+    recommend: 0
+    batchInstallSupport: true
+    website: https://greatsql.cn/
+    github: https://github.com/GreatSQL/GreatSQL
+    document: https://greatsql.cn/docs/
+    architectures:
+      - amd64
+      - arm64

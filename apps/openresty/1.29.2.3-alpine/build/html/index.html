@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+<title>Welcome to MyPanel OpenResty!</title>
+<link rel="shortcut icon" href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDAgNTAwIiB4bWxuczpieD0iaHR0cHM6Ly9ib3h5LXN2Zy5jb20iIHdpZHRoPSI1MDBweCIgaGVpZ2h0PSI1MDBweCI+PGRlZnMvPjxjbGlwUGF0aCBpZD0iU1ZHSURfMl8iPjxwYXRoIGQ9Ik0xMTcuNSAzMS4zSDQuN1YyLjJoMTEyLjgiIHN0eWxlPSJvdmVyZmxvdzogdmlzaWJsZTsiLz48L2NsaXBQYXRoPjxnIHN0eWxlPSJjbGlwLXBhdGg6IHVybCgmcXVvdDsjU1ZHSURfMl8mcXVvdDspOyIgdHJhbnNmb3JtPSJtYXRyaXgoMTQuNTk1NDQ4LCAwLCAwLCAxNC41OTU0NDgsIC0xMy41MDg3NjIsIDYuMTY3NDQpIj48cGF0aCBkPSJtMTYuOSAyNS40LTcuNC00di05LjNsLTIuOS0xLjZWMjNsNy40IDR6TTI2LjYgMjEuNCAxOC4xIDI2bC0yLjkgMS42IDIuOSAxLjZMMjkuNSAyM3pNMTguMSA3LjQgMjEgNS44bC0yLjktMS42LTExLjQgNi4zIDIuOSAxLjZ6IiBjbGFzcz0ic3QxIiBzdHlsZT0iZmlsbDogcmdiKDQyLCAxMzgsIDI1NSk7Ii8+PHBhdGggZD0ibTIyLjEgNi41LTIuOSAxLjYgNy40IDR2OS4zbDIuOSAxLjZWMTAuNXoiIGNsYXNzPSJzdDEiIHN0eWxlPSJmaWxsOiByZ2IoNDIsIDEzOCwgMjU1KTsiLz48cGF0aCBkPSJtMTguMSAyLjcgMTIuOSA3djE0bC0xMi45IDctMTIuOS03di0xNHptMC0uNEw0LjggOS41VjI0TDE4IDMxLjIgMzEuMyAyNFY5LjV6IiBzdHlsZT0ib3BhY2l0eTouNjtmaWxsOiNmZWMzMzA7Ii8+PC9nPjxwYXRoIGQ9Ik0gMjM2LjA3NyAyMzYuNzc2IEMgMjM2LjA3NyAyMjMuNjQzIDIyNS44NiAyMTEuOTY0IDIxMS4yNjYgMjExLjk2NCBMIDE3NC43NzYgMjExLjk2NCBDIDE2OC45MzkgMjExLjk2NCAxNjMuMTAxIDIwNi4xMjUgMTYzLjEwMSAyMDAuMjkgQyAxNjMuMTAxIDE5NS45MDkgMTY3LjQ3OCAxODQuMjMzIDE3Ny42OTUgMTg0LjIzMyBMIDMyMC43MzEgMTg0LjIzMyBDIDMyMC43MzEgMTg0LjIzMyAzMjguMDI5IDE4OC42MTEgMzMyLjQwNyAxOTEuNTMxIEwgMzMyLjQwNyAyMDAuMjkgQyAzMzIuNDA3IDIwNi4xMjUgMzI2LjU3MSAyMTEuOTY0IDMyMC43MzEgMjExLjk2NCBMIDI5NS45MiAyMTEuOTY0IEMgMjc1LjQ4NiAyMTEuOTY0IDI1OS40MzEgMjI4LjAyIDI1OS40MzEgMjQ4LjQ1NSBMIDI1OS40MzEgMzMzLjEwNSBDIDI1OS40MzEgMzM4Ljk0NSAyNTMuNTkxIDM0NC43ODQgMjQ3Ljc1NSAzNDQuNzg0IEMgMjQxLjkxNiAzNDQuNzg0IDIzNi4wNzcgMzM4Ljk0NSAyMzYuMDc3IDMzMy4xMDUgTCAyMzYuMDc3IDIzNi43NzYgWiIgc3R5bGU9ImZpbGw6IHJnYigyNTQsIDE5NSwgNDgpOyBzdHJva2Utd2lkdGg6IDE7Ii8+PC9zdmc+" />
+<style>
+  body, html {
+    height: 80%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .content {
+    width: 300px;
+    height: 80px;
+    background-image: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyBkYXRhLXYtY2MzNTcyYTE9IiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBpZD0iYWMxNjhjYzctMmI3NC00OWQ1LWE4NzAtZjdhZWI3Y2YxYjAxIiB4PSIwIiB5PSIwIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAxMjAgMzMiIHhtbG5zOmJ4PSJodHRwczovL2JveHktc3ZnLmNvbSI+CiAgPHN0eWxlPi5zdDF7ZmlsbDojMmE4YWZmfTwvc3R5bGU+CiAgPGRlZnM+CiAgICA8cGF0aCBpZD0iU1ZHSURfMV8iIGQ9Ik0xMTcuNSAzMS4zSDQuN1YyLjJoMTEyLjgiLz4KICAgIDxieDpleHBvcnQ+CiAgICAgIDxieDpmaWxlIGZvcm1hdD0icG5nIiBwYXRoPSJsb2dvLnBuZyIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIzMyIvPgogICAgICA8Yng6ZmlsZSBmb3JtYXQ9ImdpZiIgcGF0aD0ibG9nby5naWYiIHdpZHRoPSIxMjAiIGhlaWdodD0iMzMiLz4KICAgICAgPGJ4OmZpbGUgZm9ybWF0PSJzdmciIHBhdGg9ImxvZ28uc3ZnIiBub3JtYWxpemF0aW9uPSJ7JnF1b3Q7Y29udmVydFRleHRzVG9QYXRocyZxdW90Ozp0cnVlLCZxdW90O2VtYmVkRXh0ZXJuYWxGb250cyZxdW90Ozp0cnVlLCZxdW90O3JlbW92ZUJveHlTVkdNZXRhZGF0YSZxdW90Ozp0cnVlLCZxdW90O3JlbW92ZUZvcmVpZ25NZXRhZGF0YSZxdW90Ozp0cnVlfSIvPgogICAgICA8Yng6ZmlsZSBmb3JtYXQ9InBuZyIgcGF0aD0ibG9nby1iaWcucG5nIiBkcGk9IjE5OCIgd2lkdGg9IjU4NCIgaGVpZ2h0PSIxNjAiLz4KICAgIDwvYng6ZXhwb3J0PgogIDwvZGVmcz4KICA8Y2xpcFBhdGggaWQ9IlNWR0lEXzJfIj4KICAgIDxwYXRoIGQ9Ik0xMTcuNSAzMS4zSDQuN1YyLjJoMTEyLjgiIHN0eWxlPSJvdmVyZmxvdzogdmlzaWJsZTsiLz4KICA8L2NsaXBQYXRoPgogIDxnIHN0eWxlPSJjbGlwLXBhdGg6dXJsKCNTVkdJRF8yXyk7Ij4KICAgIDxwYXRoIGQ9Im0xNi45IDI1LjQtNy40LTR2LTkuM2wtMi45LTEuNlYyM2w3LjQgNHpNMjYuNiAyMS40IDE4LjEgMjZsLTIuOSAxLjYgMi45IDEuNkwyOS41IDIzek0xOC4xIDcuNCAyMSA1LjhsLTIuOS0xLjYtMTEuNCA2LjMgMi45IDEuNnoiIGNsYXNzPSJzdDEiLz4KICAgIDxwYXRoIGQ9Im0yMi4xIDYuNS0yLjkgMS42IDcuNCA0djkuM2wyLjkgMS42VjEwLjV6IiBjbGFzcz0ic3QxIi8+CiAgICA8cGF0aCBkPSJtMTguMSAyLjcgMTIuOSA3djE0bC0xMi45IDctMTIuOS03di0xNHptMC0uNEw0LjggOS41VjI0TDE4IDMxLjIgMzEuMyAyNFY5LjV6IiBzdHlsZT0ib3BhY2l0eTouNjtmaWxsOiNmZWMzMzA7Ii8+CiAgPC9nPgogIDxwYXRoIGQ9Ik0xNy4xIDE1LjhjMC0uOS0uNy0xLjctMS43LTEuN2gtMi41Yy0uNCAwLS44LS40LS44LS44IDAtLjMuMy0xLjEgMS0xLjFoOS44cy41LjMuOC41di42YzAgLjQtLjQuOC0uOC44aC0xLjdjLTEuNCAwLTIuNSAxLjEtMi41IDIuNXY1LjhjMCAuNC0uNC44LS44LjhzLS44LS40LS44LS44eiIgc3R5bGU9ImZpbGw6I2ZlYzMzMDsiLz4KICA8cGF0aCBkPSJNNDguOCAyNC42aC0yLjJWMTFsLTQuMyA5LjJINDFMMzYuNyAxMXYxMy42aC0yLjFWOC45aDNsNC4xIDguOCA0LTguOGgzek02MS43IDEyLjhsLTYuNiAxNi4xaC0yLjJMNTUgMjRsLTQuNS0xMS4yaDIuMmwzLjQgOC43IDMuNC04Ljd6TTczLjggMTMuNmMwIC43LS4xIDEuMy0uNCAxLjktLjIuNi0uNiAxLjEtMS4xIDEuNS0uNi41LTEuMyAxLTIgMS4yLS45LjMtMS45LjQtMi45LjRoLTEuOXY1LjloLTIuMlY4LjloNC4xYy44IDAgMS43LjEgMi41LjIuNi4xIDEuMy40IDEuOC44LjYuNCAxLjEuOSAxLjQgMS41LjYuNy44IDEuNC43IDIuMm0tMi4yLjFjMC0uNS0uMS0xLS4zLTEuNHMtLjUtLjgtLjktMS0uOC0uNC0xLjItLjVjLS42LS4xLTEuMS0uMS0xLjctLjFoLTEuOFYxN2gxLjVjLjcgMCAxLjQgMCAyLjItLjIuNS0uMSAxLS40IDEuNC0uNy4zLS4zLjUtLjYuNy0xIDAtLjUuMS0xIC4xLTEuNE04Mi4yIDIzLjNsLS43LjVjLS4zLjItLjUuNC0uOC41LS44LjQtMS42LjYtMi41LjYtLjUgMC0xLS4xLTEuNC0uMy0uOS0uNC0xLjYtMS4xLTItMi0uNS0xLjItLjQtMi41LjItMy42LjQtLjYgMS0xLjEgMS43LTEuNC44LS4zIDEuNi0uNSAyLjUtLjZzMi0uMiAzLjEtLjN2LS40YzAtLjQtLjEtLjgtLjItMS4xcy0uNC0uNS0uNi0uN2MtLjMtLjItLjYtLjMtMS0uMy0uNC0uMS0uOC0uMS0xLjItLjEtLjYgMC0xLjEuMS0xLjcuMi0uNy4xLTEuNC4zLTIgLjZ2LTJjLjQtLjEuOS0uMiAxLjctLjQuNy0uMSAxLjQtLjIgMi4xLS4yczEuNC4xIDIuMS4yYy42LjEgMS4xLjQgMS42LjcuNC4zLjguNyAxIDEuMi4yLjYuNCAxLjIuMyAxLjl2OC4xaC0yLjF2LTEuMXptMC0xLjZ2LTMuM2wtMS45LjJxLS45IDAtMS44LjNjLS41LjEtMSAuNC0xLjQuNy0uNC40LS42LjktLjUgMS40cTAgLjkuNiAxLjVjLjUuNCAxLjEuNiAxLjguNS42IDAgMS4yLS4xIDEuOC0uNC40LS4yLjktLjUgMS40LS45TTk2LjkgMjQuNmgtMi4xdi02LjdjMC0uNSAwLTEtLjEtMS41IDAtLjQtLjEtLjgtLjMtMS4xcy0uNC0uNS0uNy0uN2MtLjQtLjItLjgtLjItMS4yLS4yLS42IDAtMS4xLjEtMS42LjQtLjYuMy0xLjEuNi0xLjYgMXY4LjhoLTIuMVYxMi44aDIuMXYxLjNxLjktLjc1IDEuOC0xLjJjLjYtLjMgMS4zLS40IDEuOS0uNCAxLjEtLjEgMi4xLjQgMi45IDEuMS43LjkgMS4xIDIuMSAxIDMuM3pNMTA1LjIgMjQuOWMtMS43LjEtMy4zLS41LTQuNi0xLjYtMS4xLTEuMi0xLjctMi45LTEuNi00LjUtLjEtMS43LjUtMy4zIDEuNi00LjYgMS4xLTEuMSAyLjYtMS44IDQuMS0xLjcuNyAwIDEuNC4xIDIgLjNzMS4xLjYgMS41IDFjLjUuNS44IDEgMSAxLjYuMy44LjQgMS42LjQgMi40djEuMUgxMDFjLS4xIDEuMS4zIDIuMyAxLjEgMy4xczEuOSAxLjIgMyAxLjFjLjUgMCAuOSAwIDEuMy0uMXMuOC0uMiAxLjItLjRjLjMtLjEuNi0uMy45LS41LjItLjEuNC0uMy42LS40aC4xdjIuMmwtLjkuM2MtLjMuMS0uNy4yLTEgLjMtLjQuMS0uOC4yLTEuMS4yLS4yLjEtLjYuMS0xIC4ybTIuNC03LjVjMC0uNS0uMS0uOS0uMi0xLjQtLjEtLjQtLjMtLjctLjUtMXMtLjYtLjUtLjktLjdjLS45LS4zLTEuOS0uMy0yLjggMC0uNC4yLS44LjQtMS4xLjdzLS41LjYtLjcgMS0uMy45LS4zIDEuM3pNMTEzLjkgMjQuNmgtMi4xVjguMWgyLjF6IiBjbGFzcz0ic3QxIi8+Cjwvc3ZnPg==);
+    position: relative;
+    border-radius: 50px 50px 0 0;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+
+  .text {
+      bottom: 0;
+      width: 100%;
+      text-align: center;
+      font-size: 18px;
+  }
+
+  .footer {
+    position: absolute;
+    bottom: 10px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: rgba(0, 0, 0, 0.3);
+    text-align: center;
+  }
+
+  .version {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 12px;
+    color: rgba(0, 0, 0, 0.4);
+    font-family: 'Courier New', monospace;
+  }
+
+  .version-info {
+    cursor: help;
+    transition: color 0.3s ease;
+  }
+
+  .version-info:hover {
+    color: rgba(0, 0, 0, 0.7);
+  }
+
+  .panel {
+    color: #005eeb;
+  }
+
+  .link {
+    text-decoration: none;
+  }
+</style>
+</head>
+<body>
+
+<div class="content"></div>
+ <h1>Welcome to <span id="version-display" title="Click for detailed version info">OpenResty 1.29.2.3</span>!</h1>
+
+ <div class="text"> <p>If you see this page, the OpenResty web platform is successfully installed and
+    working. Further configuration is required.</p>
+  <p>For OpenResty documentation and support, please refer to <a href="https://openresty.org/" target="_blank">openresty.org</a> site.</p>
+  <p>Commercial support is available at <a href="https://ai.tekin.cn/" target="_blank">ai.tekin.cn</a>.</p>
+</div>
+
+<div class="footer">
+  <a class="link" href="https://ai.tekin.cn" target="_blank"><span class="panel">MyPanel</span></a>
+</div>
+
+<script>
+// Fetch and display version information
+document.addEventListener('DOMContentLoaded', function() {
+  const versionDisplay = document.getElementById('version-display');
+
+  // Fetch version info from API
+  fetch('/nginx_version')
+    .then(response => response.json())
+    .then(data => {
+      // Update display with OpenResty version
+      if (data.openresty_version) {
+        versionDisplay.textContent = 'OpenResty ' + data.openresty_version;
+      }
+
+      // Add click handler to show detailed info
+      versionDisplay.addEventListener('click', function() {
+        const details = [
+          'OpenResty: ' + (data.openresty_version || 'N/A'),
+          'Nginx: ' + (data.nginx_version || 'N/A'),
+          'Lua Module: ' + (data.lua_nginx_module_version || 'N/A'),
+          'LuaJIT: ' + (data.luajit_version || 'N/A')
+        ].join('\n');
+
+        alert('Version Information:\n\n' + details);
+      });
+    })
+    .catch(error => {
+      console.log('[Version Info] Could not fetch version:', error);
+      // Fallback to static version
+      versionDisplay.textContent = 'OpenResty 1.29.2.3';
+    });
+});
+</script>
+
+</body>
+</html>
+

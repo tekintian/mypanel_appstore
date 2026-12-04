@@ -1,0 +1,27 @@
+name: ezBookkeeping
+tags:
+  - 实用工具
+title: 轻量级、自托管的个人财务应用
+description: 轻量级、自托管的个人财务应用
+additionalProperties:
+  key: ezbookkeeping
+  name: ezBookkeeping
+  tags:
+    - Tool
+  type: website
+  shortDescZh: 轻量级、自托管的个人财务应用
+  shortDescEn: A lightweight, self-hosted personal finance app
+  description:
+    en: A lightweight, self-hosted personal finance app
+    zh: 轻量级、自托管的个人财务应用
+  crossVersionUpdate: true
+  limit: 0
+  batchInstallSupport: true
+  website: https://ezbookkeeping.mayswind.net/
+  github: https://github.com/mayswind/ezbookkeeping
+  document: https://ezbookkeeping.mayswind.net/
+  architectures:
+    - amd64
+    - arm64
+    - armv7
+  

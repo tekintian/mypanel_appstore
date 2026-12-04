@@ -1,0 +1,27 @@
+name: Beszel
+tags:
+    - 实用工具
+title: 轻量易用的服务器监控
+description: 轻量易用的服务器监控
+additionalProperties:
+    key: beszel
+    name: Beszel
+    tags:
+        - Tool
+    shortDescZh: 轻量易用的服务器监控
+    shortDescEn: Simple, lightweight server monitoring
+    description:
+        en: Simple, lightweight server monitoring
+        zh: 轻量易用的服务器监控
+    type: website
+    crossVersionUpdate: true
+    limit: 0
+    recommend: 0
+    batchInstallSupport: true
+    website: https://beszel.dev/
+    github: https://github.com/henrygd/beszel
+    document: https://beszel.dev/guide/what-is-beszel
+    architectures:
+      - amd64
+      - arm64
+      - arm/v7

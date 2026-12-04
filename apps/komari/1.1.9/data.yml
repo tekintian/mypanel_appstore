@@ -1,0 +1,34 @@
+additionalProperties:
+  formFields:
+    - default: 25774
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: WebUI Port
+      labelZh: 网页端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: WebUI Port
+        zh: WebUI 端口
+    - default: admin
+      edit: true
+      envKey: ADMIN_USERNAME
+      labelEn: Admin user
+      labelZh: 管理员用户名
+      label:
+        en: Admin user
+        zh: 管理员用户名
+      required: true
+      type: text
+    - default: password
+      edit: true
+      envKey: ADMIN_PASSWORD
+      labelEn: Admin Password
+      labelZh: 管理员密码
+      label:
+        en: Admin Password
+        zh: 管理员密码
+      random: true
+      required: true
+      type: password

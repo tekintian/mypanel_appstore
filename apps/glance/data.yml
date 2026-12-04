@@ -1,0 +1,26 @@
+name: Glance
+tags:
+  - DevOps
+title: 一个将所有您的源订阅集中在一个地方的托管仪表板
+description: 一个将所有您的源订阅集中在一个地方的托管仪表板
+additionalProperties:
+  key: glance
+  name: Glance
+  tags:
+    - Tool
+  shortDescEn: A self-hosted dashboard that puts all your feeds in one place
+  shortDescZh: 一个将所有您的源订阅集中在一个地方的托管仪表板
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  document: https://github.com/glanceapp/glance
+  github: https://github.com/glanceapp/glance
+  batchInstallSupport: true
+  website: https://github.com/glanceapp/glance
+  description:
+    en: A self-hosted dashboard that puts all your feeds in one place
+    zh: 一个将所有源集中在一个地方的自托管仪表板
+  architectures:
+    - amd64
+    - arm64
+    - arm/v7

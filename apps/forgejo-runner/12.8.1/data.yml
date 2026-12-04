@@ -1,0 +1,56 @@
+additionalProperties:
+  formFields:
+    - default: dood
+      edit: true
+      envKey: DOCKER_MODE
+      labelZh: Docker 守护进程运行模式
+      labelEn: Docker daemon run mode
+      label:
+        zh: Docker 守护进程运行模式
+        en: Docker daemon run mode
+      required: false
+      type: select
+      values:
+        - label: Docker outside of Docker
+          value: dood
+        - label: Docker in Docker
+          value: dind
+    - default: http://1.2.3.4:3000
+      edit: true
+      envKey: FORGEJO_INSTANCE_URL
+      labelEn: Forgejo Instance
+      labelZh: Forgejo 实例
+      required: true
+      rule: paramExtUrl
+      type: text
+      label:
+        en: Forgejo Instance
+        zh: Forgejo 实例
+    - default: ''
+      edit: true
+      envKey: RUNNER_REGISTRATION_TOKEN
+      labelEn: Registration Token
+      labelZh: 注册令牌
+      required: true
+      type: text
+      label:
+        en: Registration Token
+        zh: 注册令牌
+    - default: ''
+      edit: true
+      envKey: RUNNER_NAME
+      labelEn: Runner Name
+      labelZh: 运行器名称
+      type: text
+      label:
+        en: Runner Name
+        zh: 运行器名称
+    - default: ''
+      edit: true
+      envKey: RUNNER_LABELS
+      labelEn: Runner Labels
+      labelZh: 运行器标签
+      type: text
+      label:
+        en: Runner Labels
+        zh: 运行器标签

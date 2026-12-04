@@ -1,0 +1,44 @@
+additionalProperties:
+  formFields:
+    - default: redis
+      envKey: PANEL_REDIS_ROOT_PASSWORD
+      labelEn: Database Password
+      labelZh: 数据库密码
+      label:
+        en: Database Password
+        zh: 数据库密码
+      random: true
+      required: true
+      type: password
+    - default: 6379
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: 端口
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: ''
+      envKey: MASTER_HOST
+      required: true
+      type: text
+      label:
+        en: Master Host
+        zh: 主节点 IP
+    - default: 6379
+      envKey: MASTER_PORT
+      required: true
+      type: text
+      label:
+        en: Master Port
+        zh: 主节点端口
+    - default: ''
+      envKey: MASTER_ROOT_PASSWORD
+      disabled: true
+      required: true
+      type: text
+      label:
+        en: Master Root Password
+        zh: 主节点 Root 密码

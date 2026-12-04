@@ -1,0 +1,13 @@
+additionalProperties:
+  formFields:
+    - default: 8080
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: WebUI Port
+      labelZh: 网页端口
+      label:
+        en: Web Port
+        zh: HTTP 端口
+      required: true
+      rule: paramPort
+      type: number

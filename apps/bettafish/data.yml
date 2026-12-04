@@ -1,0 +1,24 @@
+name: BettaFish
+tags:
+    - AI
+title: 人人可用的多 Agent 舆情分析助手
+description: 人人可用的多 Agent 舆情分析助手
+additionalProperties:
+  key: bettafish
+  name: BettaFish
+  tags:
+    - AI
+  shortDescZh: 人人可用的多 Agent 舆情分析助手
+  shortDescEn: A multi-agent public opinion analysis assistant for everyone
+  description:
+    en: A multi-agent public opinion analysis assistant for everyone
+    zh: 人人可用的多 Agent 舆情分析助手
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  website: https://github.com/666ghj/BettaFish
+  github: https://github.com/666ghj/BettaFish
+  document: https://github.com/666ghj/BettaFish
+  architectures:
+    - amd64
+    - arm64

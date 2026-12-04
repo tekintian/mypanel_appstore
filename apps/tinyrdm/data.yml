@@ -1,0 +1,26 @@
+name: Tiny RDM
+tags:
+    - 开发工具
+title: 一个现代化轻量级的跨平台 Redis 客户端
+description: 一个现代化轻量级的跨平台 Redis 客户端
+additionalProperties:
+    key: tinyrdm
+    name: Tiny RDM
+    tags:
+        - DevTool
+    shortDescZh: 一个现代化轻量级的跨平台 Redis 客户端
+    shortDescEn: A modern, lightweight, cross-platform Redis client
+    description:
+        en: A modern, lightweight, cross-platform Redis client
+        zh: 一个现代化轻量级的跨平台 Redis 客户端
+    type: website
+    crossVersionUpdate: true
+    limit: 1
+    recommend: 0
+    batchInstallSupport: true
+    website: https://www.tinyrdm.com
+    github: https://github.com/tiny-craft/tiny-rdm
+    document: https://www.tinyrdm.com/guide/
+    architectures:
+      - amd64
+      - arm64

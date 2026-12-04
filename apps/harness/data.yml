@@ -1,0 +1,23 @@
+name: Harness
+tags:
+  - DevOps
+title: 一个集成源代码管理的端到端开发者平台
+description: 一个集成源代码管理的端到端开发者平台
+additionalProperties:
+  key: harness
+  name: Harness
+  type: tool
+  tags:
+    - DevOps
+  shortDescZh: 一个集成源代码管理的端到端开发者平台
+  shortDescEn: An end-to-end developer platform with Source Control Management
+  description:
+    en: An end-to-end developer platform with Source Control Management
+    zh: 一个集成源代码管理的端到端开发者平台
+  architectures:
+    - amd64
+    - arm64
+  batchInstallSupport: true
+  website: https://www.harness.io/open-source
+  github: https://github.com/harness/harness
+  document: https://developer.harness.io/docs/

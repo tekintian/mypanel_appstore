@@ -1,0 +1,28 @@
+name: Ghost
+tags:
+  - 建站
+title: 最佳开源博客和电子报平台
+description: 最佳开源博客和电子报平台。
+additionalProperties:
+  key: ghost
+  name: Ghost
+  tags:
+    - Website
+  shortDescZh: 最佳开源博客和电子报平台。
+  shortDescEn: The best open source blog & newsletter platform.
+  description:
+    en: The best open source blog & newsletter platform.
+    zh: 最佳开源博客和电子报平台。
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  website: https://ghost.org/
+  github: https://github.com/TryGhost/Ghost
+  document: https://ghost.org/docs/
+  architectures:
+    - amd64
+    - arm/v7
+    - arm64
+    - ppc64le
+    - s390x

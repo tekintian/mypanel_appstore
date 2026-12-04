@@ -1,0 +1,26 @@
+name: Odoo
+tags:
+  - CRM
+title: 企业一站式管理专家
+description: 企业一站式管理专家
+additionalProperties:
+  key: odoo
+  name: Odoo
+  tags:
+    - CRM
+  shortDescZh: 企业一站式管理专家
+  shortDescEn: Open Source Apps To Grow Your Business
+  description:
+    en: Open Source Apps To Grow Your Business
+    zh: 企业一站式管理专家
+  type: website
+  crossVersionUpdate: false
+  limit: 0
+  recommend: 0
+  website: https://www.odoo.com/
+  github: https://github.com/odoo/odoo
+  document: https://www.odoo.com/documentation/
+  architectures:
+    - amd64
+    - arm64
+    - ppc64le

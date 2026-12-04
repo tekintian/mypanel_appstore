@@ -1,0 +1,130 @@
+additionalProperties:
+  formFields:
+    - default: 40271
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: 端口
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: 40272
+      edit: true
+      envKey: PANEL_APP_PORT_CALLS
+      labelEn: RTC Port
+      labelZh: RTC 服务端口
+      label:
+        en: RTC Port
+        zh: RTC 服务端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: "false"
+      edit: true
+      envKey: MATTERMOST_CONTAINER_READONLY
+      labelEn: Read Only Container
+      labelZh: 只读容器
+      label:
+        en: Read Only Container
+        zh: 只读容器
+      required: false
+      type: select
+      values:
+        - label: "True"
+          value: "true"
+        - label: "False"
+          value: "false"
+    - default: "Asia/Shanghai"
+      edit: true
+      envKey: TZ
+      labelEn: Time Zone
+      labelZh: 时区
+      label:
+        en: Time Zone
+        zh: 时区
+      required: true
+      type: text
+    - default: "postgres"
+      disabled: true
+      envKey: MM_SQLSETTINGS_DRIVERNAME
+      labelEn: SQL Driver Name
+      labelZh: SQL 驱动名称
+      label:
+        en: SQL Driver Name
+        zh: SQL 驱动名称
+      required: true
+      type: text
+    - default: "/mattermost/bleve-indexes"
+      disabled: true
+      envKey: MM_BLEVESETTINGS_INDEXDIR
+      labelEn: Bleve Index Directory
+      labelZh: Bleve 索引目录
+      label:
+        en: Bleve Index Directory
+        zh: Bleve 索引目录
+      required: true
+      type: text
+    - default: "http://localhost:40271"
+      edit: true
+      envKey: MM_SERVICESETTINGS_SITEURL
+      labelEn: Site URL
+      labelZh: 站点 URL
+      label:
+        en: Site URL
+        zh: 站点 URL
+      required: true
+      rule: paramExtUrl
+      type: text
+    - default: postgresql
+      envKey: PANEL_DB_TYPE
+      labelEn: Database Service
+      labelZh: 数据库服务
+      label:
+        en: Database Service
+        zh: 数据库服务
+      required: true
+      type: apps
+      child:
+        default: ""
+        envKey: PANEL_DB_HOST
+        required: true
+        type: service
+      values:
+        - label: PostgreSQL
+          value: postgresql
+    - default: mattermost
+      envKey: PANEL_DB_NAME
+      labelEn: Database
+      labelZh: 数据库名
+      label:
+        en: Database
+        zh: 数据库名
+      random: true
+      required: true
+      rule: paramCommon
+      type: text
+    - default: mattermost
+      envKey: PANEL_DB_USER
+      labelEn: User
+      labelZh: 数据库用户
+      label:
+        en: User
+        zh: 数据库用户
+      random: true
+      required: true
+      rule: paramCommon
+      type: text
+    - default: mattermost
+      envKey: PANEL_DB_USER_PASSWORD
+      labelEn: Password
+      labelZh: 数据库用户密码
+      label:
+        en: Password
+        zh: 数据库用户密码
+      random: true
+      required: true
+      rule: paramComplexity
+      type: password

@@ -1,0 +1,28 @@
+name: OpenVPN
+tags:
+  - 实用工具
+  - 安全
+title: 开源 VPN 守护进程
+description: 开源 VPN 守护进程
+additionalProperties:
+  key: openvpn
+  name: OpenVPN
+  tags:
+    - Tool
+    - Security
+  shortDescZh: 开源 VPN 守护进程
+  shortDescEn: Open source VPN daemon
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  batchInstallSupport: true
+  website: https://openvpn.net/
+  github: https://github.com/OpenVPN/openvpn
+  document: https://openvpn.net/access-server-manual/introduction/
+  description:
+    en: Open source VPN daemon
+    zh: 开源 VPN 守护进程
+  architectures:
+    - amd64
+    - arm64

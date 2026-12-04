@@ -1,0 +1,26 @@
+name: Opengist
+tags:
+    - DevOps
+title: 一个由 Git 驱动的自托管 Pastebin
+description: 一个由 Git 驱动的自托管 Pastebin
+additionalProperties:
+    key: opengist
+    name: Opengist
+    tags:
+        - DevOps
+    shortDescZh: 一个由 Git 驱动的自托管 Pastebin
+    shortDescEn: Opengist is a self-hosted Pastebin powered by Git.
+    type: website
+    crossVersionUpdate: true
+    limit: 0
+    recommend: 0
+    batchInstallSupport: true
+    website: https://opengist.io/
+    github: https://github.com/thomiceli/opengist
+    document: https://opengist.io/docs/
+    description:
+        en: Opengist is a self-hosted Pastebin powered by Git.
+        zh: Opengist 是一个由 Git 驱动的自托管 Pastebin。
+    architectures:
+      - amd64
+      - arm64

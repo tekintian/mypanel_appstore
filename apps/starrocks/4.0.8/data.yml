@@ -1,0 +1,32 @@
+additionalProperties:
+  formFields:
+    - default: 8030
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Web Port
+      labelZh: Web 控制台端口
+      label:
+        en: Web Port
+        zh: Web 控制台端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: 9030
+      envKey: PANEL_APP_PORT_TCP
+      labelEn: MySQL Port
+      labelZh: MySQL 端口
+      label:
+        en: MySQL Port
+        zh: MySQL 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: 8040
+      envKey: PANEL_APP_PORT_STREAM
+      labelEn: Stream Load Port
+      labelZh: Stream Load 端口
+      label:
+        en: Stream Load Port
+        zh: Stream Load 端口
+      required: true
+      rule: paramPort
+      type: number

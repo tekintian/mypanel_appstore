@@ -1,0 +1,43 @@
+additionalProperties:
+  formFields:
+    - default: http://1.2.3.4:3000
+      edit: true
+      envKey: GITEA_INSTANCE_URL
+      labelEn: Gitea Instance
+      labelZh: Gitea 实例
+      required: true
+      rule: paramExtUrl
+      type: text
+      label:
+        en: Gitea Instance
+        zh: Gitea 实例
+    - default: '<registration_token>'
+      edit: true
+      envKey: RUNNER_REGISTRATION_TOKEN
+      labelEn: Registration Token
+      labelZh: Registration Token
+      required: true
+      type: text
+      label:
+        en: Registration Token
+        zh: 注册令牌
+    - default: '<runner_name>'
+      edit: true
+      envKey: RUNNER_NAME
+      labelEn: Runner Name
+      labelZh: Runner Name
+      required: true
+      type: text
+      label:
+        en: Runner Name
+        zh: 运行器名称
+    - default: '<runner_labels>'
+      edit: true
+      envKey: RUNNER_LABELS
+      labelEn: Runner Labels
+      labelZh: Runner Labels
+      required: true
+      type: text
+      label:
+        en: Runner Labels
+        zh: 运行器标签

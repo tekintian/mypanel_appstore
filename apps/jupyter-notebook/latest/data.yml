@@ -1,0 +1,22 @@
+additionalProperties:
+  formFields:
+    - default: 8888
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: WebUI Port
+      labelZh: 网页端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: WebUI Port
+        zh: WebUI 端口
+    - default: 123456
+      envKey: JUPYTER_TOKEN
+      labelEn: Jupyter-Token
+      labelZh: Jupyter-Token
+      required: true
+      type: password
+      label:
+        en: Jupyter-Token
+        zh: Jupyter-Token

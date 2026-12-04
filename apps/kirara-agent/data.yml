@@ -1,0 +1,26 @@
+name: Kirara AI
+tags:
+  - AI
+title: 一款支持主流大语言模型、主流聊天平台的聊天的机器人
+description: 一款支持主流大语言模型、主流聊天平台的聊天的机器人
+additionalProperties:
+  key: kirara-agent
+  name: Kirara AI
+  type: tool
+  tags:
+    - AI
+  shortDescZh: 一款支持主流大语言模型、主流聊天平台的聊天的机器人
+  shortDescEn: A chatbot that supports mainstream large language models and major chat platforms
+  description:
+    en: A chatbot that supports mainstream large language models and major chat platforms
+    zh: 一款支持主流大语言模型、主流聊天平台的聊天的机器人
+  crossVersionUpdate: false
+  limit: 0
+  recommend: 0
+  batchInstallSupport: true
+  website: https://kirara-docs.app.lss233.com/
+  github: https://github.com/lss233/kirara-ai/
+  document: https://kirara-docs.app.lss233.com/guide/getting-started.html/
+  architectures:
+    - amd64
+    - arm64

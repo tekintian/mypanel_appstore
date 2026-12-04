@@ -1,0 +1,24 @@
+additionalProperties:
+  formFields:
+    - default: 9308
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: HTTP Port
+      labelZh: HTTP 端口
+      label:
+        en: HTTP Port
+        zh: HTTP 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: 9306
+      edit: true
+      envKey: PANEL_APP_PORT_SQL
+      labelEn: SQL Port
+      labelZh: SQL 端口
+      label:
+        en: SQL Port
+        zh: SQL 端口
+      required: true
+      rule: paramPort
+      type: number

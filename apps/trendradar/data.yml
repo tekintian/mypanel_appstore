@@ -1,0 +1,25 @@
+name: TrendRadar
+tags:
+  - 实用工具
+title: 多平台热点推送
+description: 多平台热点推送
+additionalProperties:
+  key: trendradar
+  name: TrendRadar
+  tags:
+    - Tool
+  shortDescZh: 多平台热点推送
+  shortDescEn: Multi-platform Hot Content Push
+  description:
+    en: Multi-platform Hot Content Push
+    zh: 多平台热点推送
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  batchInstallSupport: true
+  website: https://github.com/sansan0/TrendRadar
+  github: https://github.com/sansan0/TrendRadar
+  document: https://github.com/sansan0/TrendRadar
+  architectures:
+    - amd64
+    - arm64

@@ -1,0 +1,25 @@
+name: ZITADEL
+tags:
+  - 安全
+title: 开源的身份与访问管理（IAM）平台
+description: 开源的身份与访问管理（IAM）平台
+additionalProperties:
+  key: zitadel
+  name: ZITADEL
+  tags:
+    - Security
+  shortDescZh: 开源的身份与访问管理（IAM）平台
+  shortDescEn: An open-source Identity and Access Management (IAM) platform
+  description:
+    en: An open-source Identity and Access Management (IAM) platform
+    zh: 开源的身份与访问管理（IAM）平台
+  type: website
+  crossVersionUpdate: false
+  limit: 0
+  recommend: 0
+  website: https://zitadel.com/
+  github: https://github.com/zitadel/zitadel
+  document: https://zitadel.com/docs
+  architectures:
+    - amd64
+    - arm64

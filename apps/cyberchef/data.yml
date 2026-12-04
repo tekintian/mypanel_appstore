@@ -1,0 +1,22 @@
+name: CyberChef
+tags:
+  - 实用工具
+title: 浏览器中的数据编码、解码与分析工具
+description: 浏览器中的数据编码、解码与分析工具
+additionalProperties:
+  key: cyberchef
+  name: CyberChef
+  tags:
+    - Tool
+  shortDescZh: 浏览器中的数据编码、解码与分析工具
+  shortDescEn: Browser-based toolbox for encoding, decoding and data analysis
+  description:
+    en: Browser-based toolbox for encoding, decoding and data analysis
+    zh: 浏览器中的数据编码、解码与分析工具
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  website: https://gchq.github.io/CyberChef/
+  github: https://github.com/gchq/CyberChef
+  document: https://github.com/gchq/CyberChef/wiki

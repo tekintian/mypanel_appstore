@@ -1,0 +1,107 @@
+name: MyPanel
+title: 新一代的 Linux 服务器运维管理面板
+additionalProperties:
+  tags:
+    - key: AI
+      name: AI
+      sort: 5
+      locales:
+        en: "AI"
+        zh: "AI"
+    - key: Website
+      name: 建站
+      sort: 10
+      locales:
+        en: "Website"
+        zh: "建站"
+    - key: Database
+      name: 数据库
+      sort: 20
+      locales:
+        en: "Database"
+        zh: "数据库"
+    - key: Server
+      name: Web 服务器
+      sort: 30
+      locales:
+        en: "Web Server"
+        zh: "Web 服务器"
+    - key: Runtime
+      name: 运行环境
+      sort: 40
+      locales:
+        en: "Runtime"
+        zh: "运行环境"
+    - key: Tool
+      name: 实用工具
+      sort: 50
+      locales:
+        en: "Tool"
+        zh: "实用工具"
+    - key: Storage
+      name: 云存储
+      sort: 60
+      locales:
+        en: "Cloud Storage"
+        zh: "云存储"
+    - key: BI
+      name: BI
+      sort: 80
+      locales:
+        en: "BI"
+        zh: "BI"
+    - key: CRM
+      name: CRM
+      sort: 85
+      locales:
+        en: "CRM"
+        zh: "CRM"
+    - key: Security
+      name: 安全
+      sort: 90
+      locales:
+        en: "Security"
+        zh: "安全"
+    - key: DevTool
+      name: 开发工具
+      sort: 100
+      locales:
+        en: "Development Tool"
+        zh: "开发工具"
+    - key: DevOps
+      name: DevOps
+      sort: 110
+      locales:
+        en: "DevOps"
+        zh: "DevOps"
+    - key: Middleware
+      name: 中间件
+      sort: 120
+      locales:
+        en: "Middleware"
+        zh: "中间件"
+    - key: Media
+      name: 多媒体
+      sort: 130
+      locales:
+        en: "Media"
+        zh: "多媒体"
+    - key: Email
+      name: 邮件服务
+      sort: 140
+      locales:
+        en: "Email Service"
+        zh: "邮件服务"
+    - key: Game
+      name: 休闲游戏
+      sort: 150
+      locales:
+        en: "Casual Games"
+        zh: "休闲游戏"
+    - key: Local
+      name: 本地
+      sort: 9999
+      locales:
+        en: "Local"
+        zh: "本地"
+  version: v1.0.0

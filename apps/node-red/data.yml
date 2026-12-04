@@ -1,0 +1,27 @@
+name: Node-RED
+tags:
+  - 实用工具
+title: 用于事件驱动应用的低代码编程
+description: 用于事件驱动应用的低代码编程
+additionalProperties:
+  key: node-red
+  name: Node-RED
+  tags:
+    - Tool
+  shortDescZh: 用于事件驱动应用的低代码编程
+  shortDescEn: Low-code programming for event-driven applications
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  batchInstallSupport: true
+  website: https://nodered.org/
+  github: https://github.com/node-red/node-red
+  document: https://nodered.org/docs/
+  description:
+    en: Low-code programming for event-driven applications
+    zh: 用于事件驱动应用的低代码编程
+  architectures:
+    - amd64
+    - arm/v7
+    - arm64

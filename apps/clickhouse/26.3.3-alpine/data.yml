@@ -1,0 +1,42 @@
+additionalProperties:
+  formFields:
+    - default: 19000
+      envKey: PANEL_APP_PORT_TCP
+      labelEn: Port
+      labelZh: TCP 端口
+      label:
+        en: Port
+        zh: TCP 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: 18123
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: API 端口
+      label:
+        en: Port
+        zh: API 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: admin
+      envKey: CLICKHOUSE_USER
+      labelEn: Admin User
+      labelZh: 管理员
+      label:
+        en: Admin User
+        zh: 管理员
+      required: true
+      type: text
+    - default: clickhouse
+      envKey: CLICKHOUSE_PASSWORD
+      labelEn: Admin Password
+      labelZh: 管理员密码
+      label:
+        en: Admin Password
+        zh: 管理员密码
+      random: true
+      required: true
+      type: password

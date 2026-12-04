@@ -1,0 +1,26 @@
+name: Keycloak
+tags:
+  - 实用工具
+title: 面向现代应用与服务的开源身份和访问管理器
+description: 面向现代应用与服务的开源身份和访问管理器
+additionalProperties:
+  key: keycloak
+  name: Keycloak
+  tags:
+    - Tool
+  shortDescZh: 面向现代应用与服务的开源身份和访问管理器
+  shortDescEn: Open Source Identity and Access Management For Modern Applications and Services
+  description:
+    en: Open Source Identity and Access Management For Modern Applications and Services
+    zh: 面向现代应用与服务的开源身份和访问管理器
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  website: https://www.keycloak.org
+  github: https://github.com/keycloak/keycloak
+  document: https://www.keycloak.org/getting-started/getting-started-docker
+  memoryRequired: 1536
+  architectures:
+    - amd64
+    - arm64
+    - ppc64le

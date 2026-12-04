@@ -1,0 +1,25 @@
+name: SQLBot
+tags:
+  - AI
+title: 基于大模型和 RAG 的智能问数系统
+description: 基于大模型和 RAG 的智能问数系统
+additionalProperties:
+  key: sqlbot
+  name: SQLBot
+  tags:
+    - AI
+  shortDescZh: 基于大模型和 RAG 的智能问数系统
+  shortDescEn: Intelligent Data Query System Based on LLM and RAG
+  description:
+    en: Intelligent Data Query System Based on LLM and RAG
+    zh: 基于大模型和 RAG 的智能问数系统
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 17
+  batchInstallSupport: true
+  website: https://dataease.cn/sqlbot/
+  github: https://github.com/dataease/SQLBot
+  document: https://dataease.cn/sqlbot/
+  architectures:
+    - amd64

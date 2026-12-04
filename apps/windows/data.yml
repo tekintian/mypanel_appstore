@@ -1,0 +1,26 @@
+name: Windows
+tags:
+    - 实用工具
+title: Docker 容器内的 Windows
+description: Docker 容器内的 Windows
+additionalProperties:
+    key: windows
+    name: Windows
+    tags:
+        - Tool
+    shortDescZh: Docker 容器内的 Windows
+    shortDescEn: Windows inside a Docker container
+    description:
+        en: Windows inside a Docker container
+        zh: Docker 容器内的 Windows
+    type: tool
+    crossVersionUpdate: true
+    limit: 0
+    recommend: 0
+    batchInstallSupport: true
+    website: https://github.com/dockur/windows
+    github: https://github.com/dockur/windows
+    document: https://github.com/dockur/windows
+    architectures:
+        - amd64
+        - arm64

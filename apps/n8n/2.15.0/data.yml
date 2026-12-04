@@ -1,0 +1,12 @@
+additionalProperties:
+  formFields:
+    - default: 5678
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: HTTP 端口
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      rule: paramPort
+      type: number

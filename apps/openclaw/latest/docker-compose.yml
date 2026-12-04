@@ -1,0 +1,35 @@
+services:
+  openclaw:
+    container_name: ${CONTAINER_NAME}
+    image: ghcr.io/openclaw/openclaw:latest
+    restart: unless-stopped
+    networks:
+      - mypanel-network
+    environment:
+      HOME: /home/node
+      TERM: xterm-256color
+    volumes:
+      - ./data/conf:/home/node/.openclaw
+      - ./data/workspace:/home/node/.openclaw/workspace
+      - /etc/localtime:/etc/localtime
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:18789
+    init: true
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:18789/healthz').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ]
+      interval: 3m
+      timeout: 10s
+      start_period: 15s
+      retries: 3
+    labels:
+      createdBy: "Apps"
+
+networks:
+  mypanel-network:
+    external: true

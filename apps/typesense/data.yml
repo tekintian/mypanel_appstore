@@ -1,0 +1,26 @@
+name: Typesense
+tags:
+  - 数据库
+title: 速度极快的开源搜索引擎
+description: 速度极快的开源搜索引擎
+additionalProperties:
+    key: typesense
+    name: Typesense
+    tags:
+        - Database
+    shortDescZh: 速度极快的开源搜索引擎
+    shortDescEn: Lightning-fast, open-source search engine
+    description:
+        en: Lightning-fast, open-source search engine
+        zh: 速度极快的开源搜索引擎
+    type: tool
+    crossVersionUpdate: false
+    limit: 0
+    recommend: 0
+    batchInstallSupport: true
+    website: https://typesense.org/
+    github: https://github.com/typesense/typesense
+    document: https://typesense.org/docs/
+    architectures:
+      - amd64
+      - arm64

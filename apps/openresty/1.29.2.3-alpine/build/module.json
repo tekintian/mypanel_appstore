@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ngx_brotli",
+    "description": "Brotli 压缩模块（比 Gzip 更高效）",
+    "compiled": true,
+    "config_example": "brotli on;\nbrotli_comp_level 6;"
+  },
+  {
+    "name": "rtmp",
+    "description": "RTMP 流媒体模块（直播、视频流）",
+    "compiled": true,
+    "reason": "MyPanel 暂不需要流媒体功能"
+  },
+  {
+    "name": "web_dav",
+    "description": "WebDAV 扩展模块（完整 WebDAV 协议支持）",
+    "compiled": true,
+    "config_example": "location /webdav {\n    dav_ext_methods PROPFIND OPTIONS;\n}"
+  },
+  {
+    "name": "geoip2",
+    "description": "GeoIP2 地理位置模块（城市级别定位）",
+    "compiled": true,
+    "config_example": "geoip2 /path/to/GeoLite2-City.mmdb {\n    $geoip2_data_country_code country iso_code;\n}"
+  },
+  {
+    "name": "http_substitutions_filter",
+    "description": "高级字符串替换模块（支持正则、全局替换）",
+    "compiled": true,
+    "config_example": "subs_filter 'old' 'new' gi;"
+  }
+]

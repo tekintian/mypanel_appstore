@@ -1,0 +1,26 @@
+name: LangBot
+tags:
+    - AI
+title: 开源的 LLM 原生 IM 机器人开发平台
+description: 开源的 LLM 原生 IM 机器人开发平台
+additionalProperties:
+    key: langbot
+    name: LangBot
+    tags:
+        - AI
+    shortDescZh: 开源的 LLM 原生 IM 机器人开发平台
+    shortDescEn: Open-source LLM-native IM bot development platform
+    description:
+        en: Open-source LLM-native IM bot development platform
+        zh: 开源的 LLM 原生 IM 机器人开发平台
+    type: aiwebsite
+    crossVersionUpdate: true
+    limit: 0
+    recommend: 0
+    batchInstallSupport: true
+    website: https://langbot.app
+    github: https://github.com/langbot-app/LangBot
+    document: https://docs.langbot.app/zh/insight/guide.html
+    architectures:
+        - amd64
+        - arm64

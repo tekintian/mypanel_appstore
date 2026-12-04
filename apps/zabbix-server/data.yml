@@ -1,0 +1,28 @@
+name: Zabbix Server
+tags:
+  - 实用工具
+title: 面向 IT 和 OT 的通用开源可观测性解决方案
+description: 面向 IT 和 OT 的通用开源可观测性解决方案
+additionalProperties:
+  key: zabbix-server
+  name: Zabbix Server
+  tags:
+    - Tool
+  shortDescZh: 面向 IT 和 OT 的通用开源可观测性解决方案
+  shortDescEn: The universal, open-source observability solution for IT & OT
+  description:
+    en: The universal, open-source observability solution for IT & OT
+    zh: 面向 IT 和 OT 的通用开源可观测性解决方案
+  type: website
+  crossVersionUpdate: true
+  limit: 1
+  recommend: 62
+  website: https://www.zabbix.com/
+  github: https://github.com/zabbix/zabbix
+  document: https://www.zabbix.com/manuals
+  architectures:
+    - amd64
+    - arm64
+    - ppc64le
+    - s390x
+    - riscv64

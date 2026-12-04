@@ -1,0 +1,103 @@
+additionalProperties:
+  formFields:
+    - default: 8080
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: 端口
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: postgresql
+      envKey: PANEL_DB_TYPE
+      labelEn: Database Service
+      labelZh: 数据库服务
+      required: true
+      type: apps
+      label:
+        en: Database Service
+        zh: 数据库服务
+      values:
+        - label: PostgreSQL
+          value: postgresql
+      child:
+        default: ""
+        envKey: PANEL_DB_HOST
+        required: true
+        type: service
+    - default: zitadel
+      envKey: PANEL_DB_NAME
+      labelEn: Database Name
+      labelZh: 数据库名称
+      label:
+        en: Database Name
+        zh: 数据库名称
+      random: true
+      required: true
+      rule: paramCommon
+      type: text
+    - default: zitadel
+      envKey: PANEL_DB_USER
+      labelEn: Database User
+      labelZh: 数据库用户
+      label:
+        en: Database User
+        zh: 数据库用户
+      random: true
+      required: true
+      rule: paramCommon
+      type: text
+    - default: zitadel
+      envKey: PANEL_DB_USER_PASSWORD
+      labelEn: Database Password
+      labelZh: 数据库密码
+      label:
+        en: Database Password
+        zh: 数据库密码 
+      random: true
+      required: true
+      type: password
+    - default: ""
+      envKey: ZITADEL_MASTER_KEY
+      labelEn: Management Key (32 characters)
+      labelZh: 管理密钥（32位长度）
+      label:
+        en: Management Key (32 characters)
+        zh: 管理密钥（32位长度）
+      random: true
+      required: true
+      type: password
+    - default: sso.example.com
+      envKey: ZITADEL_EXTERNALDOMAIN
+      labelEn: External Domain
+      labelZh: 外部域名
+      label:
+        en: External Domain
+        zh: 外部域名
+      random: false
+      required: true
+      rule: paramCommon
+      type: text
+    - default: admin@sso.example.com
+      envKey: ZITADEL_FIRSTINSTANCE_ORG_HUMAN_USERNAME
+      labelEn: Organization Admin
+      labelZh: 组织管理员
+      label:
+        en: Organization Admin
+        zh: 组织管理员
+      random: false
+      required: true
+      rule: paramComplexity
+      type: text
+    - default: root2Password
+      envKey: ZITADEL_FIRSTINSTANCE_ORG_HUMAN_PASSWORD
+      labelEn: Organization admin password
+      labelZh: 组织管理员密码
+      label:
+        en: Organization admin password
+        zh: 组织管理员密码
+      random: true
+      required: true
+      type: password

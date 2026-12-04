@@ -1,0 +1,33 @@
+additionalProperties:
+    formFields:
+        - default: 8096
+          edit: true
+          envKey: PANEL_APP_PORT_HTTP
+          labelEn: WebUI Port
+          labelZh: 网页端口
+          required: true
+          rule: paramPort
+          type: number
+          label:
+            en: Port
+            zh: 端口
+        - default: ./data/media
+          edit: true
+          envKey: MEDIA_FOLDER_PATH
+          labelEn: Media folder path
+          labelZh: 媒体文件夹路径
+          required: true
+          type: text
+          label:
+            en: Media folder path
+            zh: 媒体文件夹路径
+        - default: ./data/cache
+          edit: true
+          envKey: CACHE_FOLDER_PATH
+          labelEn: Cache folder path
+          labelZh: 缓存文件夹路径
+          required: true
+          type: text
+          label:
+            en: Cache folder path
+            zh: 缓存文件夹路径

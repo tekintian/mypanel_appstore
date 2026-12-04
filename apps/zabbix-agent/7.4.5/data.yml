@@ -1,0 +1,44 @@
+additionalProperties:
+  formFields:
+    - default: 10050
+      edit: true
+      envKey: PANEL_APP_PORT_AGENT
+      labelEn: Agent Port
+      labelZh: Agent 端口
+      label:
+        en: Agent Port
+        zh: Agent 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: ""
+      edit: true
+      envKey: ZABBIX_HOSTNAME
+      labelEn: Monitoring Hostname
+      labelZh: 监控主机名称
+      label:
+        en: Monitoring Hostname
+        zh: 监控主机名称
+      required: true
+      type: text
+    - default: ""
+      edit: true
+      envKey: ZABBIX_SERVER
+      labelEn: Server Address
+      labelZh: 服务端地址
+      label:
+        en: Server Address
+        zh: 服务端地址
+      required: true
+      type: text
+    - default: 10051
+      edit: true
+      envKey: ZABBIX_SERVER_PORT
+      labelEn: Server port
+      labelZh: 服务端端口
+      label:
+        en: Server Port
+        zh: 服务端端口
+      required: true
+      rule: paramPort
+      type: number

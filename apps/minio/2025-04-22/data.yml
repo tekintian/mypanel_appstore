@@ -1,0 +1,81 @@
+additionalProperties:
+  formFields:
+    - default: minio
+      envKey: PANEL_MINIO_ROOT_USER
+      labelEn: User
+      labelZh: 用户
+      random: true
+      required: true
+      rule: paramCommon
+      type: text
+      label:
+        en: User
+        zh: 用户
+    - default: minio
+      envKey: PANEL_MINIO_ROOT_PASSWORD
+      labelEn: Password
+      labelZh: 密码
+      random: true
+      required: true
+      rule: paramComplexity
+      type: password
+      label:
+        en: Password
+        zh: 密码
+    - default: 9001
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: 端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: Port
+        zh: 端口
+    - default: 9000
+      envKey: PANEL_APP_PORT_API
+      labelEn: Port
+      labelZh: API 端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: API port
+        zh: API 端口
+    - default: "12h"
+      envKey: MINIO_BROWSER_SESSION_DURATION
+      labelEn: Session duration
+      labelZh: 会话持续时间 (s/秒 m/分钟 h/小时 d/天)
+      required: true
+      type: text
+      label:
+        en: Session duration
+        zh: 会话持续时间
+    - default: "on"
+      envKey: MINIO_BROWSER
+      labelEn: Enable WebUI
+      labelZh: 启用WebUI
+      required: true
+      type: select
+      values:
+        - label: "ON"
+          value: "on"
+        - label: "OFF"
+          value: "off"
+      label:
+        en: Enable WebUI
+        zh: 启用 WebUI
+    - default: "on"
+      envKey: MINIO_BROWSER_LOGIN_ANIMATION
+      labelEn: WebUI login animation
+      labelZh: WebUI 登录动画
+      required: true
+      type: select
+      values:
+        - label: "ON"
+          value: "on"
+        - label: "OFF"
+          value: "off"
+      label:
+        en: WebUI login animation
+        zh: WebUI 登录动画

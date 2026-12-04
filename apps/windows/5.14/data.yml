@@ -1,0 +1,92 @@
+additionalProperties:
+  formFields: 
+    - default: "11"
+      envKey: VERSION
+      labelZh: Windows 版本（支持网络地址）
+      labelEn: Windows Version (Supports network address)
+      required: false
+      type: text
+      label:
+        en: Windows Version (Supports network address)
+        zh: Windows 版本123（支持网络地址）
+    - default: 8006
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: 端口
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: "8"
+      edit: true
+      envKey: RAM_SIZE
+      labelEn: RAM Size(GB)
+      labelZh: 内存大小(GB)
+      required: true
+      type: text
+      label:
+        en: RAM Size(GB)
+        zh: 内存大小(GB)
+    - default: "4"
+      edit: true
+      envKey: CPU_CORES
+      labelEn: CPU Cores
+      labelZh: CPU 核心数
+      required: true
+      type: text
+      label:
+        en: CPU Cores
+        zh: CPU 核心数
+    - default: 64
+      edit: true
+      envKey: DISK_SIZE
+      labelEn: Disk Size(GB)
+      labelZh: 磁盘大小(GB)
+      label:
+        en: Disk Size(GB)
+        zh: 磁盘大小(GB)
+      required: true
+      type: number
+    - default: "Docker"
+      edit: true
+      envKey: USERNAME
+      labelEn: Username
+      labelZh: 系统用户名
+      required: true
+      type: text
+      label:
+        en: Username
+        zh: 系统用户名
+    - default: "admin"
+      edit: true
+      envKey: PASSWORD
+      labelEn: Password
+      labelZh: 系统密码
+      required: true
+      type: password
+      label:
+        en: Password
+        zh: 系统密码
+    - default: "Chinese"
+      edit: true
+      envKey: LANGUAGE
+      labelEn: Language
+      labelZh: 语言
+      required: true
+      type: text
+      label:
+        en: Language
+        zh: 语言
+    - default: "en-US"
+      edit: true
+      envKey: KEYBOARD_LAYOUT
+      labelEn: Keyboard Layout
+      labelZh: 键盘布局
+      required: true
+      type: text
+      label:
+        en: Keyboard Layout
+        zh: 键盘布局

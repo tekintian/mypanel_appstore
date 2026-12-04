@@ -1,0 +1,17 @@
+services:
+  ollama:
+    image: ghcr.io/tekintian/llama-cpp-server:v1.5.9-alpine
+    container_name: ${CONTAINER_NAME}
+    restart: unless-stopped
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:8080
+    networks:
+      - mypanel-network
+    tty: true
+    volumes:
+      - ./data:/app/data
+    labels:
+      createdBy: "Apps"
+networks:
+  mypanel-network:
+    external: true

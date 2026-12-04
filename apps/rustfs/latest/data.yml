@@ -1,0 +1,60 @@
+additionalProperties:
+  formFields:
+    - default: 9000
+      envKey: PANEL_APP_PORT_API
+      labelEn: API Port
+      labelZh: API 端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: API Port
+        zh: API 端口
+    - default: 9001
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Web Port
+      labelZh: Web 端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: Web Port
+        zh: Web 端口
+    - default: rustfsadmin
+      envKey: RUSTFS_ACCESS_KEY
+      labelEn: User
+      labelZh: 用户
+      required: true
+      rule: paramCommon
+      type: text
+      label:
+        en: User
+        zh: 用户
+    - default: rustfsadmin
+      envKey: RUSTFS_SECRET_KEY
+      labelEn: Password
+      labelZh: 密码
+      random: true
+      required: true
+      rule: paramComplexity
+      type: password
+      label:
+        en: Password
+        zh: 密码
+    - default: "true"
+      envKey: RUSTFS_CONSOLE_ENABLE
+      labelEn: Enable Console
+      labelZh: 启用控制台
+      required: true
+      type: select
+      values:
+        - label: "开启 (ON)"
+          value: "true"
+        - label: "关闭 (OFF)"
+          value: "false"
+      label:
+        en: Enable Console
+        zh: 启用管控台
+      description:
+        en: "When enabled, operations can be performed via Web UI"
+        zh: "开启后可以通过 Web UI 操作"

@@ -1,0 +1,19 @@
+services:
+  watchtower:
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - mypanel-network
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - TZ=Asia/Shanghai
+      - DOCKER_API_VERSION=1.52
+      - ${ENV1}
+    command: ${COMMAND1}
+    image: containrrr/watchtower
+    labels:
+      createdBy: "Apps"
+networks:
+  mypanel-network:
+    external: true

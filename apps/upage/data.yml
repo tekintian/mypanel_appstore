@@ -1,0 +1,27 @@
+name: UPage
+tags:
+  - AI
+title: 基于大模型的可视化网页构建平台
+description: 基于大模型的可视化网页构建平台
+additionalProperties:
+  key: upage
+  name: UPage
+  tags:
+    - AI
+  shortDescZh: 基于大模型的可视化网页构建平台，Lovable 开源替代
+  shortDescEn: An LLM-driven visual web builder — the open-source alternative to Lovable
+  description:
+    en: An LLM-driven visual web builder — the open-source alternative to Lovable
+    zh: 基于大模型的可视化网页构建平台，Lovable 开源替代
+  type: website
+  crossVersionUpdate: false
+  limit: 0
+  recommend: 55
+  batchInstallSupport: true
+  website: https://upage.ai/
+  github: https://github.com/halo-dev/upage/
+  document: https://docs.upage.ai/
+  memoryRequired: 2048
+  architectures:
+    - amd64
+    - arm64

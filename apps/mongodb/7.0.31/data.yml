@@ -1,0 +1,33 @@
+additionalProperties:
+    formFields:
+        - default: mongo
+          envKey: PANEL_DB_ROOT_USER
+          labelEn: Username
+          labelZh: 用户名
+          random: true
+          required: true
+          rule: paramCommon
+          type: text
+          label:
+            en: Username
+            zh: 用户名
+        - default: mongo
+          envKey: PANEL_DB_ROOT_PASSWORD
+          labelEn: Password
+          labelZh: 用户密码
+          random: true
+          required: true
+          type: password
+          label:
+            en: Password
+            zh: 密码
+        - default: 27017
+          envKey: PANEL_APP_PORT_HTTP
+          labelEn: Port
+          labelZh: 端口
+          required: true
+          rule: paramPort
+          type: number
+          label:
+            en: Port
+            zh: 端口

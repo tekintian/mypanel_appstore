@@ -1,0 +1,48 @@
+additionalProperties:
+  formFields:
+    - default: 5244
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: WebUI Port
+      labelZh: 网页端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: WebUI Port
+        zh: WebUI 端口
+    - default: 5246
+      edit: true
+      envKey: PANEL_APP_PORT_S3
+      labelEn: S3 Port
+      labelZh: S3 端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: S3 Port
+        zh: S3 端口
+    - default: ""
+      envKey: PRE_INSTALLED
+      required: false
+      type: select
+      label:
+        en: Preinstalled Environment
+        zh: 预装环境
+      values:
+        - label: 缩略图 (预装：ffmpeg)
+          value: "ffmpeg"
+        - label: 离线下载 (预装：aria2)
+          value: "aria2"
+        - label: 以上所有 (预装：ffmpeg & aria2)
+          value: "aio"
+    - default: Asia/Shanghai
+      edit: true
+      envKey: TIME_ZONE
+      labelEn: Time zone
+      labelZh: 时区
+      label:
+        en: Time zone
+        zh: 时区
+      required: true
+      type: text

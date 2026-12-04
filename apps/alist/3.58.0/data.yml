@@ -1,0 +1,24 @@
+additionalProperties:
+    formFields:
+        - default: 5244
+          edit: true
+          envKey: PANEL_APP_PORT_HTTP
+          labelEn: WebUI Port
+          labelZh: 网页端口
+          required: true
+          rule: paramPort
+          type: number
+          label:
+            en: WebUI Port
+            zh: WebUI 端口
+        - default: 5246
+          edit: true
+          envKey: PANEL_APP_PORT_S3
+          labelEn: S3 Port
+          labelZh: S3 端口
+          required: true
+          rule: paramPort
+          type: number
+          label:
+            en: S3 Port
+            zh: S3 端口

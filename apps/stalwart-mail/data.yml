@@ -1,0 +1,28 @@
+name: Stalwart Mail Server
+tags:
+  - 邮件服务
+title: 安全且现代的一体化邮件服务器
+description: 安全且现代的一体化邮件服务器
+additionalProperties:
+  key: stalwart-mail
+  name: Stalwart Mail Server
+  tags:
+    - Email
+  shortDescZh: 安全且现代的一体化邮件服务器
+  shortDescEn: Secure & Modern All-in-One Mail Server
+  description:
+    en: Secure & Modern All-in-One Mail Server
+    zh: 安全且现代的一体化邮件服务器
+  type: website
+  crossVersionUpdate: true
+  limit: 1
+  recommend: 0
+  batchInstallSupport: true
+  website: https://stalw.art/
+  github: https://github.com/stalwartlabs/mail-server
+  document: https://stalw.art/docs/
+  architectures:
+    - amd64
+    - arm/v6
+    - arm/v7
+    - arm64

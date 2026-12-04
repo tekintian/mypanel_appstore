@@ -1,0 +1,21 @@
+# OSX
+.DS_Store
+
+# IntelliJ
+.idea
+
+# VSCode
+.vscode
+generate_mypanel_json
+node_modules/
+tmp/
+gen
+
+# 例外：openresty 各版本镜像构建依赖缓存目录需要一个占位文件让目录在克隆后存在
+!apps/openresty/*/build/tmp/
+!apps/openresty/*/build/tmp/.gitkeep
+GeoIP.mmdb
+
+# PHP 扩展源码包改为构建时按 extensions.list 下载，不再入库
+apps/php/*/build/data/*.tgz
+apps/php*/**/build/**/extensions/*.tgz

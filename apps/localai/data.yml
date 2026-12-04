@@ -1,0 +1,26 @@
+name: LocalAI
+tags:
+    - AI
+title: 免费的开源 OpenAI 替代品
+description: 免费的开源 OpenAI 替代品
+additionalProperties:
+    key: localai
+    name: LocalAI
+    tags:
+        - AI
+    shortDescZh: 免费的开源 OpenAI 替代品
+    shortDescEn: The free, Open Source OpenAI alternative
+    type: website
+    crossVersionUpdate: false
+    limit: 0
+    recommend: 0
+    batchInstallSupport: true
+    website: https://localai.io/
+    github: https://github.com/mudler/LocalAI/
+    document: https://localai.io/
+    description:
+        en: The free, Open Source OpenAI alternative
+        zh: 免费的开源 OpenAI 替代品
+    architectures:
+      - amd64
+      - arm64

@@ -1,0 +1,92 @@
+additionalProperties:
+  formFields:
+    - type: "number"
+      labelZh: "HTTP 端口"
+      labelEn: "HTTP Port"
+      label:
+        zh: "HTTP 端口"
+        en: "HTTP Port"
+      description:
+        zh: "设置应用的 HTTP 访问端口，有效范围：1-65535"
+        en: "Set the HTTP access port for the application, valid range: 1-65535"
+      required: true
+      envKey: "PANEL_APP_PORT_HTTP"
+      default: 4444
+      edit: true
+      rule: "paramPort"
+    - type: "text"
+      labelZh: "Github 客户端 ID"
+      labelEn: "Github Client ID"
+      label:
+        zh: "Github 客户端 ID"
+        en: "Github Client ID"
+      description:
+        zh: "用于 Github 登录的客户端 ID (可选)"
+        en: "Client ID for Github login (optional)"
+      required: false
+      envKey: "G_CLIENT_ID"
+      default: ""
+      edit: true
+    - type: "password"
+      labelZh: "Github 客户端密钥"
+      labelEn: "Github Client Secret"
+      label:
+        zh: "Github 客户端密钥"
+        en: "Github Client Secret"
+      description:
+        zh: "用于 Github 登录的客户端密钥 (可选)"
+        en: "Client Secret for Github login (optional)"
+      required: false
+      envKey: "G_CLIENT_SECRET"
+      default: ""
+      edit: true
+    - type: "password"
+      labelZh: "JWT 密钥"
+      labelEn: "JWT Secret"
+      label:
+        zh: "JWT 密钥"
+        en: "JWT Secret"
+      description:
+        zh: "用于生成 JWT 的密钥，建议使用随机字符串"
+        en: "Secret key for generating JWT, random string recommended"
+      required: true
+      envKey: "JWT_SECRET"
+      default: "Jwt"
+      random: true
+      edit: true
+    - type: "select"
+      labelZh: "初始化数据库表"
+      labelEn: "Initialize Database Tables"
+      label:
+        zh: "初始化数据库表"
+        en: "Initialize Database Tables"
+      description:
+        zh: "是否在启动时初始化数据库表"
+        en: "Whether to initialize database tables on startup"
+      required: true
+      envKey: "INIT_TABLE"
+      default: "true"
+      values:
+        - label: "启用"
+          value: "true"
+        - label: "禁用"
+          value: "false"
+      edit: true
+    - type: "select"
+      labelZh: "启用缓存"
+      labelEn: "Enable Cache"
+      label:
+        zh: "启用缓存"
+        en: "Enable Cache"
+      description:
+        zh: "是否启用缓存"
+        en: "Whether to enable caching"
+      required: true
+      envKey: "ENABLE_CACHE"
+      default: "true"
+      values:
+        - label: "启用"
+          value: "true"
+        - label: "禁用"
+          value: "false"
+      edit: true

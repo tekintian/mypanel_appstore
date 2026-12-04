@@ -1,0 +1,24 @@
+name: Docmost
+tags:
+  - 建站
+title: 开源协作 wiki 与文档软件
+description: 开源协作 wiki 与文档软件
+additionalProperties:
+  key: docmost
+  name: Docmost
+  tags:
+    - Website
+  shortDescZh: 开源协作 wiki 与文档软件
+  shortDescEn: Open-source collaborative wiki and documentation software
+  description:
+    en: Open-source collaborative wiki and documentation software
+    zh: 开源协作 wiki 与文档软件
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  website: https://docmost.com
+  github: https://github.com/docmost/docmost
+  document: https://docmost.com/docs
+  architectures:
+    - amd64
+    - arm64

@@ -1,0 +1,27 @@
+name: ArchiveBox
+tags:
+    - 实用工具
+title: 开源自托管网页存档工具
+description: 开源自托管网页存档工具
+additionalProperties:
+    key: archivebox
+    name: ArchiveBox
+    tags:
+        - Tool
+    shortDescZh: 开源自托管网页存档工具
+    shortDescEn: Open source self-hosted web archiving
+    description:
+      en: Open source self-hosted web archiving
+      zh: 开源自托管网页存档工具
+    type: website
+    crossVersionUpdate: true
+    limit: 0
+    recommend: 0
+    batchInstallSupport: true
+    website: https://archivebox.io/
+    github: https://github.com/ArchiveBox/ArchiveBox
+    document: https://github.com/ArchiveBox/ArchiveBox/wiki
+    architectures:
+      - amd64
+      - arm64
+      - arm/v7

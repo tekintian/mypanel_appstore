@@ -1,0 +1,22 @@
+name: Music Tag Web
+tags:
+  - 多媒体
+title: 适用于远程与 NAS 音乐库的 Web 音乐标签编辑器
+description: 适用于远程与 NAS 音乐库的 Web 音乐标签编辑器
+additionalProperties:
+  key: music-tag-web
+  name: Music Tag Web
+  tags:
+    - Media
+  shortDescZh: 适用于远程与 NAS 音乐库的 Web 音乐标签编辑器
+  shortDescEn: Web-based music tag editor for remote and NAS music libraries
+  description:
+    en: Web-based music tag editor for remote and NAS music libraries
+    zh: 适用于远程与 NAS 音乐库的 Web 音乐标签编辑器
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  website: https://xiers-organization.gitbook.io/music-tag-web-v2
+  github: https://github.com/xhongc/music-tag-web
+  document: https://xiers-organization.gitbook.io/music-tag-web/

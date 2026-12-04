@@ -1,0 +1,24 @@
+name: Casdoor
+tags:
+    - 安全
+title: 支持 OAuth 2.0、OIDC、SAML 和 CAS 的 Web UI 优先的 IAM/SSO 平台
+description: 支持 OAuth 2.0、OIDC、SAML 和 CAS 的 Web UI 优先的 IAM/SSO 平台
+additionalProperties:
+  key: casdoor
+  name: Casdoor
+  tags:
+    - Security
+  shortDescZh: 支持 OAuth 2.0、OIDC、SAML 和 CAS 的 Web UI 优先的 IAM/SSO 平台
+  shortDescEn: An Identity and Access Management (IAM) / Single-Sign-On (SSO) platform with web UI supporting OAuth 2.0, OIDC, SAML and CAS
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  website: https://casdoor.org/
+  github: https://github.com/casdoor/casdoor
+  document: https://casdoor.org/docs/overview
+  description:
+    en: An Identity and Access Management (IAM) / Single-Sign-On (SSO) platform with web UI supporting OAuth 2.0, OIDC, SAML and CAS
+    zh: 支持 OAuth 2.0、OIDC、SAML 和 CAS 的 Web UI 优先的 IAM/SSO 平台
+  architectures:
+    - amd64
+    - arm64

@@ -1,0 +1,78 @@
+additionalProperties:
+  formFields:
+    - default: "6060"
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: taosExplorer service port
+      labelZh: taosExplorer 服务端口
+      label:
+        en: taosExplorer service port
+        zh: taosExplorer 服务端口
+      required: true
+      type: number
+      edit: true
+      rule: paramPort
+    - default: "6030"
+      envKey: Taosc_PORT
+      labelEn: Native interface (taosc) Port
+      labelZh: 原生接口（taosc）端口
+      label:
+        en: Native interface (taosc) Port
+        zh: 原生接口（taosc）端口
+      required: true
+      type: number
+      edit: true
+      rule: paramPort
+    - default: "6035"
+      envKey: TD_GPT_PORT
+      labelEn: TDgpt Port
+      labelZh: TDgpt 端口
+      label:
+        en: TDgpt Port
+        zh: TDgpt 端口
+      required: true
+      type: number
+      edit: true
+      rule: paramPort
+    - default: "6041"
+      envKey: RESTFul_WebSocket_PORT
+      labelEn: RESTful and WebSocket Port
+      labelZh: RESTful and WebSocket 端口
+      label:
+        en: RESTful and WebSocket Port
+        zh: RESTful and WebSocket 端口
+      required: true
+      type: number
+      edit: true
+      rule: paramPort
+    - default: 6043-6049
+      envKey: MAPPING_PORT
+      labelEn: Mapping Port within Container 6043-6049
+      labelZh: 映射容器内端口 6043-6049
+      label:
+        en: Mapping Port within Container 6043-6049
+        zh: 映射容器内端口 6043-6049
+      required: true
+      type: text
+      edit: true
+    - default: "6050"
+      envKey: taosX_REST_API_PORT
+      labelEn: taosX REST API listening port
+      labelZh: taosX REST API 监听端口
+      label:
+        en: taosX REST API listening port
+        zh: taosX REST API 监听端口
+      required: true
+      type: number
+      edit: true
+      rule: paramPort
+    - default: "6055"
+      envKey: taosX_gRPC_PORT
+      labelEn: taosX gRPC service listening port
+      labelZh: taosX gRPC 服务监听端口
+      label:
+        en: taosX gRPC service listening port
+        zh: taosX gRPC 服务监听端口
+      required: true
+      type: number
+      edit: true
+      rule: paramPort

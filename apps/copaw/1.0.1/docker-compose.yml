@@ -1,0 +1,19 @@
+services:
+  copaw:
+    container_name: ${CONTAINER_NAME}
+    image: agentscope/copaw:v1.0.1
+    restart: unless-stopped
+    networks:
+      - mypanel-network
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:8088
+    environment:
+      - COPAW_AUTH_ENABLED=true
+    volumes:
+      - ./data:/app/working
+      - ./secret:/app/working.secret
+    labels:
+      createdBy: "Apps"
+networks:
+  mypanel-network:
+    external: true

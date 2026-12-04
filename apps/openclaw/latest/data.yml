@@ -1,0 +1,112 @@
+additionalProperties:
+  formFields:
+    - default: 18789
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Web UI Port
+      labelZh: Web UI 端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: Web UI Port
+        zh: Web UI 端口
+    - envKey: PROVIDER
+      default: minimax
+      edit: false
+      labelEn: Provider
+      labelZh: 模型提供商
+      required: true
+      type: select
+      values:
+        - label: MiniMax
+          value: minimax
+        - label: DeepSeek
+          value: deepseek
+        - label: Ollama
+          value: ollama
+        - label: Moonshot
+          value: moonshot
+        - label: Kimi
+          value: kimi
+        - label: Kimi Coding
+          value: kimi-coding
+        - label: Z.ai
+          value: zai
+        - label: Bailian Coding Plan
+          value: bailian-coding-plan
+        - label: Ark Coding Plan
+          value: ark-coding-plan
+        - label: OpenAI
+          value: openai
+        - label: Anthropic
+          value: anthropic
+        - label: Gemini
+          value: gemini
+        - label: OpenRouter
+          value: openrouter
+        - label: vLLM
+          value: vllm
+        - label: Custom
+          value: custom
+      label:
+        en: Provider
+        zh: 模型提供商
+    - envKey: MODEL
+      default: minimax/MiniMax-M2.1
+      edit: false
+      labelEn: Model
+      labelZh: 模型
+      required: true
+      type: text
+      label:
+        en: Model
+        zh: 模型
+    - envKey: API_KEY
+      default: ""
+      edit: false
+      labelEn: API Key
+      labelZh: API Key
+      required: true
+      type: text
+      label:
+        en: API Key
+        zh: API Key
+    - envKey: BASE_URL
+      default: ""
+      edit: false
+      labelEn: Base URL
+      labelZh: Base URL
+      required: false
+      type: text
+      label:
+        en: Base URL
+        zh: Base URL
+      description:
+        en: "When using Ollama, you need to fill in this field, for example: http://192.168.1.2:11434/v1"
+        zh: "当使用 Ollama 的时候，需要填写此项，例如：http://192.168.1.2:11434/v1"
+    - envKey: ALLOWED_ORIGIN
+      default: ""
+      labelEn: External Access Address
+      labelZh: 外部访问地址
+      required: true
+      type: text
+      label:
+        en: External Access Address
+        zh: 外部访问地址
+      description:
+        en: "The default access URL is https://IP:Port and HTTPS is required"
+        zh: "默认访问地址为 https://IP:Port，强制使用 HTTPS 协议"
+    - default: ""
+      disabled: true
+      envKey: OPENCLAW_GATEWAY_TOKEN
+      labelEn: Token
+      labelZh: 令牌
+      label:
+        en: Token
+        zh: 令牌
+      description:
+        en: "After installation, enter the installation directory and obtain the Token from the ./data/conf/openclaw.json file. You can later click the Parameters button to edit the application and enter the Token into the input field for convenient use.\nAfter opening the page in your browser, append ?token=xxx to the URL, for example: http://your_address:port?token=xxx, to access it."
+        zh: "安装成功后，进入安装目录，从 ./data/conf/openclaw.json 文件中获取 Token，后续可以点击参数按钮编辑应用，将该 Token 填入输入框，方便使用。\n浏览器打开后，在地址栏 URL 后追加 ?token=xxx，如：http://your_address:port?token=xxx 即可访问。"
+      type: text
+      edit: true

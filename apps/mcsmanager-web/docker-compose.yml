@@ -1,0 +1,16 @@
+services:
+  mcsm-web:
+    image: alisaqaq/mcsmanager-web:10.1.0
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - mypanel-network
+    ports:
+      - "${PANEL_APP_PORT_HTTP}:23333"
+    volumes:
+      - ./data:/opt/mcsmanager/web/data
+    labels:  
+      createdBy: "Apps"
+networks:  
+  mypanel-network:  
+    external: true

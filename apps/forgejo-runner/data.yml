@@ -1,0 +1,25 @@
+name: Forgejo Actions Runner
+tags:
+  - DevOps
+title: Forgejo Runner 是连接 Forgejo 实例并运行持续集成作业的守护进程
+description: Forgejo Runner 是连接 Forgejo 实例并运行持续集成作业的守护进程
+additionalProperties:
+  key: forgejo-runner
+  name: Forgejo Actions Runner
+  tags:
+    - DevOps
+  shortDescZh: Forgejo Runner 是连接 Forgejo 实例并运行持续集成作业的守护进程
+  shortDescEn: Forgejo Runner is a daemon process that connects to a Forgejo instance and runs continuous integration jobs
+  description:
+    en: Forgejo Runner is a daemon process that connects to a Forgejo instance and runs continuous integration jobs
+    zh: Forgejo Runner 是连接 Forgejo 实例并运行持续集成作业的守护进程
+  type: tool
+  crossVersionUpdate: true
+  recommend: 0
+  limit: 0
+  website: https://forgejo.org
+  github: https://code.forgejo.org/forgejo/runner
+  document: https://forgejo.org/docs/latest/admin/actions
+  architectures:
+    - amd64
+    - arm64

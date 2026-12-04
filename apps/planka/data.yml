@@ -1,0 +1,26 @@
+name: Planka
+tags:
+    - DevOps
+title: 优雅的开源项目追踪
+description: 优雅的开源项目追踪
+additionalProperties:
+    key: planka
+    name: Planka
+    tags:
+        - DevOps
+    shortDescZh: 优雅的开源项目追踪
+    shortDescEn: Elegant open source project tracking
+    type: website
+    crossVersionUpdate: true
+    limit: 0
+    recommend: 0
+    website: https://planka.app/
+    github: https://github.com/plankanban/planka
+    document: https://docs.planka.cloud/docs/intro
+    description:
+        en: Elegant open source project tracking
+        zh: 优雅的开源项目跟踪
+    architectures:
+      - amd64
+      - arm/v7
+      - arm64

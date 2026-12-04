@@ -1,0 +1,22 @@
+name: Sun-Panel
+tags:
+  - 实用工具
+title: 一个服务器、NAS 导航面板、首页与浏览器起始页
+description: 一个服务器、NAS 导航面板、首页与浏览器起始页
+additionalProperties:
+  key: sun-panel
+  name: Sun-Panel
+  tags:
+    - Tool
+  shortDescZh: 一个服务器、NAS 导航面板、首页与浏览器起始页
+  shortDescEn: Server and NAS dashboard, homepage and browser start page
+  description:
+    en: Server and NAS dashboard, homepage and browser start page
+    zh: 一个服务器、NAS 导航面板、首页与浏览器起始页
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  website: https://doc.sun-panel.top/
+  github: https://github.com/hslr-s/sun-panel
+  document: http://doc.sun-panel.top/

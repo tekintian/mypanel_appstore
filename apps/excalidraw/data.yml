@@ -1,0 +1,24 @@
+name: excalidraw
+tags:
+    - 实用工具
+title: Excalidraw
+description: 用于绘制手绘风格图表的虚拟白板
+additionalProperties:
+    key: excalidraw
+    name: Excalidraw
+    tags:
+        - Tool
+    shortDescZh: 用于绘制手绘风格图表的虚拟白板
+    shortDescEn: Virtual whiteboard for sketching hand-drawn like diagrams
+    type: website
+    crossVersionUpdate: true
+    limit: 0
+    batchInstallSupport: true
+    website: https://excalidraw.com/
+    github: https://github.com/excalidraw/excalidraw
+    document: https://docs.excalidraw.com/docs
+    description:
+        en: Virtual whiteboard for sketching hand-drawn like diagrams
+        zh: 用于绘制手绘风格图表的虚拟白板
+    architectures:
+        - amd64

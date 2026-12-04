@@ -1,0 +1,19 @@
+services:
+  mariadb:
+    image: ghcr.io/tekintian/mariadb:10.4.25-alpine3.12
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - mypanel-network
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:3306
+    volumes:
+      - ./db/data:/var/lib/mysql
+      - ./conf/my.cnf:/etc/mysql/my.cnf
+    environment:
+      MYSQL_ROOT_PASSWORD: ${PANEL_DB_ROOT_PASSWORD}
+    labels:
+      createdBy: "Apps"
+networks:
+  mypanel-network:
+    external: true

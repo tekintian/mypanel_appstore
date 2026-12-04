@@ -1,0 +1,14 @@
+services:  
+  adminer:  
+    image: adminer:5.4.2-standalone 
+    container_name: ${CONTAINER_NAME}
+    restart: always  
+    networks:  
+      - mypanel-network
+    ports:  
+      - ${PANEL_APP_PORT_HTTP}:8080  
+    labels:  
+      createdBy: "Apps"  
+networks:  
+  mypanel-network:  
+    external: true

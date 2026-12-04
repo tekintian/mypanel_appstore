@@ -1,0 +1,78 @@
+additionalProperties:
+  formFields:
+    - default: 6185
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: WebUI Port
+      labelZh: WebUI 端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: WebUI Port
+        zh: WebUI 端口
+    - default: 6194
+      edit: true
+      envKey: ASTRBOT_WEIXIN_OFFICIAL_PORT
+      labelEn: Weixin Official Account Platform Port
+      labelZh: 微信公众平台端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: Weixin Official Account Platform Port
+        zh: 微信公众平台端口
+    - default: 6195
+      edit: true
+      envKey: ASTRBOT_WECOM_PORT
+      labelEn: WeCom Port
+      labelZh: 企业微信端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: WeCom Port
+        zh: 企业微信端口
+    - default: 6196
+      edit: true
+      envKey: ASTRBOT_QQ_OFFICIAL_PORT
+      labelEn: QQ Official Bot Webhook Port
+      labelZh: QQ 官方机器人端口 (Webhook)
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: QQ Official Bot Port (Webhook)
+        zh: QQ 官方机器人端口 (Webhook)
+    - default: 6199
+      edit: true
+      envKey: ASTRBOT_QQ_PERSONAL_PORT
+      labelEn: QQ Personal Port (aiocqhttp)
+      labelZh: QQ 个人号端口 (aiocqhttp)
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: QQ Personal Port (aiocqhttp)
+        zh: QQ个人号端口 (aiocqhttp)
+    - default: 11451
+      edit: true
+      envKey: ASTRBOT_WECHAT_PERSONAL_PORT
+      labelEn: WeChat Personal Port (Gewechat)
+      labelZh: 微信个人号端口 (Gewechat)
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: WeChat Personal Port (Gewechat)
+        zh: 微信个人号端口 (Gewechat)
+    - default: Asia/Shanghai
+      edit: true
+      envKey: TIME_ZONE
+      labelEn: Time zone
+      labelZh: 时区
+      label:
+        en: Time zone
+        zh: 时区
+      required: true
+      type: text

@@ -1,0 +1,26 @@
+name: StarRocks
+tags:
+    - 数据库
+title: 新一代极速全场景 MPP 数据库
+description: 新一代极速全场景 MPP 数据库
+additionalProperties:
+    key: starrocks
+    name: StarRocks
+    tags:
+        - Database
+    shortDescZh: 新一代极速全场景 MPP 数据库
+    shortDescEn: Next-generation ultra-fast all-scenario MPP database
+    description:
+        en: Next-generation ultra-fast all-scenario MPP database
+        zh: 新一代极速全场景 MPP 数据库
+    type: tool
+    crossVersionUpdate: false
+    limit: 0
+    batchInstallSupport: true
+    website: https://www.starrocks.io
+    github: https://github.com/StarRocks/starrocks
+    document: https://docs.starrocks.io
+    memoryRequired: 4096
+    architectures:
+        - amd64
+        - arm64

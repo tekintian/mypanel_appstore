@@ -1,0 +1,32 @@
+additionalProperties:
+  formFields:
+    - default: greatsql
+      envKey: PANEL_DB_ROOT_PASSWORD
+      labelEn: Root Password
+      labelZh: root 用户密码
+      label:
+        en: Root Password
+        zh: Root 密码
+      random: true
+      required: true
+      type: password
+    - default: 3306
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: 端口
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: Asia/Shanghai
+      edit: true
+      envKey: TIME_ZONE
+      labelEn: Time zone
+      labelZh: 时区
+      label:
+        en: Time zone
+        zh: 时区
+      required: true
+      type: text

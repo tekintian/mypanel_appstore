@@ -1,0 +1,77 @@
+additionalProperties:
+    formFields:
+        - default: 25
+          disabled: true
+          envKey: SMTP_IN_PORT
+          labelEn: SMTP inbound port
+          labelZh: SMTP 入站端口
+          required: true
+          rule: paramPort
+          type: number
+          label:
+            en: SMTP inbound port
+            zh: SMTP 入站端口
+        - default: 143
+          disabled: true
+          envKey: IMAP4_PORT
+          labelEn: IMAP4 port
+          labelZh: IMAP4 端口
+          required: true
+          rule: paramPort
+          type: number
+          label:
+            en: IMAP4 port
+            zh: IMAP4 端口
+        - default: 993
+          disabled: true
+          envKey: IMAP4_PORT2
+          labelEn: IMAP4 port
+          labelZh: IMAP4 端口
+          required: true
+          rule: paramPort
+          type: number
+          label:
+            en: IMAP4 port
+            zh: IMAP4 端口
+        - default: 465
+          disabled: true
+          envKey: SMTP_S_PORT
+          labelEn: SMTP Submission ports
+          labelZh: SMTP 提交端口
+          required: true
+          rule: paramPort
+          type: number
+          label:
+            en: SMTP Submission ports
+            zh: SMTP 提交端口
+        - default: 587
+          disabled: true
+          envKey: SMTP_S_PORT2
+          labelEn: SMTP Submission ports
+          labelZh: SMTP 提交端口
+          required: true
+          rule: paramPort
+          type: number
+          label:
+            en: SMTP Submission ports
+            zh: SMTP 提交端口
+        - default: mail.example.com
+          edit: true
+          envKey: MAIL_HOSTNAME
+          labelEn: Mail MX hostname
+          labelZh: 邮箱 MX 主机名
+          required: true
+          type: text
+          label:
+            en: Mail MX hostname
+            zh: 邮件 MX 主机名
+        - default: example.com
+          edit: true
+          envKey: MAIL_DOMAIN
+          labelEn: Mail domain
+          labelZh: 邮箱域名
+          required: true
+          type: text
+          label:
+            en: Mail domain
+            zh: 邮件域名

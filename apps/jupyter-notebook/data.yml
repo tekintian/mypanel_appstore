@@ -1,0 +1,25 @@
+name: Jupyter Notebook
+tags:
+    - 开发工具
+title: 支持多语言的交互式编程环境和数据科学笔记本
+description: 支持多语言的交互式编程环境和数据科学笔记本
+additionalProperties:
+    key: jupyter-notebook
+    name: Jupyter Notebook
+    tags:
+        - Tool
+    shortDescZh: 支持多语言的交互式编程环境和数据科学笔记本
+    shortDescEn: Multi language interactive programming environment and data science notebook support
+    description:
+        en: Multi language interactive programming environment and data science notebook support
+        zh: 支持多语言的交互式编程环境和数据科学笔记本
+    type: tool
+    crossVersionUpdate: true
+    limit: 0
+    batchInstallSupport: true
+    website: https://jupyter.org/
+    github: https://github.com/jupyter/notebook
+    document: https://docs.jupyter.org/en/latest/
+    architectures:
+        - amd64
+        - arm64

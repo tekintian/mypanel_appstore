@@ -1,0 +1,23 @@
+additionalProperties:
+  formFields:
+    - default: 9000
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: 端口
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: 8000
+      envKey: PORT_API
+      labelEn: API Port
+      labelZh: API 端口
+      label:
+        en: API Port
+        zh: API 端口
+      required: true
+      rule: paramPort
+      type: number

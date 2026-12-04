@@ -1,0 +1,24 @@
+name: PHP 5
+tags:
+    - 运行环境
+title: PHP5 运行环境
+description: PHP5 运行环境
+additionalProperties:
+    key: php5
+    name: PHP 5
+    tags:
+        - Runtime
+    shortDescZh: PHP5 运行环境
+    shortDescEn: PHP5 Runtime
+    description:
+        en: PHP5 Runtime
+        zh: PHP5 运行环境
+    type: php
+    crossVersionUpdate: false
+    limit: 0
+    website: https://www.php.net/
+    github: https://github.com/php/php-src
+    document: https://www.php.net/docs.php
+    deprecated: true
+    architectures:
+        - amd64

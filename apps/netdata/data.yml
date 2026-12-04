@@ -1,0 +1,27 @@
+name: Netdata
+tags:
+  - 实用工具
+title: 开源实时基础设施监控平台
+description: 开源实时基础设施监控平台
+additionalProperties:
+  key: netdata
+  name: Netdata
+  tags:
+    - Tool
+  shortDescZh: 开源实时基础设施监控平台
+  shortDescEn: Open-source real-time infrastructure monitoring platform
+  description:
+    en: Open-source real-time infrastructure monitoring platform
+    zh: 开源实时基础设施监控平台
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  batchInstallSupport: true
+  website: https://www.netdata.cloud
+  github: https://github.com/netdata/netdata
+  document: https://learn.netdata.cloud/docs/
+  architectures:
+    - amd64
+    - arm64
+    - arm/v7

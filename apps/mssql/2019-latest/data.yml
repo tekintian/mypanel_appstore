@@ -1,0 +1,26 @@
+additionalProperties:
+  formFields:
+    - default: 1433
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: 端口
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: "MSSQLP0ss"
+      edit: true
+      envKey: MSSQL_SA_PASSWORD
+      labelEn: SA PASSWORD
+      labelZh: SA 用户密码（至少包含8个字符，且需包含大写字母、小写字母、数字和特殊字符中的三种）
+      label:
+        en: SA PASSWORD
+        zh: SA 用户密码
+      description:
+        zh: 至少包含8个字符，且需包含大写字母、小写字母、数字和特殊字符中的三种
+        en: Must contain at least 8 characters, including three of the following uppercase letters, lowercase letters, numbers, and special characters
+      random: true
+      required: true
+      type: text

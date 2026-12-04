@@ -1,0 +1,55 @@
+additionalProperties:
+  formFields:
+    - default: admin
+      disabled: true
+      envKey: DE_ADMIN
+      labelEn: Admin User
+      labelZh: 管理员
+      label:
+        en: Admin User
+        zh: 管理员
+      required: true
+      type: text
+    - default: SQLBot@123456
+      disabled: true
+      envKey: SQLB_DEFAULT_PWD
+      labelEn: Admin default password
+      labelZh: 管理员默认密码
+      label:
+        en: Admin default password
+        zh: 管理员默认密码
+      required: true
+      type: text
+    - default: 8000
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: HTTP Port
+      labelZh: HTTP 端口
+      label:
+        en: HTTP Port
+        zh: HTTP 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: 8001
+      edit: true
+      envKey: PANEL_APP_PORT_MCP
+      labelEn: MCP Port
+      labelZh: MCP 端口
+      label:
+        en: MCP Port
+        zh: MCP 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: http://<YOUR_SERVER_IP>:<MCP_PORT>/images/
+      edit: true
+      envKey: SERVER_IMAGE_HOST
+      labelEn: IMAGE SERVER HOST (Default server IP)
+      labelZh: 图片服务器地址（默认服务器 IP）
+      label:
+        en: Image Server Host (Default server IP)
+        zh: 图片服务器地址（默认服务器 IP）
+      required: true
+      rule: paramExtUrl
+      type: text

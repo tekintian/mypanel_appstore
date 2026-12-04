@@ -1,0 +1,13 @@
+additionalProperties:
+  formFields:
+    - default: ""
+      envKey: token
+      labelEn: token
+      labelZh: 令牌
+      label:
+        en: token
+        zh: 令牌
+      random: false
+      required: true
+      type: password
+      edit: true

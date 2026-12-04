@@ -1,0 +1,16 @@
+additionalProperties:
+  formFields:
+    - type: "number"
+      labelZh: "HTTP 端口"
+      labelEn: "HTTP Port"
+      label:
+        zh: "HTTP 端口"
+        en: "HTTP Port"
+      description:
+        zh: "设置应用的 HTTP 访问端口，有效范围：1-65535"
+        en: "Set the HTTP access port for the application, valid range: 1-65535"
+      required: true
+      envKey: "PANEL_APP_PORT_HTTP"
+      default: 8080
+      edit: true
+      rule: "paramPort"

@@ -1,0 +1,50 @@
+additionalProperties:
+  formFields:
+    - default: 80
+      type: "number"
+      labelZh: "HTTP 端口"
+      labelEn: "HTTP Port"
+      label:
+        zh: "HTTP 端口"
+        en: "HTTP Port"
+      description:
+        zh: "设置应用的 HTTP 访问端口，有效范围: 1-65535"
+        en: "Set the HTTP access port for the application, valid range: 1-65535"
+      required: true
+      envKey: "PANEL_APP_PORT_HTTP"
+      edit: true
+      rule: "paramPort"
+    - default: 22
+      type: "number"
+      labelZh: "SSH 端口"
+      labelEn: "SSH Port"
+      label:
+        zh: "SSH 端口"
+        en: "SSH Port"
+      description:
+        zh: "设置应用的 SSH 访问端口，有效范围: 1-65535"
+        en: "Set the SSH access port for the application, valid range: 1-65535"
+      required: true
+      envKey: "PANEL_APP_PORT_SSH"
+      edit: true
+      rule: "paramPort"
+    - default: "256m"
+      edit: true
+      envKey: SHM_SIZE
+      labelEn: Shared Memory
+      labelZh: 共享内存
+      label:
+        en: Shared Memory
+        zh: 共享内存
+      required: true
+      type: text
+    - default: "Asia/Shanghai"
+      edit: true
+      envKey: TIME_ZONE
+      labelEn: Time Zone
+      labelZh: 时区
+      label:
+        en: Time Zone
+        zh: 时区
+      required: true
+      type: text

@@ -1,0 +1,33 @@
+name: llama-cpp
+tags:
+    - AI
+title: llama.cpp大语言模型（LLM）推理引擎
+description: llama.cpp 是一个用纯 C/C++ 编写的开源大语言模型（LLM）推理引擎，核心目标是在本地硬件（尤其是 CPU）上高效运行 LLM，无需依赖 Python 环境或昂贵 GPU。
+additionalProperties:
+    key: llama-cpp
+    name: llama-cpp
+    tags:
+        - AI
+    shortDescZh: 大语言模型（LLM）推理引擎
+    shortDescEn: LLM inference in C/C++
+    description:
+        en: LLM inference in C/C++
+        zh: 大语言模型（LLM）推理引擎
+    type: runtime
+    crossVersionUpdate: true
+    limit: 1
+    recommend: 1
+    website: https://ai.tekin.cn
+    github: https://github.com/tekintian/llama.cpp
+    document: https://github.com/tekintian/llama.cpp
+    architectures:
+      - amd64
+    formFields:
+        - default: 8080
+          edit: true
+          envKey: PANEL_APP_PORT_HTTP
+          labelEn: Port
+          labelZh: 端口
+          required: true
+          rule: paramPort
+          type: number

@@ -1,0 +1,57 @@
+additionalProperties:
+  formFields:
+    - default: postgres
+      envKey: PANEL_DB_ROOT_USER
+      label:
+        en: Username
+        zh: 用户名
+      required: true
+      type: text
+      disabled: true
+    - default: password
+      envKey: PANEL_DB_ROOT_PASSWORD
+      label:
+        en: Password
+        zh: 密码
+      required: true
+      type: text
+      disabled: true
+    - default: 5432
+      envKey: PANEL_APP_PORT_HTTP
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: replica_user
+      envKey: REPLICATION_USER
+      disabled: true
+      required: true
+      type: text
+      label:
+        en: Replication User
+        zh: 复制用户
+    - default: replica_passwd
+      envKey: REPLICATION_PASSWORD
+      required: true
+      type: text
+      disabled: true
+      label:
+        en: Replication Password
+        zh: 复制密码
+    - default: ''
+      envKey: MASTER_HOST
+      required: true
+      type: text
+      label:
+        en: Master Host
+        zh: 主节点 IP
+    - default: 3306
+      envKey: MASTER_PORT
+      disabled: true
+      required: true
+      type: text
+      label:
+        en: Master Port
+        zh: 主节点端口

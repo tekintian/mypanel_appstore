@@ -1,0 +1,26 @@
+name: Manticore Search
+tags:
+  - 数据库
+title: Manticore Search
+description: 一个高性能、多存储的数据库，专为搜索和分析而设计
+additionalProperties:
+  key: manticoresearch
+  name: Manticore Search
+  tags:
+    - Database
+  shortDescZh: 一个高性能、多存储的数据库，专为搜索和分析而设计
+  shortDescEn: A high-performance, multi-storage database purpose-built for search and analytics
+  description:
+    en: A high-performance, multi-storage database purpose-built for search and analytics
+    zh: 一个高性能、多存储的数据库，专为搜索和分析而设计
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  website: https://manticoresearch.com/
+  github: https://github.com/manticoresoftware/manticoresearch
+  document: https://manual.manticoresearch.com/
+  memoryRequired: 256  
+  architectures:
+    - amd64
+    - arm64

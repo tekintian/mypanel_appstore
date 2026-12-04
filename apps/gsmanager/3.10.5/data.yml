@@ -1,0 +1,33 @@
+additionalProperties:
+  formFields:
+    - default: 3001
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Web Port
+      labelZh: Web 端口
+      label:
+        en: Web Port
+        zh: Web 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: 27015
+      edit: true
+      envKey: PANEL_APP_PORT_GAME
+      labelEn: Game Port
+      labelZh: Game 端口
+      label:
+        en: Game Port
+        zh: Game 端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: Asia/Shanghai
+      envKey: TZ
+      labelEn: Time Zone
+      labelZh: 时区
+      label:
+        en: Time zone
+        zh: 时区
+      required: true
+      type: text

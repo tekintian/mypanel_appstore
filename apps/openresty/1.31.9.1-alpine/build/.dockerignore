@@ -1,0 +1,9 @@
+# 构建上下文裁剪：避免把无关文件送进 Docker daemon
+.DS_Store
+waf/docs/
+*.md
+!README.md
+tmp/.DS_Store
+tmp/*.log
+# ngx_brotli 的 .git 与编译无关，排除可显著减小构建上下文传输体积
+tmp/ngx_brotli/.git/

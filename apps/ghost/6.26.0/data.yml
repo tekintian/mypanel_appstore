@@ -1,0 +1,56 @@
+additionalProperties:
+  formFields:
+    - child:
+        default: ""
+        envKey: PANEL_DB_HOST
+        required: true
+        type: service
+      default: mysql
+      envKey: PANEL_DB_TYPE
+      label:
+        en: Database Service
+        zh: 数据库服务
+      required: true
+      type: apps
+      values:
+        - label: MySQL
+          value: mysql
+    - default: ghost
+      envKey: PANEL_DB_NAME
+      label:
+        en: Database
+        zh: 数据库
+      required: true
+      random: true
+      type: text
+    - default: ghost
+      envKey: PANEL_DB_USER
+      label:
+        en: Database User
+        zh: 数据库用户
+      required: true
+      random: true
+      type: text
+    - default: ghost
+      envKey: PANEL_DB_USER_PASSWORD
+      label:
+        en: Database Password
+        zh: 数据库密码
+      required: true
+      type: password
+      random: true
+    - default: 2368
+      envKey: PANEL_APP_PORT_HTTP
+      label:
+        en: Port
+        zh: 端口
+      required: true
+      type: number
+      rule: paramPort
+    - default: https://blog.domain.com
+      envKey: GHOST_URL
+      label:
+        en: Site URL
+        zh: 网站地址
+      required: true
+      type: text

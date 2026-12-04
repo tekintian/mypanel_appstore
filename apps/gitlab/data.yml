@@ -1,0 +1,27 @@
+name: GitLab
+tags: 
+  - DevOps
+title: 开源的端到端软件开发平台，内置版本控制、问题跟踪、代码审查、CI/CD 等功能
+description: 开源的端到端软件开发平台，内置版本控制、问题跟踪、代码审查、CI/CD 等功能
+additionalProperties:
+  key: gitlab
+  name: GitLab
+  type: website
+  tags:
+    - DevOps
+  shortDescZh: 开源的端到端软件开发平台，内置版本控制、问题跟踪、代码审查、CI/CD 等功能
+  shortDescEn: An open source end-to-end software development platform with built-in version control, issue tracking, code review, CI/CD, and more
+  description:
+    en: An open source end-to-end software development platform with built-in version control, issue tracking, code review, CI/CD, and more
+    zh: 开源的端到端软件开发平台，内置版本控制、问题跟踪、代码审查、CI/CD 等功能
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  batchInstallSupport: true
+  website: https://about.gitlab.com
+  github: https://gitlab.com/gitlab-org/gitlab
+  document: https://docs.gitlab.com
+  memoryRequired: 2560
+  architectures:
+    - amd64
+    - arm64

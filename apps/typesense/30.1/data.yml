@@ -1,0 +1,23 @@
+additionalProperties:
+  formFields:
+    - default: 8108
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Port
+      labelZh: 端口
+      required: true
+      rule: paramPort
+      type: number
+      label:
+        en: Port
+        zh: 端口
+    - default: xyz
+      edit: true
+      envKey: TYPESENSE_API_KEY
+      labelEn: API KEY
+      labelZh: API 密钥
+      required: true
+      type: text
+      label:
+        en: API KEY
+        zh: API 密钥

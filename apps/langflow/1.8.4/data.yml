@@ -1,0 +1,74 @@
+additionalProperties:
+  formFields:
+    - type: "number"
+      labelZh: "HTTP 端口"
+      labelEn: "HTTP Port"
+      label:
+        zh: "HTTP 端口"
+        en: "HTTP Port"
+      description:
+        zh: "设置应用的 HTTP 访问端口，有效范围：1-65535"
+        en: "Set the HTTP access port for the application, valid range: 1-65535"
+      required: true
+      envKey: "PANEL_APP_PORT_HTTP"
+      default: 7860
+      edit: true
+      rule: "paramPort"
+    - type: "service"
+      key: "postgresql"
+      labelZh: "数据库服务"
+      labelEn: "Database Service"
+      label:
+        zh: "数据库服务"
+        en: "Database Service"
+      description:
+        zh: "选择应用依赖的数据库类型及对应服务实例（需提前在 MyPanel 中部署数据库服务）"
+        en: "Select the database type and corresponding service instance that the application depends on (deploy the database service in MyPanel in advance)"
+      required: true
+      envKey: "PANEL_DB_HOST"
+      default: ""
+      edit: false
+    - type: "text"
+      labelZh: "数据库名称"
+      labelEn: "Database Name"
+      label:
+        zh: "数据库名称"
+        en: "Database Name"
+      description:
+        zh: "应用所需的数据库名称，将自动创建（遵循英文/数字/.-_ 命名规则）"
+        en: "The database name required by the application, which will be created automatically (follow the naming rule: English/numbers/.-_)"
+      required: true
+      envKey: "PANEL_DB_NAME"
+      default: "langflow"
+      edit: false
+      random: true
+      rule: "paramCommon"
+    - type: "text"
+      labelZh: "数据库用户"
+      labelEn: "Database User"
+      label:
+        zh: "数据库用户"
+        en: "Database User"
+      description:
+        zh: "应用访问数据库的专用用户，将自动创建（权限绑定对应数据库）"
+        en: "Dedicated user for the application to access the database, which will be created automatically (permissions bound to the corresponding database)"
+      required: true
+      envKey: "PANEL_DB_USER"
+      default: "langflow"
+      edit: false
+      random: true
+      rule: "paramCommon"
+    - type: "password"
+      labelZh: "数据库密码"
+      labelEn: "Database Password"
+      label:
+        zh: "数据库密码"
+        en: "Database Password"
+      description:
+        zh: "数据库用户的访问密码，自动生成高强度随机密码（无需手动输入）"
+        en: "Access password for the database user, automatically generate a high-strength random password (no manual input required)"
+      required: true
+      envKey: "PANEL_DB_USER_PASSWORD"
+      default: "langflow"
+      edit: false
+      random: true

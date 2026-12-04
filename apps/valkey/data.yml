@@ -1,0 +1,23 @@
+name: Valkey
+tags:
+    - 数据库
+title: 高性能开源数据结构服务器
+description: 高性能开源数据结构服务器
+additionalProperties:
+    key: valkey
+    name: Valkey
+    tags:
+      - Database
+    shortDescZh: 高性能开源数据结构服务器
+    shortDescEn: High-performance open-source data structure server
+    description:
+        en: High-performance open-source data structure server
+        zh: 高性能开源数据结构服务器
+    type: runtime
+    crossVersionUpdate: false
+    limit: 0
+    recommend: 0
+    batchInstallSupport: true
+    website: https://valkey.io/
+    github: https://github.com/valkey-io/valkey
+    document: https://valkey.io/docs/

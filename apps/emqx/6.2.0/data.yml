@@ -1,0 +1,105 @@
+additionalProperties:
+    formFields:
+        - default: 18083
+          edit: true
+          envKey: PANEL_APP_PORT_HTTP
+          labelEn: Dashboard Port
+          labelZh: Dashboard 控制台端口
+          label:
+            en: Dashboard Port
+            zh: Dashboard 控制台端口
+          required: true
+          rule: paramPort
+          type: number
+        - default: 1883
+          edit: true
+          envKey: EMQX_PORT_1883
+          labelEn: MQTT Port
+          labelZh: MQTT 协议端口
+          label:
+            en: MQTT Port
+            zh: MQTT 协议端口
+          required: true
+          rule: paramPort
+          type: number
+        - default: 8083
+          edit: true
+          envKey: EMQX_PORT_8083
+          labelEn: WebSocket Port
+          labelZh: WebSocket 端口
+          label:
+            en: WebSocket Port
+            zh: WebSocket 端口
+          required: true
+          rule: paramPort
+          type: number
+        - default: 8084
+          edit: true
+          envKey: EMQX_PORT_8084
+          labelEn: WebSocket SSL Port
+          labelZh: WebSocket SSL 端口
+          label:
+            en: WebSocket SSL Port
+            zh: WebSocket SSL 端口
+          required: true
+          rule: paramPort
+          type: number
+        - default: 8883
+          edit: true
+          envKey: EMQX_PORT_8883
+          labelEn: MQTT SSL Port
+          labelZh: MQTT SSL 端口
+          label:
+            en: MQTT SSL Port
+            zh: MQTT SSL 端口
+          required: true
+          rule: paramPort
+          type: number
+        - default: emqx
+          envKey: EMQX_Dashboard_Password
+          labelEn: Dashboard Password
+          labelZh: Dashboard 密码
+          label:
+            en: Dashboard Password
+            zh: Dashboard 密码
+          random: true
+          required: true
+          rule: paramComplexity
+          type: password
+        - default: EMQX_Cookie
+          envKey: EMQX_Cookie
+          labelEn: EMQX Cookie
+          labelZh: EMQX Cookie
+          label:
+            en: EMQX Cookie
+            zh: EMQX Cookie
+          random: true
+          required: true
+          rule: paramCommon
+          type: password
+        - default: "both"
+          envKey: EMQX_LOG_TO
+          labelEn: Log To
+          labelZh: 日志输出目标
+          label:
+            en: Log To
+            zh: 日志输出目标
+          required: true
+          type: select
+          values:
+            - label: Console
+              value: console
+            - label: File
+              value: file
+            - label: Both
+              value: both
+        - default: Asia/Shanghai
+          edit: true
+          envKey: TIME_ZONE
+          labelEn: Time zone
+          labelZh: 时区
+          label:
+            en: Time zone
+            zh: 时区
+          required: true
+          type: text
