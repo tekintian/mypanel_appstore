@@ -29,8 +29,8 @@ additionalProperties:
             en: TCP/UDP Proxy Port Range
             zh: TCP/UDP 代理端口范围
           description:
-            zh: 留空则禁用 TCP/UDP 代理；填写示例 6000-6099（最多 1000 个端口），该范围会同时以 TCP/UDP 方式发布到宿主机，代理站点端口只能从该范围内选择
-            en: Leave empty to disable TCP/UDP proxy; e.g. 6000-6099 (max 1000 ports). The range is published to the host for both TCP and UDP, and proxy site ports can only be chosen from it
+            zh: 留空则禁用 TCP/UDP 代理；填写示例 6000-6099（最多 1000 个端口），起始端口须大于 1024 且不能包含面板端口 9999，该范围会同时以 TCP/UDP 方式发布到宿主机，代理站点端口只能从该范围内选择
+            en: Leave empty to disable TCP/UDP proxy; e.g. 6000-6099 (max 1000 ports). Start port must be greater than 1024 and must not include the panel port 9999. The range is published to the host for both TCP and UDP, and proxy site ports can only be chosen from it
         - default: www
           envKey: WEBSITE_DIR
           labelEn: Website Dir
