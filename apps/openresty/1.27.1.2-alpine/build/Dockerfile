@@ -402,6 +402,7 @@ RUN set -eu; \
         libgcc \
         libstdc++ \
         brotli-libs; \
+    adduser -S -D -H -h /var/www -s /sbin/nologin -G www-data www-data; \
     # 复制 libmaxminddb 运行时库
     if [ -d /usr/local/openresty/maxminddb/lib ]; then \
         cp -r /usr/local/openresty/maxminddb/lib/* /usr/lib/ 2>/dev/null || true; \
