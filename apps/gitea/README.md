@@ -8,3 +8,7 @@
 - **卓越性能**：采用 Go 语言编写，资源占用小、运行速度快。
 - **高可配置**：100+ 配置项，通过灵活的配置满足不同应用场景的需求。
 - **安全稳定**：被⼴泛验证，39k+ GitHub Star、40万+ 安装量、1000+ 贡献者。
+
+https://hub.docker.com/r/gitea/gitea
+
+Please see installation information at https://docs.gitea.com/installation/install-with-docker-rootless/

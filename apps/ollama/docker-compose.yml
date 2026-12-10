@@ -1,6 +1,6 @@
 services:
   ollama:
-    image: ollama/ollama:0.4.7
+    image: alpine/ollama:latest
     container_name: ${CONTAINER_NAME}
     restart: unless-stopped
     ports:

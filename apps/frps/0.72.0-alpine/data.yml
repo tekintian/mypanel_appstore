@@ -1,0 +1,51 @@
+additionalProperties:
+  formFields:
+    - default: 7000
+      envKey: PANEL_APP_PORT_SERVICE
+      labelEn: Service Port
+      labelZh: 服务端口
+      label:
+        en: Service Port
+        zh: 服务端口
+      required: true
+      type: number
+      rule: paramPort
+    - default: 7500
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: Dashboard Port
+      labelZh: Dashboard 端口
+      label:
+        en: Dashboard Port
+        zh: Dashboard 端口
+      required: true
+      type: number
+      rule: paramPort
+    - default: admin
+      envKey: USER_NAME
+      labelEn: Username
+      labelZh: 用户名
+      label:
+        en: Username
+        zh: 用户名
+      required: true
+      type: text
+    - default: admin
+      envKey: PASSWORD
+      labelEn: Password
+      labelZh: 密码
+      label:
+        en: Password
+        zh: 密码
+      required: true
+      random: true
+      rule: paramComplexity
+      type: password
+    - default: 'token123456'
+      envKey: AUTH_TOKEN
+      labelEn: Auth Token
+      labelZh: 密钥
+      label:
+        en: Auth Token
+        zh: 密钥
+      required: true
+      type: text

@@ -2,6 +2,10 @@
 
 **MinIO** 是根据 GNU Affero 通用公共许可证 v3.0 发布的高性能对象存储。它与 Amazon S3 云存储服务 API 兼容。使用 MinIO 为机器学习、分析和应用程序数据工作负载构建高性能基础架构。
 
+alpine 版本 68.21 MB
+https://github.com/alpine-docker/minio
+
+
 ## 主要功能
 
 - **高度可扩展**：MinIO 采用分布式架构，可以轻松扩展以满足不断增长的数据存储需求。您可以根据需要添加新的存储节点，无需中断服务。

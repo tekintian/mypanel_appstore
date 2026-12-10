@@ -1,7 +1,7 @@
 services:
   openclaw:
     container_name: ${CONTAINER_NAME}
-    image: ghcr.io/openclaw/openclaw:latest
+    image: ghcr.io/tekintian/openclaw:main
     restart: unless-stopped
     networks:
       - mypanel-network

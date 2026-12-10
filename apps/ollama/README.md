@@ -1,4 +1,19 @@
+## alpine
+Minimal CPU-only Ollama Docker Image
+
+
+docker rm -f ollama
+docker run -d -p 11434:11434 -v ~/.ollama/root/.ollama --name ollama alpine/ollama
+
+
+Download the models, for example, llama3.2, only run once. It will save the model locally, you can re-use it later.
+docker exec -ti ollama ollama pull llama3.2
+
+https://github.com/alpine-docker/ollama
+
+
 ## 使用说明
+
 
 > 进入 `容器` 列表，找到 Ollama 容器，点击进入终端运行并与 [DeepSeek R1](https://ollama.com/library/deepseek-r1) 聊天：
 

@@ -4,9 +4,7 @@
 
 如果你想要一个可以在本地 7x24 运行的个人 AI 助理，那就是它了。
 
-**扫码加入交流群**
 
-<img alt="扫码加入交流群" src="https://ai.tekin.cn/uploads/qr/wechat.jpg" width="150" height="150">
 
 ## 核心特性
 

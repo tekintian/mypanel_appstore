@@ -29,6 +29,7 @@ services:
       - ./log:/var/log/nginx
       - ./root:/usr/share/nginx/html
       - /etc/localtime:/etc/localtime
+      - ${WEBSITE_DIR}:${WEBSITE_DIR}
       - ${WEBSITE_DIR}:/www
       - ${WEBSITE_DIR}/conf.d:/usr/local/openresty/nginx/conf/conf.d/
       - ${WEBSITE_DIR}/stream.d:/usr/local/openresty/nginx/conf/stream.d/
