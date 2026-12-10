@@ -91,8 +91,8 @@ additionalProperties:
               value: "8.3.37"
             - label: "8.2.36"
               value: "8.2.36"
-            - label: "8.1.33"
-              value: "8.1.33"
+            - label: "8.1.34"
+              value: "8.1.34"
             - label: "8.0.30"
               value: "8.0.30"
         - default: https://mirrors.tuna.tsinghua.edu.cn
@@ -117,4 +117,3 @@ additionalProperties:
           required: true
           rule: paramPort
           type: number
-        

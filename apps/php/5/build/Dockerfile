@@ -1,31 +1,34 @@
 ARG PHP_IMAGE
 FROM ${PHP_IMAGE}
 
+ARG TZ
 ARG PHP_EXTENSIONS
 ARG CONTAINER_PACKAGE_URL
 
+RUN PACKAGE_HOST="${CONTAINER_PACKAGE_URL#http://}" \
+    && PACKAGE_HOST="${PACKAGE_HOST#https://}" \
+    && if [ -n "$PACKAGE_HOST" ]; then \
+         sed -i "s|dl-cdn.alpinelinux.org|${PACKAGE_HOST}|g" /etc/apk/repositories; \
+       fi
 
-COPY data/install-ext /usr/local/bin/
+ADD ./data/install-php-extensions /usr/local/bin/
+RUN chmod uga+x /usr/local/bin/install-php-extensions
+
 COPY ./data /tmp/data
-COPY data/extensions.list /tmp/extensions.list
-RUN chmod uga+x /usr/local/bin/install-ext \
-    && mkdir -p /tmp/data \
-    && while read name url proto ext; do \
-         [ -z "$name" ] && continue; \
-         if ! curl -fsSL --retry 3 --connect-timeout 20 -m 300 -o "/tmp/data/${name}.tgz" "$url"; then \
-           echo "WARN: download failed for ${name}, fallback to pecl install ${ext}"; \
-           continue; \
-         fi; \
-       done < /tmp/extensions.list
+WORKDIR /tmp/data
+RUN chmod +x install.sh \
+    && sh install.sh \
+    && rm -rf /tmp/data
 
-ENV PHP_INI_SCAN_DIR=/usr/local/etc/php/conf.d
 
-RUN install-ext ${PHP_EXTENSIONS}
+RUN apk --no-cache add tzdata \
+    && cp "/usr/share/zoneinfo/$TZ" /etc/localtime \
+    && echo "$TZ" > /etc/timezone
 
-RUN pear config-set php_ini /usr/local/etc/php/php.ini
+RUN curl -o /usr/bin/composer https://mirrors.aliyun.com/composer/composer.phar \
+    && chmod +x /usr/bin/composer
+ENV COMPOSER_HOME=/tmp/composer
 
-RUN usermod -u 1000 www-data && groupmod -g 1000 www-data
-
-ENTRYPOINT ["supervisord", "--nodaemon", "--configuration", "/etc/supervisord.conf"]
+RUN apk --no-cache add shadow && usermod -u 1000 www-data && groupmod -g 1000 www-data
 
 WORKDIR /www
