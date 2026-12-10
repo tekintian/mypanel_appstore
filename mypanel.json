@@ -1,7 +1,7 @@
 {
   "valid": true,
   "violations": [],
-  "lastModified": 1796696113,
+  "lastModified": 1796890648,
   "apps": [
     {
       "icon": "data:image/png;base64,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",
@@ -579,7 +579,7 @@
       "icon": "data:image/png;base64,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",
       "name": "adminer",
       "readMe": "## 产品介绍\n\n**Adminer** 是一个轻量级的数据库管理工具，它允许用户通过简单的Web界面来管理各种类型的数据库，包括MySQL、PostgreSQL、SQLite等。\n\n## 主要功能\n\n- **跨数据库支持**：Adminer支持多种数据库系统，使您可以在一个统一的界面下管理不同类型的数据库。\n- **简单易用**：Adminer拥有直观的用户界面，无需复杂的安装或配置过程，即可快速上手。\n- **数据查询和编辑**：您可以通过Adminer执行SQL查询，查看和编辑数据库中的数据。支持自定义SQL命令。\n- **表格结构管理**：Adminer允许您创建、修改和删除表格，定义字段、主键和索引等。\n- **导入和导出**：可以轻松导入和导出数据，支持多种数据格式，如SQL、CSV和Excel等。\n- **数据库备份**：Adminer允许您创建数据库备份，以确保数据的安全性和可恢复性。\n- **权限管理**：您可以管理数据库用户和权限，控制谁可以访问和修改数据库。\n- **查询历史**：Adminer保存您执行的查询历史，方便后续查看和重复执行。\n- **多语言支持**：Adminer提供多种语言界面，以适应不同用户的需求。\n- **自定义外观**：支持自定义主题和界面样式，以使Adminer适应您的个人偏好。\n- **开源和免费**：Adminer是开源软件，可免费使用和自定义。\n",
-      "lastModified": 1775730546,
+      "lastModified": 1796878114,
       "additionalProperties": {
         "name": "adminer",
         "type": "website",
@@ -610,7 +610,24 @@
       },
       "versions": [
         {
-          "name": "5.4.2-standalone",
+          "name": "4-standalone",
+          "lastModified": 1775730546,
+          "appForm": [
+            {
+              "default": 9853,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "labelEn": "Port",
+              "labelZh": "端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
+        {
+          "name": "5-standalone",
           "lastModified": 1775647792,
           "appForm": [
             {
@@ -631,13 +648,17 @@
           "downloadCallBackUrl": ""
         },
         {
-          "name": "4.8.1",
-          "lastModified": 1775730546,
+          "name": "6-standalone",
+          "lastModified": 1775647792,
           "appForm": [
             {
               "default": 9853,
               "edit": true,
               "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Port",
+                "zh": "端口"
+              },
               "labelEn": "Port",
               "labelZh": "端口",
               "required": true,
@@ -6837,7 +6858,7 @@
       "icon": "data:image/png;base64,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",
       "name": "forgejo",
       "readMe": "## 产品介绍\n\nForgejo 是一个轻量级、隐私优先的自托管 Git 服务平台，由独立社区驱动。项目于 2022 年从 Gitea 分叉而来，旨在提供一个永远独立、自由的软件协作平台，避免大型平台的垄断。Forgejo 提供直观的界面、易于部署的特性，并包含丰富的内置功能，适合个人、团队、公司或社区进行代码托管、项目管理和协作开发。其核心价值在于强调隐私、社区所有权和可定制性，目标用户包括需要自托管 Git 服务的开发者、开源项目维护者以及注重数据控制权的组织。\n\n## 主要功能\n\n- **完整的 Git 托管**：提供完整的 Git 仓库托管功能，支持分支、标签、代码浏览和历史管理等基本操作，可在树莓派等低资源设备上轻松运行。\n- **项目管理与协作**：内置问题追踪、拉取请求、Wiki 文档、看板 (Kanban) 等协作工具，帮助团队高效协调开发进度和沟通。\n- **软件发布与包管理**：通过“发布”功能托管软件下载，并提供包注册表 (Package Registry) 支持 Docker、npm 等多种包管理器的软件发布与分发。\n- **高级功能**：提供丰富的配置选项和主题定制，支持组织与团队权限、CI/CD 集成、代码搜索、LDAP、OAuth 等企业级需求。\n- **去中心化互联(开发中)**：正在开发基于 ActivityPub 的去中心化互联功能，以实现不同 Forgejo 实例之间的互联与协作。\n",
-      "lastModified": 1775647792,
+      "lastModified": 1796879986,
       "additionalProperties": {
         "name": "Forgejo",
         "type": "website",
@@ -6871,7 +6892,261 @@
       },
       "versions": [
         {
-          "name": "14.0.1",
+          "name": "16.0",
+          "lastModified": 1796029403,
+          "appForm": [
+            {
+              "default": 3000,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "HTTP Port",
+                "zh": "HTTP 端口"
+              },
+              "labelEn": "HTTP Port",
+              "labelZh": "HTTP 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 222,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_SSH",
+              "label": {
+                "en": "SSH Port",
+                "zh": "SSH 端口"
+              },
+              "labelEn": "SSH Port",
+              "labelZh": "SSH 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": "false",
+              "envKey": "ROOTLESS",
+              "label": {
+                "en": "Rootless Mode",
+                "zh": "无根模式"
+              },
+              "labelEn": "Rootless Mode",
+              "labelZh": "无根模式",
+              "required": false,
+              "type": "select",
+              "values": [
+                {
+                  "label": "True",
+                  "value": "true"
+                },
+                {
+                  "label": "False",
+                  "value": "false"
+                }
+              ]
+            },
+            {
+              "child": {
+                "default": "",
+                "envKey": "PANEL_DB_HOST",
+                "required": true,
+                "type": "service"
+              },
+              "default": "mysql",
+              "envKey": "PANEL_DB_TYPE",
+              "label": {
+                "en": "Database",
+                "zh": "数据库"
+              },
+              "labelEn": "Database",
+              "labelZh": "数据库",
+              "required": true,
+              "type": "apps",
+              "values": [
+                {
+                  "label": "MySQL",
+                  "value": "mysql"
+                },
+                {
+                  "label": "PostgreSQL",
+                  "value": "postgres"
+                }
+              ]
+            },
+            {
+              "default": "forgejo",
+              "envKey": "PANEL_DB_NAME",
+              "label": {
+                "en": "Database Name",
+                "zh": "数据库名"
+              },
+              "labelEn": "Database Name",
+              "labelZh": "数据库名",
+              "random": true,
+              "required": true,
+              "rule": "paramCommon",
+              "type": "text"
+            },
+            {
+              "default": "forgejo_user",
+              "envKey": "PANEL_DB_USER",
+              "label": {
+                "en": "Database Username",
+                "zh": "数据库用户名"
+              },
+              "labelEn": "Database Username",
+              "labelZh": "数据库用户名",
+              "random": true,
+              "required": true,
+              "rule": "paramCommon",
+              "type": "text"
+            },
+            {
+              "default": "forgejo_pass",
+              "envKey": "PANEL_DB_USER_PASSWORD",
+              "label": {
+                "en": "Database Password",
+                "zh": "数据库密码"
+              },
+              "labelEn": "Database Password",
+              "labelZh": "数据库密码",
+              "random": true,
+              "required": true,
+              "rule": "paramComplexity",
+              "type": "password"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
+        {
+          "name": "15.0",
+          "lastModified": 1796029403,
+          "appForm": [
+            {
+              "default": 3000,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "HTTP Port",
+                "zh": "HTTP 端口"
+              },
+              "labelEn": "HTTP Port",
+              "labelZh": "HTTP 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 222,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_SSH",
+              "label": {
+                "en": "SSH Port",
+                "zh": "SSH 端口"
+              },
+              "labelEn": "SSH Port",
+              "labelZh": "SSH 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": "false",
+              "envKey": "ROOTLESS",
+              "label": {
+                "en": "Rootless Mode",
+                "zh": "无根模式"
+              },
+              "labelEn": "Rootless Mode",
+              "labelZh": "无根模式",
+              "required": false,
+              "type": "select",
+              "values": [
+                {
+                  "label": "True",
+                  "value": "true"
+                },
+                {
+                  "label": "False",
+                  "value": "false"
+                }
+              ]
+            },
+            {
+              "child": {
+                "default": "",
+                "envKey": "PANEL_DB_HOST",
+                "required": true,
+                "type": "service"
+              },
+              "default": "mysql",
+              "envKey": "PANEL_DB_TYPE",
+              "label": {
+                "en": "Database",
+                "zh": "数据库"
+              },
+              "labelEn": "Database",
+              "labelZh": "数据库",
+              "required": true,
+              "type": "apps",
+              "values": [
+                {
+                  "label": "MySQL",
+                  "value": "mysql"
+                },
+                {
+                  "label": "PostgreSQL",
+                  "value": "postgres"
+                }
+              ]
+            },
+            {
+              "default": "forgejo",
+              "envKey": "PANEL_DB_NAME",
+              "label": {
+                "en": "Database Name",
+                "zh": "数据库名"
+              },
+              "labelEn": "Database Name",
+              "labelZh": "数据库名",
+              "random": true,
+              "required": true,
+              "rule": "paramCommon",
+              "type": "text"
+            },
+            {
+              "default": "forgejo_user",
+              "envKey": "PANEL_DB_USER",
+              "label": {
+                "en": "Database Username",
+                "zh": "数据库用户名"
+              },
+              "labelEn": "Database Username",
+              "labelZh": "数据库用户名",
+              "random": true,
+              "required": true,
+              "rule": "paramCommon",
+              "type": "text"
+            },
+            {
+              "default": "forgejo_pass",
+              "envKey": "PANEL_DB_USER_PASSWORD",
+              "label": {
+                "en": "Database Password",
+                "zh": "数据库密码"
+              },
+              "labelEn": "Database Password",
+              "labelZh": "数据库密码",
+              "random": true,
+              "required": true,
+              "rule": "paramComplexity",
+              "type": "password"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
+        {
+          "name": "14.0",
           "lastModified": 1796029403,
           "appForm": [
             {
@@ -7216,7 +7491,7 @@
       "icon": "data:image/png;base64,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",
       "name": "frpc",
       "readMe": "## 产品介绍\n\n**frp（Fast Reverse Proxy）** 是一款开源的高性能反向代理工具，它允许您在不同网络之间建立安全的通信通道，用于实现端口映射、内网穿透和远程访问等多种网络连接需求。\n\n## 主要功能\n\n- **反向代理服务**：frp 允许您将外部流量转发到内部网络中的应用程序或服务，使外部用户可以访问您的内部资源，如Web服务器、数据库或其他应用程序。\n- **端口映射**：您可以使用 frp 轻松设置端口映射，将外部请求转发到内部设备的特定端口，这对于在不同网络之间共享服务非常有用。\n- **内网穿透**：frp 支持内网穿透，使您可以通过公共互联网轻松访问位于受限网络中的设备或服务，无需复杂的网络配置。\n- **TCP/UDP 支持**：frp 不仅支持 TCP 流量的代理，还支持 UDP 流量，适用于各种应用场景，如在线游戏或实时通信。\n- **安全性**：frp 支持使用加密协议来保护数据传输的安全性，如TLS/SSL，以确保通信过程中的数据保密性和完整性。\n- **多用户支持**：frp 允许您配置多个用户和权限，以细粒度控制对代理服务的访问权限，增强安全性。\n- **跨平台**：frp 可在多个操作系统上运行，包括Linux、Windows和macOS，因此适用于各种不同的环境。\n- **开源和自定义配置**：frp 是开源软件，允许您根据特定需求自定义配置，以满足各种使用情况。\n- **活跃的社区支持**：frp 有一个积极的开发社区，提供广泛的文档和支持，以帮助用户快速入门和解决问题。\n",
-      "lastModified": 1775730547,
+      "lastModified": 1796879488,
       "additionalProperties": {
         "name": "frpc",
         "type": "website",
@@ -7246,6 +7521,89 @@
         "batchInstallSupport": false
       },
       "versions": [
+        {
+          "name": "0.72.0-alpine",
+          "lastModified": 1775647792,
+          "appForm": [
+            {
+              "default": "127.0.0.1",
+              "envKey": "SERVER_ADDRESS",
+              "label": {
+                "en": "Server Address",
+                "zh": "服务端IP"
+              },
+              "labelEn": "Server Address",
+              "labelZh": "服务端IP",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "default": 7000,
+              "envKey": "SERVER_PORT",
+              "label": {
+                "en": "Server Port",
+                "zh": "服务端端口"
+              },
+              "labelEn": "Server Port",
+              "labelZh": "服务端端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 7400,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Dashboard Port",
+                "zh": "Dashboard 端口"
+              },
+              "labelEn": "Dashboard Port",
+              "labelZh": "Dashboard 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": "admin",
+              "envKey": "USER_NAME",
+              "label": {
+                "en": "Dashboard Username",
+                "zh": "Dashboard 用户名"
+              },
+              "labelEn": "Dashboard Username",
+              "labelZh": "Dashboard 用户名",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "default": "admin",
+              "envKey": "PASSWORD",
+              "label": {
+                "en": "Dashboard Password",
+                "zh": "Dashboard 密码"
+              },
+              "labelEn": "Dashboard Password",
+              "labelZh": "Dashboard 密码",
+              "random": true,
+              "required": true,
+              "rule": "paramComplexity",
+              "type": "password"
+            },
+            {
+              "default": "token123456",
+              "envKey": "AUTH_TOKEN",
+              "label": {
+                "en": "Auth Token",
+                "zh": "密钥"
+              },
+              "labelEn": "Auth Token",
+              "labelZh": "密钥",
+              "required": true,
+              "type": "text"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
         {
           "name": "0.68.0",
           "lastModified": 1775647792,
@@ -7394,7 +7752,7 @@
       "icon": "data:image/png;base64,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",
       "name": "frps",
       "readMe": "## 产品介绍\n\n**frp（Fast Reverse Proxy）** 是一款开源的高性能反向代理工具，它允许您在不同网络之间建立安全的通信通道，用于实现端口映射、内网穿透和远程访问等多种网络连接需求。\n\n## 主要功能\n\n- **反向代理服务**：frp 允许您将外部流量转发到内部网络中的应用程序或服务，使外部用户可以访问您的内部资源，如Web服务器、数据库或其他应用程序。\n- **端口映射**：您可以使用 frp 轻松设置端口映射，将外部请求转发到内部设备的特定端口，这对于在不同网络之间共享服务非常有用。\n- **内网穿透**：frp 支持内网穿透，使您可以通过公共互联网轻松访问位于受限网络中的设备或服务，无需复杂的网络配置。\n- **TCP/UDP 支持**：frp 不仅支持 TCP 流量的代理，还支持 UDP 流量，适用于各种应用场景，如在线游戏或实时通信。\n- **安全性**：frp 支持使用加密协议来保护数据传输的安全性，如TLS/SSL，以确保通信过程中的数据保密性和完整性。\n- **多用户支持**：frp 允许您配置多个用户和权限，以细粒度控制对代理服务的访问权限，增强安全性。\n- **跨平台**：frp 可在多个操作系统上运行，包括Linux、Windows和macOS，因此适用于各种不同的环境。\n- **开源和自定义配置**：frp 是开源软件，允许您根据特定需求自定义配置，以满足各种使用情况。\n- **活跃的社区支持**：frp 有一个积极的开发社区，提供广泛的文档和支持，以帮助用户快速入门和解决问题。\n",
-      "lastModified": 1775730547,
+      "lastModified": 1796881830,
       "additionalProperties": {
         "name": "frps",
         "type": "website",
@@ -7424,6 +7782,77 @@
         "batchInstallSupport": false
       },
       "versions": [
+        {
+          "name": "0.72.0-alpine",
+          "lastModified": 1775647792,
+          "appForm": [
+            {
+              "default": 7000,
+              "envKey": "PANEL_APP_PORT_SERVICE",
+              "label": {
+                "en": "Service Port",
+                "zh": "服务端口"
+              },
+              "labelEn": "Service Port",
+              "labelZh": "服务端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 7500,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Dashboard Port",
+                "zh": "Dashboard 端口"
+              },
+              "labelEn": "Dashboard Port",
+              "labelZh": "Dashboard 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": "admin",
+              "envKey": "USER_NAME",
+              "label": {
+                "en": "Username",
+                "zh": "用户名"
+              },
+              "labelEn": "Username",
+              "labelZh": "用户名",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "default": "admin",
+              "envKey": "PASSWORD",
+              "label": {
+                "en": "Password",
+                "zh": "密码"
+              },
+              "labelEn": "Password",
+              "labelZh": "密码",
+              "random": true,
+              "required": true,
+              "rule": "paramComplexity",
+              "type": "password"
+            },
+            {
+              "default": "token123456",
+              "envKey": "AUTH_TOKEN",
+              "label": {
+                "en": "Auth Token",
+                "zh": "密钥"
+              },
+              "labelEn": "Auth Token",
+              "labelZh": "密钥",
+              "required": true,
+              "type": "text"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
         {
           "name": "0.68.0",
           "lastModified": 1775647792,
@@ -7739,8 +8168,8 @@
     {
       "icon": "data:image/png;base64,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",
       "name": "gitea",
-      "readMe": "## 产品介绍\n\n**Gitea** 是新一代的代码托管平台，具备基于 Git 的核心代码托管能力和 DevSecOps 延伸能力，为广大软件开发者提供接近 GitHub 的使用体验，并且支持用户开展私有化部署。\n\n## 优势\n\n- **简单易用**：零门槛，线上快速获取和安装，使用体验好。\n- **卓越性能**：采用 Go 语言编写，资源占用小、运行速度快。\n- **高可配置**：100+ 配置项，通过灵活的配置满足不同应用场景的需求。\n- **安全稳定**：被⼴泛验证，39k+ GitHub Star、40万+ 安装量、1000+ 贡献者。\n",
-      "lastModified": 1775730548,
+      "readMe": "## 产品介绍\n\n**Gitea** 是新一代的代码托管平台，具备基于 Git 的核心代码托管能力和 DevSecOps 延伸能力，为广大软件开发者提供接近 GitHub 的使用体验，并且支持用户开展私有化部署。\n\n## 优势\n\n- **简单易用**：零门槛，线上快速获取和安装，使用体验好。\n- **卓越性能**：采用 Go 语言编写，资源占用小、运行速度快。\n- **高可配置**：100+ 配置项，通过灵活的配置满足不同应用场景的需求。\n- **安全稳定**：被⼴泛验证，39k+ GitHub Star、40万+ 安装量、1000+ 贡献者。\n\nhttps://hub.docker.com/r/gitea/gitea\n\nPlease see installation information at https://docs.gitea.com/installation/install-with-docker-rootless/",
+      "lastModified": 1796880539,
       "additionalProperties": {
         "name": "gitea",
         "type": "website",
@@ -7771,7 +8200,7 @@
       },
       "versions": [
         {
-          "name": "25.4.3",
+          "name": "28.4",
           "lastModified": 1775647792,
           "appForm": [
             {
@@ -7867,85 +8296,6 @@
                 "en": "SSH Port",
                 "zh": "SSH 端口"
               },
-              "labelEn": "Port",
-              "labelZh": "SSH 端口",
-              "required": true,
-              "rule": "paramPort",
-              "type": "number"
-            }
-          ],
-          "downloadCallBackUrl": ""
-        },
-        {
-          "name": "22.3.4",
-          "lastModified": 1775730548,
-          "appForm": [
-            {
-              "child": {
-                "default": "",
-                "envKey": "PANEL_DB_HOST",
-                "required": true,
-                "type": "service"
-              },
-              "default": "mysql",
-              "envKey": "PANEL_DB_TYPE",
-              "labelEn": "Database Service",
-              "labelZh": "数据库服务",
-              "required": true,
-              "type": "apps",
-              "values": [
-                {
-                  "label": "MySQL",
-                  "value": "mysql"
-                },
-                {
-                  "label": "PostgreSQL",
-                  "value": "postgres"
-                }
-              ]
-            },
-            {
-              "default": "gitea",
-              "envKey": "PANEL_DB_NAME",
-              "labelEn": "Database",
-              "labelZh": "数据库名",
-              "random": true,
-              "required": true,
-              "rule": "paramCommon",
-              "type": "text"
-            },
-            {
-              "default": "gitea",
-              "envKey": "PANEL_DB_USER",
-              "labelEn": "User",
-              "labelZh": "数据库用户",
-              "random": true,
-              "required": true,
-              "rule": "paramCommon",
-              "type": "text"
-            },
-            {
-              "default": "gitea",
-              "envKey": "PANEL_DB_USER_PASSWORD",
-              "labelEn": "Password",
-              "labelZh": "数据库用户密码",
-              "random": true,
-              "required": true,
-              "rule": "paramComplexity",
-              "type": "password"
-            },
-            {
-              "default": 3000,
-              "envKey": "PANEL_APP_PORT_HTTP",
-              "labelEn": "Port",
-              "labelZh": "HTTP 端口",
-              "required": true,
-              "rule": "paramPort",
-              "type": "number"
-            },
-            {
-              "default": 222,
-              "envKey": "PANEL_APP_PORT_SSH",
               "labelEn": "Port",
               "labelZh": "SSH 端口",
               "required": true,
@@ -8197,6 +8547,148 @@
           "name": "1.21",
           "lastModified": 1775647792,
           "appForm": [],
+          "downloadCallBackUrl": ""
+        }
+      ]
+    },
+    {
+      "icon": "data:image/png;base64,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",
+      "name": "gogs",
+      "readMe": "## Gogs 简介\n\n**Gogs（Go Git Service）** 是一款用 Go 语言编写的**轻量级、自托管（自助式）Git 服务**，采用 MIT 开源协议。它的目标是以最简单、最快速、最轻松的方式搭建私有的 Git 代码托管服务，让个人和中小团队在自有服务器上运行一个功能完备的代码管理平台[citation:4][citation:11]。\n\n**核心特点：**\n\n- **轻量低耗**：单个二进制文件即可运行，空载内存约 50～100MB，最低 512MB 内存（甚至有 64MB 容器运行案例）即可流畅工作，树莓派、NAS 均可承载[citation:8][citation:10]\n- **跨平台**：Go 语言支持的所有平台均可运行，包括 Linux、macOS、Windows 及 ARM 架构[citation:2][citation:4]\n- **极易安装**：提供二进制包、Docker、Vagrant、包管理器等多种部署方式，Web 向导式初始化[citation:2][citation:3]\n- **功能完备**：仓库管理、Issue（工单）、Pull Request（合并请求）、Wiki、受保护分支、Web 编辑器、Git LFS、Webhooks、组织/团队权限等[citation:4][citation:10]\n- **多种数据库与认证**：支持 SQLite3、MySQL、PostgreSQL、TiDB；认证支持 LDAP、SMTP、反向代理、OAuth2、双因素认证[citation:3][citation:4]\n- **多语言**：内置超过 31 种语言的本地化界面[citation:4]\n\n**定位**：并非要替代功能最全面的 GitLab，而是专注成为**最易于部署和运行的私有 Git 托管方案**，适合个人开发者、小型团队和资源有限的环境[citation:5]。\n\n- 项目地址：https://github.com/gogs/gogs\n- 官网/文档：https://gogs.io/\n\n\n",
+      "lastModified": 1796881447,
+      "additionalProperties": {
+        "name": "gogs",
+        "type": "website",
+        "key": "gogs",
+        "tags": null,
+        "shortDescZh": "**Gogs（Go Git Service）** 是一款用 Go 语言编写的**轻量级、自托管（自助式\ufffd\ufffd...",
+        "shortDescEn": "**Gogs（Go Git Service）** 是一款用 Go 语言编写的**轻量级、自托管（自助式\ufffd\ufffd...",
+        "description": {
+          "zh": "",
+          "en": ""
+        },
+        "required": null,
+        "crossVersionUpdate": true,
+        "limit": 0,
+        "recommend": 9999,
+        "website": "",
+        "github": "",
+        "document": "",
+        "architectures": [
+          "amd64",
+          "arm64"
+        ],
+        "memoryRequired": 0,
+        "gpuSupport": false,
+        "version": 0,
+        "deprecated": false,
+        "batchInstallSupport": false
+      },
+      "versions": [
+        {
+          "name": "0.14.4",
+          "lastModified": 1775647792,
+          "appForm": [
+            {
+              "child": {
+                "default": "",
+                "envKey": "PANEL_DB_HOST",
+                "required": true,
+                "type": "service"
+              },
+              "default": "mysql",
+              "envKey": "PANEL_DB_TYPE",
+              "label": {
+                "en": "Database Service",
+                "zh": "数据库服务"
+              },
+              "labelEn": "Database Service",
+              "labelZh": "数据库服务",
+              "required": true,
+              "type": "apps",
+              "values": [
+                {
+                  "label": "MySQL",
+                  "value": "mysql"
+                },
+                {
+                  "label": "PostgreSQL",
+                  "value": "postgres"
+                },
+                {
+                  "label": "MariaDB",
+                  "value": "mariadb"
+                }
+              ]
+            },
+            {
+              "default": "gitea",
+              "envKey": "PANEL_DB_NAME",
+              "label": {
+                "en": "Database",
+                "zh": "数据库"
+              },
+              "labelEn": "Database",
+              "labelZh": "数据库名",
+              "random": true,
+              "required": true,
+              "rule": "paramCommon",
+              "type": "text"
+            },
+            {
+              "default": "gitea",
+              "envKey": "PANEL_DB_USER",
+              "label": {
+                "en": "Database User",
+                "zh": "数据库用户"
+              },
+              "labelEn": "Database User",
+              "labelZh": "数据库用户",
+              "random": true,
+              "required": true,
+              "rule": "paramCommon",
+              "type": "text"
+            },
+            {
+              "default": "gitea",
+              "envKey": "PANEL_DB_USER_PASSWORD",
+              "label": {
+                "en": "Database Password",
+                "zh": "数据库密码"
+              },
+              "labelEn": "Database Password",
+              "labelZh": "数据库密码",
+              "random": true,
+              "required": true,
+              "type": "password"
+            },
+            {
+              "default": 3000,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "HTTP Port",
+                "zh": "HTTP 端口"
+              },
+              "labelEn": "Port",
+              "labelZh": "HTTP 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 222,
+              "envKey": "PANEL_APP_PORT_SSH",
+              "label": {
+                "en": "SSH Port",
+                "zh": "SSH 端口"
+              },
+              "labelEn": "Port",
+              "labelZh": "SSH 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            }
+          ],
           "downloadCallBackUrl": ""
         }
       ]
@@ -15104,8 +15596,8 @@
     {
       "icon": "data:image/png;base64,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",
       "name": "minio",
-      "readMe": "## 产品介绍\n\n**MinIO** 是根据 GNU Affero 通用公共许可证 v3.0 发布的高性能对象存储。它与 Amazon S3 云存储服务 API 兼容。使用 MinIO 为机器学习、分析和应用程序数据工作负载构建高性能基础架构。\n\n## 主要功能\n\n- **高度可扩展**：MinIO 采用分布式架构，可以轻松扩展以满足不断增长的数据存储需求。您可以根据需要添加新的存储节点，无需中断服务。\n- **高性能**：MinIO 具有卓越的性能，能够提供高速的对象存储服务。它支持并行读写操作，同时具备低延迟，适用于需要快速访问大量数据的应用。\n- **数据安全**：MinIO 提供数据加密和访问控制功能，以确保数据的安全性和隐私保护。您可以使用SSL/TLS进行数据传输加密，并配置访问策略以限制访问权限。\n- **S3兼容性**：MinIO 与Amazon S3兼容，这意味着您可以使用现有的S3工具和应用程序与MinIO进行集成。这种兼容性使得迁移和扩展现有S3工作负载变得更加容易。\n- **多租户支持**：MinIO 支持多租户环境，允许您在单个MinIO实例中为不同的组织或用户提供独立的存储空间和访问控制。\n- **版本控制**：MinIO 支持对象版本控制，您可以保留和管理对象的不同版本，以便进行数据恢复和审计。\n- **分层存储**：MinIO 支持将数据存储在不同的后端存储系统上，包括本地磁盘、云存储和对象存储设备，以实现灵活的数据存储架构。\n- **开源和社区支持**：MinIO 是开源项目，拥有活跃的社区支持。您可以自由地使用、修改和分发MinIO，同时从社区的知识和资源中获益。\n",
-      "lastModified": 1796301162,
+      "readMe": "## 产品介绍\n\n**MinIO** 是根据 GNU Affero 通用公共许可证 v3.0 发布的高性能对象存储。它与 Amazon S3 云存储服务 API 兼容。使用 MinIO 为机器学习、分析和应用程序数据工作负载构建高性能基础架构。\n\nalpine 版本 68.21 MB\nhttps://github.com/alpine-docker/minio\n\n\n## 主要功能\n\n- **高度可扩展**：MinIO 采用分布式架构，可以轻松扩展以满足不断增长的数据存储需求。您可以根据需要添加新的存储节点，无需中断服务。\n- **高性能**：MinIO 具有卓越的性能，能够提供高速的对象存储服务。它支持并行读写操作，同时具备低延迟，适用于需要快速访问大量数据的应用。\n- **数据安全**：MinIO 提供数据加密和访问控制功能，以确保数据的安全性和隐私保护。您可以使用SSL/TLS进行数据传输加密，并配置访问策略以限制访问权限。\n- **S3兼容性**：MinIO 与Amazon S3兼容，这意味着您可以使用现有的S3工具和应用程序与MinIO进行集成。这种兼容性使得迁移和扩展现有S3工作负载变得更加容易。\n- **多租户支持**：MinIO 支持多租户环境，允许您在单个MinIO实例中为不同的组织或用户提供独立的存储空间和访问控制。\n- **版本控制**：MinIO 支持对象版本控制，您可以保留和管理对象的不同版本，以便进行数据恢复和审计。\n- **分层存储**：MinIO 支持将数据存储在不同的后端存储系统上，包括本地磁盘、云存储和对象存储设备，以实现灵活的数据存储架构。\n- **开源和社区支持**：MinIO 是开源项目，拥有活跃的社区支持。您可以自由地使用、修改和分发MinIO，同时从社区的知识和资源中获益。\n",
+      "lastModified": 1796876571,
       "additionalProperties": {
         "name": "minio",
         "type": "website",
@@ -15343,6 +15835,123 @@
         },
         {
           "name": "2025-09-07",
+          "lastModified": 1775647792,
+          "appForm": [
+            {
+              "default": "minio",
+              "envKey": "PANEL_MINIO_ROOT_USER",
+              "label": {
+                "en": "User",
+                "zh": "用户"
+              },
+              "labelEn": "User",
+              "labelZh": "用户",
+              "random": true,
+              "required": true,
+              "rule": "paramCommon",
+              "type": "text"
+            },
+            {
+              "default": "minio",
+              "envKey": "PANEL_MINIO_ROOT_PASSWORD",
+              "label": {
+                "en": "Password",
+                "zh": "密码"
+              },
+              "labelEn": "Password",
+              "labelZh": "密码",
+              "random": true,
+              "required": true,
+              "rule": "paramComplexity",
+              "type": "password"
+            },
+            {
+              "default": 9001,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Port",
+                "zh": "端口"
+              },
+              "labelEn": "Port",
+              "labelZh": "端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 9000,
+              "envKey": "PANEL_APP_PORT_API",
+              "label": {
+                "en": "API port",
+                "zh": "API 端口"
+              },
+              "labelEn": "Port",
+              "labelZh": "API 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": "12h",
+              "envKey": "MINIO_BROWSER_SESSION_DURATION",
+              "label": {
+                "en": "Session duration",
+                "zh": "会话持续时间"
+              },
+              "labelEn": "Session duration",
+              "labelZh": "会话持续时间 (s/秒 m/分钟 h/小时 d/天)",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "default": "on",
+              "envKey": "MINIO_BROWSER",
+              "label": {
+                "en": "Enable WebUI",
+                "zh": "启用 WebUI"
+              },
+              "labelEn": "Enable WebUI",
+              "labelZh": "启用WebUI",
+              "required": true,
+              "type": "select",
+              "values": [
+                {
+                  "label": "ON",
+                  "value": "on"
+                },
+                {
+                  "label": "OFF",
+                  "value": "off"
+                }
+              ]
+            },
+            {
+              "default": "on",
+              "envKey": "MINIO_BROWSER_LOGIN_ANIMATION",
+              "label": {
+                "en": "WebUI login animation",
+                "zh": "WebUI 登录动画"
+              },
+              "labelEn": "WebUI login animation",
+              "labelZh": "WebUI 登录动画",
+              "required": true,
+              "type": "select",
+              "values": [
+                {
+                  "label": "ON",
+                  "value": "on"
+                },
+                {
+                  "label": "OFF",
+                  "value": "off"
+                }
+              ]
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
+        {
+          "name": "2025-10-15-alpine",
           "lastModified": 1775647792,
           "appForm": [
             {
@@ -20303,15 +20912,15 @@
     {
       "icon": "data:image/png;base64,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",
       "name": "ollama",
-      "readMe": "## 使用说明\n\n\u003e 进入 `容器` 列表，找到 Ollama 容器，点击进入终端运行并与 [DeepSeek R1](https://ollama.com/library/deepseek-r1) 聊天：\n\n```bash\nollama run deepseek-r1:1.5b\n```\n\n## 模型库\n\nOllama 支持 [ollama.com/library](https://ollama.com/library) 上提供的一系列模型\n\n\u003e 注意：您应该至少有 8 GB 可用 RAM 来运行 7B 型号，16 GB 来运行 13B 型号，32 GB 来运行 33B 型号。\n\n## 产品介绍\n\n**Ollama** 是一个开源的大型语言模型服务，提供了类似 OpenAI 的 API 接口和聊天界面，可以非常方便地部署最新版本的 GPT 模型并通过接口使用。支持热加载模型文件，无需重新启动即可切换不同的模型。\n",
-      "lastModified": 1775730549,
+      "readMe": "## alpine\nMinimal CPU-only Ollama Docker Image\n\n\ndocker rm -f ollama\ndocker run -d -p 11434:11434 -v ~/.ollama/root/.ollama --name ollama alpine/ollama\n\n\nDownload the models, for example, llama3.2, only run once. It will save the model locally, you can re-use it later.\ndocker exec -ti ollama ollama pull llama3.2\n\nhttps://github.com/alpine-docker/ollama\n\n\n## 使用说明\n\n\n\u003e 进入 `容器` 列表，找到 Ollama 容器，点击进入终端运行并与 [DeepSeek R1](https://ollama.com/library/deepseek-r1) 聊天：\n\n```bash\nollama run deepseek-r1:1.5b\n```\n\n## 模型库\n\nOllama 支持 [ollama.com/library](https://ollama.com/library) 上提供的一系列模型\n\n\u003e 注意：您应该至少有 8 GB 可用 RAM 来运行 7B 型号，16 GB 来运行 13B 型号，32 GB 来运行 33B 型号。\n\n## 产品介绍\n\n**Ollama** 是一个开源的大型语言模型服务，提供了类似 OpenAI 的 API 接口和聊天界面，可以非常方便地部署最新版本的 GPT 模型并通过接口使用。支持热加载模型文件，无需重新启动即可切换不同的模型。\n",
+      "lastModified": 1796875689,
       "additionalProperties": {
         "name": "ollama",
         "type": "website",
         "key": "ollama",
         "tags": null,
-        "shortDescZh": "ollama run deepseek-r1:1.5b",
-        "shortDescEn": "ollama run deepseek-r1:1.5b",
+        "shortDescZh": "Minimal CPU-only Ollama Docker Image",
+        "shortDescEn": "Minimal CPU-only Ollama Docker Image",
         "description": {
           "zh": "",
           "en": ""
@@ -20335,7 +20944,7 @@
       },
       "versions": [
         {
-          "name": "0.20.3",
+          "name": "0.40.21",
           "lastModified": 1775647792,
           "appForm": [
             {
@@ -20356,13 +20965,34 @@
           "downloadCallBackUrl": ""
         },
         {
-          "name": "0.4.7",
+          "name": "0.40.18",
           "lastModified": 1775730549,
           "appForm": [
             {
               "default": 11434,
               "edit": true,
               "envKey": "PANEL_APP_PORT_HTTP",
+              "labelEn": "Port",
+              "labelZh": "端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
+        {
+          "name": "0.40.21-alpine",
+          "lastModified": 1775647792,
+          "appForm": [
+            {
+              "default": 11434,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Port",
+                "zh": "端口"
+              },
               "labelEn": "Port",
               "labelZh": "端口",
               "required": true,
@@ -20887,7 +21517,7 @@
     {
       "icon": "data:image/png;base64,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",
       "name": "openclaw",
-      "readMe": "## 产品介绍\n\n**OpenClaw** 是一个运行在你自己设备上的 **个人 AI 助理**。它可以在你已经使用的各种沟通渠道中与你对话，包括：飞书、钉钉、企业微信、QQ、WhatsApp、Telegram、Slack、Discord、Google Chat、Signal、iMessage、Microsoft Teams、WebChat等。\n\n如果你想要一个可以在本地 7x24 运行的个人 AI 助理，那就是它了。\n\n**扫码加入交流群**\n\n\u003cimg alt=\"扫码加入交流群\" src=\"https://ai.tekin.cn/uploads/qr/wechat.jpg\" width=\"150\" height=\"150\"\u003e\n\n## 核心特性\n\n- **Local-first Gateway** — 本地优先的网关架构，统一管理会话、渠道、工具和事件的单一控制平面。\n- **多渠道收件箱** — 原生支持 WhatsApp、Telegram、Slack、Discord、Google Chat、Signal、iMessage、BlueBubbles、Microsoft Teams、Matrix、Zalo、Zalo Personal、WebChat，以及 macOS、iOS / Android。\n- **多 Agent 路由** — 可将不同的接入渠道 / 账号 / 对象路由到相互隔离的 Agent，实现工作区级别和 Agent 级别的会话隔离。\n- **语音唤醒与对话模式** — 在 macOS / iOS / Android 上提供始终在线的语音交互能力，集成 ElevenLabs。\n- **实时 Canvas** — 基于 A2UI 的可视化工作区，由 Agent 驱动，支持实时渲染和交互。\n- **一等公民级工具系统** — 内置浏览器、Canvas、节点（Nodes）、定时任务（Cron）、会话管理，以及 Discord / Slack 行为操作。\n- **配套客户端应用** — 提供 macOS 菜单栏应用，以及 iOS / Android 节点应用。\n- **引导式上手与技能系统** — 通过向导完成初始化，内置并支持托管 / 工作区级技能（Skills）管理。\n\n## 公共模型提供商和模型\n\n- MiniMax: `minimax/MiniMax-M2.1`\n- DeepSeek: `deepseek/deepseek-chat`\n- Qwen: `qwen/qwen2.5-coder-32b-instruct`\n- Moonshot (Kimi): `moonshot/kimi-k2.5`\n- ZAI (GLM): `zai/glm-4.7`\n- OpenAI: `openai/gpt-4o-mini`\n- Anthropic: `anthropic/claude-3-7-sonnet`\n- Gemini: `gemini/gemini-1.5-pro`\n- Groq: `groq/llama-3.1-70b-versatile`\n- Mistral: `mistral/large-latest`\n- Cohere: `cohere/command-r-plus`\n\n## 本地 Ollama 模型配置\n\n### 1. 安装 Ollama\n\n1. 在 MyPanel 应用商店安装 Ollama ，打开 **AI - 模型** 菜单，添加模型。\n2. 尽量使用较新的模型，推荐如下：\n    - qwen3-coder:30b\n    - glm-4.7\n    - gpt-oss:20b\n    - gpt-oss:120b\n\n\u003e 旧模型大概率不适配，会导致 OpenClaw 无法正常工作。\n\n### 2. 安装 OpenClaw\n\n1. **API Key**：填入任意英文字符即可。\n2. **Base URL**：使用容器名称或 IP 地址，例如：`http://\u003collama容器名称或者 IP 地址\u003e:11434/v1`\n3. **模型配置**：格式为 `ollama/\u003c模型名称\u003e`，例如：`ollama/qwen3:14b`\n\n## 获取 OpenClaw Token\n\n进入安装目录的 `data/conf` 文件夹，点击 **openclaw.json** 文件，复制其中 \"gateway.auth.token\" 的值，用作访问 OpenClaw 应用时的 Token。\n\n```json\n  \"gateway\": {\n    \"mode\": \"local\",\n    \"auth\": {\n      \"mode\": \"token\",\n      \"token\": \"c9917c5a066beeb26266d09baed99495e7563b33c771e89a\"\n    },\n  }\n```\n\n## 访问 OpenClaw\n\n找到 OpenClaw 应用，点击 **跳转** 按钮，在新打开的浏览器地址栏中，在 URL 后添加 `?token=你的 OpenClaw Token`。\n成功进入后，即可在 Chat 页面与 OpenClaw 进行对话了。\n",
+      "readMe": "## 产品介绍\n\n**OpenClaw** 是一个运行在你自己设备上的 **个人 AI 助理**。它可以在你已经使用的各种沟通渠道中与你对话，包括：飞书、钉钉、企业微信、QQ、WhatsApp、Telegram、Slack、Discord、Google Chat、Signal、iMessage、Microsoft Teams、WebChat等。\n\n如果你想要一个可以在本地 7x24 运行的个人 AI 助理，那就是它了。\n\n\n\n## 核心特性\n\n- **Local-first Gateway** — 本地优先的网关架构，统一管理会话、渠道、工具和事件的单一控制平面。\n- **多渠道收件箱** — 原生支持 WhatsApp、Telegram、Slack、Discord、Google Chat、Signal、iMessage、BlueBubbles、Microsoft Teams、Matrix、Zalo、Zalo Personal、WebChat，以及 macOS、iOS / Android。\n- **多 Agent 路由** — 可将不同的接入渠道 / 账号 / 对象路由到相互隔离的 Agent，实现工作区级别和 Agent 级别的会话隔离。\n- **语音唤醒与对话模式** — 在 macOS / iOS / Android 上提供始终在线的语音交互能力，集成 ElevenLabs。\n- **实时 Canvas** — 基于 A2UI 的可视化工作区，由 Agent 驱动，支持实时渲染和交互。\n- **一等公民级工具系统** — 内置浏览器、Canvas、节点（Nodes）、定时任务（Cron）、会话管理，以及 Discord / Slack 行为操作。\n- **配套客户端应用** — 提供 macOS 菜单栏应用，以及 iOS / Android 节点应用。\n- **引导式上手与技能系统** — 通过向导完成初始化，内置并支持托管 / 工作区级技能（Skills）管理。\n\n## 公共模型提供商和模型\n\n- MiniMax: `minimax/MiniMax-M2.1`\n- DeepSeek: `deepseek/deepseek-chat`\n- Qwen: `qwen/qwen2.5-coder-32b-instruct`\n- Moonshot (Kimi): `moonshot/kimi-k2.5`\n- ZAI (GLM): `zai/glm-4.7`\n- OpenAI: `openai/gpt-4o-mini`\n- Anthropic: `anthropic/claude-3-7-sonnet`\n- Gemini: `gemini/gemini-1.5-pro`\n- Groq: `groq/llama-3.1-70b-versatile`\n- Mistral: `mistral/large-latest`\n- Cohere: `cohere/command-r-plus`\n\n## 本地 Ollama 模型配置\n\n### 1. 安装 Ollama\n\n1. 在 MyPanel 应用商店安装 Ollama ，打开 **AI - 模型** 菜单，添加模型。\n2. 尽量使用较新的模型，推荐如下：\n    - qwen3-coder:30b\n    - glm-4.7\n    - gpt-oss:20b\n    - gpt-oss:120b\n\n\u003e 旧模型大概率不适配，会导致 OpenClaw 无法正常工作。\n\n### 2. 安装 OpenClaw\n\n1. **API Key**：填入任意英文字符即可。\n2. **Base URL**：使用容器名称或 IP 地址，例如：`http://\u003collama容器名称或者 IP 地址\u003e:11434/v1`\n3. **模型配置**：格式为 `ollama/\u003c模型名称\u003e`，例如：`ollama/qwen3:14b`\n\n## 获取 OpenClaw Token\n\n进入安装目录的 `data/conf` 文件夹，点击 **openclaw.json** 文件，复制其中 \"gateway.auth.token\" 的值，用作访问 OpenClaw 应用时的 Token。\n\n```json\n  \"gateway\": {\n    \"mode\": \"local\",\n    \"auth\": {\n      \"mode\": \"token\",\n      \"token\": \"c9917c5a066beeb26266d09baed99495e7563b33c771e89a\"\n    },\n  }\n```\n\n## 访问 OpenClaw\n\n找到 OpenClaw 应用，点击 **跳转** 按钮，在新打开的浏览器地址栏中，在 URL 后添加 `?token=你的 OpenClaw Token`。\n成功进入后，即可在 Chat 页面与 OpenClaw 进行对话了。\n",
       "lastModified": 1796388289,
       "additionalProperties": {
         "name": "OpenClaw",
@@ -21681,8 +22311,8 @@
             {
               "default": "",
               "description": {
-                "en": "Leave empty to disable TCP/UDP proxy; e.g. 6000-6099 (max 1000 ports). The range is published to the host for both TCP and UDP, and proxy site ports can only be chosen from it",
-                "zh": "留空则禁用 TCP/UDP 代理；填写示例 6000-6099（最多 1000 个端口），该范围会同时以 TCP/UDP 方式发布到宿主机，代理站点端口只能从该范围内选择"
+                "en": "Leave empty to disable TCP/UDP proxy; e.g. 6000-6099 (max 1000 ports). Start port must be greater than 1024 and must not include the panel port 9999. The range is published to the host for both TCP and UDP, and proxy site ports can only be chosen from it",
+                "zh": "留空则禁用 TCP/UDP 代理；填写示例 6000-6099（最多 1000 个端口），起始端口须大于 1024 且不能包含面板端口 9999，该范围会同时以 TCP/UDP 方式发布到宿主机，代理站点端口只能从该范围内选择"
               },
               "envKey": "PANEL_APP_STREAM_PORT_RANGE",
               "label": {
@@ -21845,7 +22475,7 @@
       "icon": "data:image/png;base64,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",
       "name": "openvpn",
       "readMe": "## 使用说明\n\n管理界面地址: `https://IP:控制台端口/admin`\n默认用户: `openvpn`\n密码: `可以在 Docker 容器日志中找到（首次初始化运行时生成）`\n\n\u003e 可以通过查找 `pass` 关键字获取初始密码\n\n类似: `Auto-generated pass = \"WHjoYsAd9Ha9m\". Setting in db...`\n",
-      "lastModified": 1775647793,
+      "lastModified": 1796882712,
       "additionalProperties": {
         "name": "OpenVPN",
         "type": "website",
@@ -21880,6 +22510,104 @@
       "versions": [
         {
           "name": "latest",
+          "lastModified": 1775647793,
+          "appForm": [
+            {
+              "default": 943,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Console Port",
+                "zh": "控制台端口"
+              },
+              "labelEn": "Console Port",
+              "labelZh": "控制台端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 443,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTPS",
+              "label": {
+                "en": "HTTPS Port",
+                "zh": "HTTPS 端口"
+              },
+              "labelEn": "HTTPS Port",
+              "labelZh": "HTTPS 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 1194,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_UDP",
+              "label": {
+                "en": "UDP Port",
+                "zh": "UDP 端口"
+              },
+              "labelEn": "UDP Port",
+              "labelZh": "UDP 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
+        {
+          "name": "3.2.4-f3c295a7-Ubuntu26",
+          "lastModified": 1775647793,
+          "appForm": [
+            {
+              "default": 943,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Console Port",
+                "zh": "控制台端口"
+              },
+              "labelEn": "Console Port",
+              "labelZh": "控制台端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 443,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTPS",
+              "label": {
+                "en": "HTTPS Port",
+                "zh": "HTTPS 端口"
+              },
+              "labelEn": "HTTPS Port",
+              "labelZh": "HTTPS 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 1194,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_UDP",
+              "label": {
+                "en": "UDP Port",
+                "zh": "UDP 端口"
+              },
+              "labelEn": "UDP Port",
+              "labelZh": "UDP 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
+        {
+          "name": "2.14.1-ff013d4d-Ubuntu22",
           "lastModified": 1775647793,
           "appForm": [
             {
@@ -26922,7 +27650,7 @@
       "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAAEsBAMAAACLU5NGAAAAAXNSR0IArs4c6QAAABhQTFRFR3BM/2cA/2cA/2YA/2YA/2YA/2YA/2YA9FRjeAAAAAd0Uk5TACE+fbC84UTzjycAAALGSURBVHja7d3LbxJRFIDxAxTcjjbKFh+R7dTXbDHWdEslli00UbYFhnv+fd1Y7WTOrcBMz23yfWFL8uPcmwmBeciful9XWu3HmdzXmyutFmYjaaqe1vZN4hVa164pV3el9U0k1lutr5RmKtQoZNERWy0bWkKzRfzD2J+mgcZqthOzrtpNpYFWajcSq4Habdtcw/gqFmoX5Pj6GmkjVnONDvnohhqpFKOOxpo0cniwCwctvd60zNLDWGs5uguNlUl9J76s0UGsDSxYsGDBggXrYVgZ02JaTItpMS1YsGDBggULFixYsGDBggULFixYsGDBggULFixYsGDBggULVmMsYVpMi2kxLaYFCxYsWLBgwYKV1vetfponpg801rZtVi71DX1Z04Muew6tsuxd0tF4ecuskBk7Pt6yZZZeHvImDVnLrDAybjMS77pllpZncqcse/ZR72/28ul+GSy7sPr5+6VtN8sMlnNlliRLN2myNE+TtUmTFdJkaZ4ma5Ema5Mmawtrj0pYsGDBggULFixYsGDBggULFixYsGDBggULFixYsGDBglUtfHl1t9fzBFjlSKp1Prmy7CdsFd6s3HiKly9rK/U992XlBquz8mSVYjX2ZC3EqufJysVs5ccKYlf4sbZi98SPtRa7vh9rIXY9P9ZU7Lp+rMnjY3VgVcqZFiz2Fiz2FosIi70Fi70Fi73FIsL6373FbxD7sPh9q9JNmqyN2A38WKXYDf1YIROziyT/LuioI2stVieerCBWhSdLp+bB1JW1M1hjX5YujWOpM0s/G39VO7P0nVQ7nas/S3fn7//twxUns8CCBQsWLFiwYMGCBQsWLFiwYMGCBQsWLFiwYMGCBQvWA7MKTaht6qyhJtTauBTVualx0otzI7ltrsm0k7+90GRaGvcc8C1kxi0afLs0Hv3k27VUOj3/7t7s9plUvwBqtUqXAV9kjwAAAABJRU5ErkJggg==",
       "name": "rabbitmq",
       "readMe": "## 产品介绍\n\n**RabbitMQ** 是一个开源的消息队列中间件，它提供了强大的消息传递功能，用于分布式应用程序之间的通信。\n\n## 主要功能\n\n- **消息队列**：RabbitMQ 允许应用程序在分布式系统中通过消息队列进行异步通信。它可用于解耦生产者和消费者之间的组件，从而提高系统的可伸缩性和灵活性。\n- **消息路由**：RabbitMQ 支持多种消息路由模式，包括直接交换、主题交换和扇出交换等，允许消息根据不同的规则被路由到不同的队列中。\n- **可靠性**：RabbitMQ 提供了可靠的消息传递机制，确保消息在发送和接收之间不会丢失。它支持消息确认和持久性，以保证消息的可靠性传递。\n- **延迟队列**：RabbitMQ 支持延迟队列，允许将消息推送到队列并在指定的延迟时间后再进行处理。这对于实现定时任务和调度非常有用。\n- **高可用性**：RabbitMQ 可以配置为具有高可用性，通过镜像队列和集群模式来确保即使出现节点故障也不会丢失消息。\n- **插件系统**：RabbitMQ 具有丰富的插件系统，可以扩展其功能，包括管理界面、身份验证和授权插件等。\n- **多种客户端库**：RabbitMQ 支持多种编程语言的客户端库，包括Java、Python、Ruby、C#等，使开发者能够轻松地与消息队列进行交互。\n- **可视化管理界面**：RabbitMQ 提供了一个易于使用的 Web 管理界面，用于监控队列、交换、连接和节点的状态，以及进行配置和管理操作。\n",
-      "lastModified": 1775730550,
+      "lastModified": 1796874533,
       "additionalProperties": {
         "name": "rabbitmq",
         "type": "website",
@@ -26953,7 +27681,93 @@
       },
       "versions": [
         {
-          "name": "4.2.5-management-alpine",
+          "name": "4.0-management-alpine",
+          "lastModified": 1775730550,
+          "appForm": [
+            {
+              "default": "rabbitmq",
+              "envKey": "RABBITMQ_DEFAULT_USER",
+              "labelEn": "RabbitMQ User",
+              "labelZh": "管理员",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "default": "rabbitmq",
+              "envKey": "RABBITMQ_DEFAULT_PASS",
+              "labelEn": "RabbitMQ User Password",
+              "labelZh": "管理员密码",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "default": 15672,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "labelEn": "Dashboard Port",
+              "labelZh": "Dashboard 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 5672,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_SERVICE",
+              "labelEn": "Service Port",
+              "labelZh": "服务端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
+        {
+          "name": "4.2-management-alpine",
+          "lastModified": 1775730550,
+          "appForm": [
+            {
+              "default": "rabbitmq",
+              "envKey": "RABBITMQ_DEFAULT_USER",
+              "labelEn": "RabbitMQ User",
+              "labelZh": "管理员",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "default": "rabbitmq",
+              "envKey": "RABBITMQ_DEFAULT_PASS",
+              "labelEn": "RabbitMQ User Password",
+              "labelZh": "管理员密码",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "default": 15672,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "labelEn": "Dashboard Port",
+              "labelZh": "Dashboard 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 5672,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_SERVICE",
+              "labelEn": "Service Port",
+              "labelZh": "服务端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
+        {
+          "name": "4.3-management-alpine",
           "lastModified": 1775647793,
           "appForm": [
             {
@@ -27012,12 +27826,16 @@
           "downloadCallBackUrl": ""
         },
         {
-          "name": "4.0.4-management-alpine",
-          "lastModified": 1775730550,
+          "name": "4.4-management-alpine",
+          "lastModified": 1775647793,
           "appForm": [
             {
               "default": "rabbitmq",
               "envKey": "RABBITMQ_DEFAULT_USER",
+              "label": {
+                "en": "RabbitMQ User",
+                "zh": "管理员"
+              },
               "labelEn": "RabbitMQ User",
               "labelZh": "管理员",
               "required": true,
@@ -27026,6 +27844,10 @@
             {
               "default": "rabbitmq",
               "envKey": "RABBITMQ_DEFAULT_PASS",
+              "label": {
+                "en": "RabbitMQ User Password",
+                "zh": "管理员密码"
+              },
               "labelEn": "RabbitMQ User Password",
               "labelZh": "管理员密码",
               "required": true,
@@ -27035,6 +27857,10 @@
               "default": 15672,
               "edit": true,
               "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Dashboard Port",
+                "zh": "Dashboard 端口"
+              },
               "labelEn": "Dashboard Port",
               "labelZh": "Dashboard 端口",
               "required": true,
@@ -27045,6 +27871,10 @@
               "default": 5672,
               "edit": true,
               "envKey": "PANEL_APP_PORT_SERVICE",
+              "label": {
+                "en": "Service Port",
+                "zh": "服务端口"
+              },
               "labelEn": "Service Port",
               "labelZh": "服务端口",
               "required": true,
@@ -27282,7 +28112,7 @@
       "icon": "data:image/png;base64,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",
       "name": "redis",
       "readMe": "## 产品介绍\n\n**Redis（Remote Dictionary Server）** 是一种开源的内存数据库，通常用作缓存系统或键值存储数据库。\n\n## 主要功能\n\n- **键值存储**：Redis 是一种开源的内存数据库，通常用作缓存系统或键值存储数据库。\n- **内存存储**：Redis 数据存储在内存中，这使得它非常快速，适合高速读写操作。这也意味着Redis适用于缓存大量数据，以提高应用程序的性能。\n- **数据类型支持**：Redis 支持多种数据类型，包括字符串、哈希、列表、集合和有序集合。这使得Redis非常灵活，可以用于各种用例，从简单的键值存储到高级数据结构。\n- **持久性**：Redis 支持不同级别的持久性，可以将数据写入磁盘以进行持久性存储，以防止数据丢失。这使得Redis非常适合用作数据存储。\n- **发布/订阅**：Redis 提供了发布/订阅功能，允许应用程序通过订阅频道来接收实时消息。这在构建实时通信和事件处理系统时非常有用。\n- **事务**：Redis 支持事务，允许多个命令一起执行，可以确保它们要么全部成功，要么全部失败，这有助于维护数据的一致性。\n- **集群支持**：Redis 支持分布式架构，可以将多个Redis节点组合成一个集群，以提高可用性和可伸缩性。\n- **Lua 脚本**：Redis 允许使用Lua脚本执行自定义操作，这使得它可以用于复杂的数据处理任务。\n- **多语言客户端**：Redis 客户端库支持多种编程语言，使得开发人员可以轻松地与Redis进行交互。\n- **社区支持**：Redis 拥有庞大的社区，有丰富的文档、示例和支持资源，使其成为一个广泛使用的数据库解决方案。\n",
-      "lastModified": 1775730550,
+      "lastModified": 1796873989,
       "additionalProperties": {
         "name": "redis",
         "type": "website",
@@ -27313,7 +28143,7 @@
       },
       "versions": [
         {
-          "name": "8.6.2",
+          "name": "8.12.2-alpine",
           "lastModified": 1775647794,
           "appForm": [
             {
@@ -27346,7 +28176,7 @@
           "downloadCallBackUrl": ""
         },
         {
-          "name": "7.4.8",
+          "name": "7.4.12-alpine",
           "lastModified": 1775647794,
           "appForm": [
             {
@@ -27379,7 +28209,40 @@
           "downloadCallBackUrl": ""
         },
         {
-          "name": "7.4.1",
+          "name": "6.2.24-alpine",
+          "lastModified": 1775647794,
+          "appForm": [
+            {
+              "default": "redis",
+              "envKey": "PANEL_REDIS_ROOT_PASSWORD",
+              "label": {
+                "en": "Database Password",
+                "zh": "数据库密码"
+              },
+              "labelEn": "Database Password",
+              "labelZh": "数据库密码",
+              "random": true,
+              "required": false,
+              "type": "password"
+            },
+            {
+              "default": 6379,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Port",
+                "zh": "端口"
+              },
+              "labelEn": "Port",
+              "labelZh": "端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
+        {
+          "name": "6-alpine",
           "lastModified": 1775730550,
           "appForm": [
             {
@@ -27405,7 +28268,7 @@
           "downloadCallBackUrl": ""
         },
         {
-          "name": "6.2.21",
+          "name": "7-alpine",
           "lastModified": 1775647794,
           "appForm": [
             {
@@ -27438,22 +28301,29 @@
           "downloadCallBackUrl": ""
         },
         {
-          "name": "6.2.16",
-          "lastModified": 1775730550,
+          "name": "8-alpine",
+          "lastModified": 1775647794,
           "appForm": [
             {
               "default": "redis",
               "envKey": "PANEL_REDIS_ROOT_PASSWORD",
-              "labelEn": "Password",
-              "labelZh": "密码",
+              "label": {
+                "en": "Database Password",
+                "zh": "数据库密码"
+              },
+              "labelEn": "Database Password",
+              "labelZh": "数据库密码",
               "random": true,
               "required": false,
-              "rule": "paramComplexity",
               "type": "password"
             },
             {
               "default": 6379,
               "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Port",
+                "zh": "端口"
+              },
               "labelEn": "Port",
               "labelZh": "端口",
               "required": true,
@@ -28083,7 +28953,7 @@
       "icon": "data:image/png;base64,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",
       "name": "rocketmq",
       "readMe": "## 产品介绍\n\n**Apache RocketMQ** 是一个分布式消息和流媒体平台，具有低延迟、高性能和可靠性、万亿级容量和灵活的可扩展性。\n\n## 主要功能\n\n- 消息传递模式包括发布/订阅、请求/回复和流式传输\n- 金融级交易消息\n- 基于 DLedger Controller 的内置容错和高可用性配置选项\n- 内置消息追踪能力，也支持 opentracing\n- 多功能大数据和流媒体生态系统集成\n- 按时间或偏移量追溯消息\n- 同一队列中可靠的 FIFO 和严格有序的消息传递\n- 高效的拉推消费模式\n- 单队列百万级消息累积能力\n- 多种消息传递协议，例如 gRPC、MQTT、JMS 和 OpenMessaging\n- 灵活的分布式横向扩展部署架构\n- 闪电般快速的批量消息交换系统\n- SQL、Tag等多种消息过滤机制\n- 用于隔离测试和云隔离集群的 Docker 镜像\n- 用于配置、指标和监控的功能丰富的管理仪表板\n- 认证与授权\n- 免费的开源连接器，适用于源和接收器\n- 轻量级实时计算\n",
-      "lastModified": 1775730550,
+      "lastModified": 1796874700,
       "additionalProperties": {
         "name": "rocketmq",
         "type": "website",
@@ -28113,6 +28983,111 @@
         "batchInstallSupport": false
       },
       "versions": [
+        {
+          "name": "5.5.0",
+          "lastModified": 1775647794,
+          "appForm": [
+            {
+              "default": 9876,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_NAMESERVER",
+              "label": {
+                "en": "NameServer Port",
+                "zh": "NameServer 端口"
+              },
+              "labelEn": "NameServer Port",
+              "labelZh": "NameServer 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 10911,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_LISTEN",
+              "label": {
+                "en": "Broker ListenPort",
+                "zh": "Broker 监听端口"
+              },
+              "labelEn": "Broker ListenPort",
+              "labelZh": "Broker 监听端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 10909,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_FASTLISTEN",
+              "label": {
+                "en": "Broker FastListenPort",
+                "zh": "Broker 快速监听端口"
+              },
+              "labelEn": "Broker FastListenPort",
+              "labelZh": "Broker 快速监听端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 10912,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HALISTEN",
+              "label": {
+                "en": "Broker HaListenPort",
+                "zh": "Broker HA 监听端口"
+              },
+              "labelEn": "Broker HaListenPort",
+              "labelZh": "Broker HA 监听端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 8080,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_REMOTINGLISTEN",
+              "label": {
+                "en": "Proxy RemotingListenPort",
+                "zh": "Proxy 远程监听端口"
+              },
+              "labelEn": "Proxy RemotingListenPort",
+              "labelZh": "Proxy 远程监听端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 8081,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_GRPCSERVER",
+              "label": {
+                "en": "Proxy GrpcServerPort",
+                "zh": "Proxy grpc 端口"
+              },
+              "labelEn": "Proxy GrpcServerPort",
+              "labelZh": "Proxy grpc 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            },
+            {
+              "default": 8088,
+              "edit": true,
+              "envKey": "PANEL_APP_PORT_HTTP",
+              "label": {
+                "en": "Dashboard Port",
+                "zh": "Dashboard 端口"
+              },
+              "labelEn": "Dashboard Port",
+              "labelZh": "Dashboard 端口",
+              "required": true,
+              "rule": "paramPort",
+              "type": "number"
+            }
+          ],
+          "downloadCallBackUrl": ""
+        },
         {
           "name": "5.4.0",
           "lastModified": 1775647794,
