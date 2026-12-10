@@ -27,7 +27,7 @@ IMAGE_TAG="${IMAGE_TAG:-1.31.9.1-alpine}"
 APK_MIRROR="${APK_MIRROR:-dl-cdn.alpinelinux.org}"
 NGX_BROTLI_REPO="${NGX_BROTLI_REPO:-https://github.com/google/ngx_brotli.git}"
 DEPS_SOURCE="${DEPS_SOURCE:-github}"
-MIN_DISK_GB="${MIN_DISK_GB:-15}"
+MIN_DISK_GB="${MIN_DISK_GB:-10}"
 
 # 源码版本：download_deps.sh 预下载与 Dockerfile 编译共用同一组取值，
 # 只在这里定义一次，避免两处默认值漂移导致「下载的版本 ≠ 编译的版本」。
