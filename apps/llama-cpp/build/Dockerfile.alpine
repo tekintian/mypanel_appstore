@@ -1,0 +1,86 @@
+ARG ALPINE_VERSION=3.20
+ARG LLAMA_REPO=https://github.com/tekintian/llama.cpp.git
+ARG LLAMA_REF=master
+ARG LLAMA_BUILD_NUMBER
+ARG BUILD_DATE
+ARG IMAGE_URL=https://ai.tekin.cn/
+ARG IMAGE_DOC=https://github.com/tekintian/llama.cpp
+
+FROM alpine:${ALPINE_VERSION} AS builder
+ARG ALPINE_VERSION
+ARG LLAMA_REPO
+ARG LLAMA_REF
+ARG LLAMA_BUILD_NUMBER
+
+RUN apk add --no-cache \
+        build-base cmake git ninja pkgconf \
+        linux-headers
+
+WORKDIR /src
+
+COPY . .
+# RUN git clone --depth 1 --branch "${LLAMA_REF}" "${LLAMA_REPO}" . 2>/dev/null || \
+#     ( git clone --depth 1 "${LLAMA_REPO}" . && \
+#       git fetch --depth 1 origin "${LLAMA_REF}" && git checkout FETCH_HEAD )
+
+# 版本信息：浅克隆下 git describe 可能拿不到 tag，用 build number / 环境变量兜底
+RUN if [ -n "${LLAMA_BUILD_NUMBER}" ]; then \
+        echo "b${LLAMA_BUILD_NUMBER}" > /llama_version; \
+    else \
+        (git describe --tags --always --dirty 2>/dev/null || echo "${LLAMA_REF}") > /llama_version; \
+    fi
+
+RUN cmake -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DGGML_NATIVE=OFF \
+        -DGGML_CPU_ALL_VARIANTS=OFF \
+        -DBUILD_SHARED_LIBS=OFF \
+        -DGGML_BLAS=OFF \
+        -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON \
+        -DGGML_SSE3=ON -DGGML_SSE4_1=ON -DGGML_SSE4_2=ON \
+        -DGGML_AVX512=OFF -DGGML_AVX_VNNI=OFF -DGGML_AMX=OFF \
+        -DLLAMA_BUILD_COMMON=ON \
+        -DLLAMA_BUILD_TOOLS=ON \
+        -DLLAMA_BUILD_SERVER=ON \
+        -DLLAMA_BUILD_APP=OFF \
+        -DLLAMA_BUILD_EXAMPLES=OFF \
+        -DLLAMA_BUILD_TESTS=OFF \
+        -DCMAKE_CXX_FLAGS="-Os -ffunction-sections -fdata-sections" \
+        -DCMAKE_C_FLAGS="-Os -ffunction-sections -fdata-sections" \
+        -DCMAKE_EXE_LINKER_FLAGS="-Wl,--gc-sections" \
+    && cmake --build build -t llama-server -j "$(nproc)" \
+    && test -x build/bin/llama-server
+
+# ==================== 阶段 2：运行镜像 ====================
+FROM alpine:${ALPINE_VERSION}
+
+ARG ALPINE_VERSION
+ARG LLAMA_VERSION
+ARG BUILD_DATE
+ARG IMAGE_URL
+ARG IMAGE_DOC
+
+RUN apk add --no-cache libstdc++ libgomp
+COPY --from=builder /src/build/bin/llama-server /usr/local/bin/llama-server
+COPY --from=builder /llama_version /etc/llama_version
+COPY start.sh /usr/local/bin/start.sh
+RUN chmod +x /usr/local/bin/start.sh
+
+LABEL maintainer="TekinTian <tekintian@gmail.com>" \
+      name="alpine-llama-server" \
+      version="${LLAMA_VERSION}" \
+      org.opencontainers.image.created="${BUILD_DATE}" \
+      org.opencontainers.image.authors="TekinTian <tekintian@gmail.com>" \
+      org.opencontainers.image.source="https://github.com/tekintian/llama.cpp" \
+      org.opencontainers.image.url="${IMAGE_URL}" \
+      org.opencontainers.image.documentation="${IMAGE_DOC}" \
+      org.opencontainers.image.title="alpine-llama-server:${LLAMA_VERSION} (llama.cpp server on Alpine ${ALPINE_VERSION})" \
+      org.opencontainers.image.description="llama.cpp llama-server 运行环境，基于 Alpine ${ALPINE_VERSION}，启用 ggml-cpu 多线程内核（OpenMP），面向通用 x86_64 服务器（禁用 GGML_NATIVE，不依赖 OpenBLAS）。轻量级、可移植的本地大模型推理容器。构建时间 ${BUILD_DATE}。" \
+      org.opencontainers.image.licenses="MIT" \
+      org.opencontainers.image.version="${LLAMA_VERSION}" \
+      org.opencontainers.image.vendor="tekintian" \
+      org.opencontainers.image.base.name="alpine:${ALPINE_VERSION}" \
+      org.opencontainers.image.keywords="llama,llama.cpp,llm,gguf,alpine,推理,大模型,本地部署,cpu,轻量级,Docker"
+
+EXPOSE 8080
+ENTRYPOINT ["start.sh"]

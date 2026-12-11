@@ -1,0 +1,73 @@
+ARG DEBIAN_VERSION=12
+ARG LLAMA_REPO=https://github.com/tekintian/llama.cpp.git
+ARG LLAMA_REF=master
+ARG LLAMA_VERSION
+ARG BUILD_DATE
+ARG IMAGE_URL=https://ai.tekin.cn/
+ARG IMAGE_DOC=https://github.com/tekintian/llama.cpp
+
+FROM debian:${DEBIAN_VERSION}-slim AS builder
+ARG LLAMA_VERSION
+ARG LLAMA_REPO
+ARG LLAMA_REF
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        build-essential cmake git pkg-config ninja-build \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /src
+COPY . .
+RUN if [ -n "${LLAMA_VERSION}" ]; then \
+        echo "${LLAMA_VERSION}" > /llama_version; \
+    else \
+        (git describe --tags --always --dirty 2>/dev/null || echo "${LLAMA_REF}") > /llama_version; \
+    fi
+RUN cmake -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DGGML_NATIVE=OFF \
+        -DGGML_CPU_ALL_VARIANTS=OFF \
+        -DBUILD_SHARED_LIBS=OFF \
+        -DGGML_BLAS=OFF \
+        -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON \
+        -DGGML_SSE3=ON -DGGML_SSE4_1=ON -DGGML_SSE4_2=ON \
+        -DGGML_AVX512=OFF -DGGML_AVX_VNNI=OFF -DGGML_AMX=OFF \
+        -DLLAMA_BUILD_COMMON=ON \
+        -DLLAMA_BUILD_TOOLS=ON \
+        -DLLAMA_BUILD_SERVER=ON \
+        -DLLAMA_BUILD_APP=OFF \
+        -DLLAMA_BUILD_EXAMPLES=OFF \
+        -DLLAMA_BUILD_TESTS=OFF \
+    && cmake --build build -t llama-server -j "$(nproc)" \
+    && test -x build/bin/llama-server
+
+FROM debian:${DEBIAN_VERSION}-slim
+
+ARG DEBIAN_VERSION
+ARG LLAMA_VERSION
+ARG BUILD_DATE
+ARG IMAGE_URL
+ARG IMAGE_DOC
+
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+COPY --from=builder /src/build/bin/llama-server /usr/local/bin/llama-server
+COPY --from=builder /llama_version /etc/llama_version
+COPY start.sh /usr/local/bin/start.sh
+RUN chmod +x /usr/local/bin/start.sh
+
+LABEL maintainer="TekinTian <tekintian@gmail.com>" \
+      name="llama-cpp" \
+      version="${LLAMA_VERSION}" \
+      org.opencontainers.image.created="${BUILD_DATE}" \
+      org.opencontainers.image.authors="TekinTian <tekintian@gmail.com>" \
+      org.opencontainers.image.source="https://github.com/tekintian/llama.cpp" \
+      org.opencontainers.image.url="${IMAGE_URL}" \
+      org.opencontainers.image.documentation="${IMAGE_DOC}" \
+      org.opencontainers.image.title="debian-llama-server:${LLAMA_VERSION} (llama.cpp server on Debian ${DEBIAN_VERSION}-slim)" \
+      org.opencontainers.image.description="llama.cpp llama-server 运行环境，基于 Debian ${DEBIAN_VERSION}-slim，启用 ggml-cpu 多线程内核（OpenMP），面向通用 x86_64 服务器（禁用 GGML_NATIVE，不依赖 OpenBLAS）。轻量、易部署的本地大模型推理容器。构建时间 ${BUILD_DATE}。" \
+      org.opencontainers.image.licenses="MIT" \
+      org.opencontainers.image.version="${LLAMA_VERSION}" \
+      org.opencontainers.image.vendor="tekintian" \
+      org.opencontainers.image.base.name="debian:${DEBIAN_VERSION}-slim" \
+      org.opencontainers.image.keywords="llama,llama.cpp,llm,gguf,debian,推理,大模型,本地部署,cpu,轻量级,Docker"
+
+EXPOSE 8080
+ENTRYPOINT ["start.sh"]

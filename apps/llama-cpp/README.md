@@ -5,7 +5,7 @@
 https://github.com/tekintian/llama.cpp
 
 如:
-https://github.com/tekintian/llama.cpp/releases/download/v1.5.9/llama-cpp_static_v159.82380db.-Centos7-x86_64.zip
+
 
 然后只需要解压 llama-server 文件到你的宿主机,然后在管理面板里面指定路径即可
 

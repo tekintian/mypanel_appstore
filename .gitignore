@@ -1,6 +1,7 @@
 # OSX
 .DS_Store
 dockerlogin
+.dockerenv
 
 # IntelliJ
 .idea
