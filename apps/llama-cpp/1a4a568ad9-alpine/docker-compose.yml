@@ -1,6 +1,6 @@
 services:
   ollama:
-    image: ghcr.io/tekintian/llama-cpp:b10941-2247-g16c386257-server-alpine
+    image: ghcr.io/tekintian/llama-cpp:1a4a568ad9-server-alpine
     container_name: ${CONTAINER_NAME}
     restart: unless-stopped
     ports:
