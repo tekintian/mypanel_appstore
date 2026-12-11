@@ -189,6 +189,30 @@ docker login registry.cn-hangzhou.aliyuncs.com
 
 `COPY` 的路径相对**构建上下文**而非宿主机绝对路径，所以脚本会把源码放进一个临时目录（本地模式硬链接/复制，远程模式浅克隆），再补上 `Dockerfile` 与 `start.sh`，用普通上下文 + `COPY . .` 的方式构建。临时目录在脚本退出时自动清理。
 
+## 推送格式与阿里云控制台
+
+Docker 29 起默认启用 containerd 镜像存储（`docker info` 里 `driver-type: io.containerd.snapshotter.v1`），构建与推送产物是 **OCI 媒体类型**（`application/vnd.oci.image.manifest.v1+json` / `application/vnd.oci.image.layer.v1.tar+gzip`）。阿里云容器镜像服务的控制台只解析 **Docker schema2**，因此 OCI 镜像在控制台会显示镜像大小为 `-`、层信息空白——镜像本身并未损坏，`docker pull` 和运行都正常，只是控制台不识别该格式。
+
+脚本的处理方式：
+
+- 检测到 `docker buildx` 可用时，改用 `docker buildx build --output type=image,push=true,oci-mediatypes=false` 一次构建并直推，强制产出 `application/vnd.docker.distribution.manifest.v2+json`，三个仓库统一为 Docker schema2，阿里云控制台可正常显示大小与层信息
+- 同时附加 `--provenance=false --sbom=false`，避免生成带 `unknown/unknown` 平台的 attestation 清单
+- 没有 buildx 的旧引擎（如 20.10.12）走 `docker build` + `docker tag` + `docker push`；旧引擎使用 overlay2 存储，推送产出的本就是 Docker schema2，阿里云可直接识别
+- buildx 推送失败时自动回退到旧引擎路径，并逐个仓库报告失败项
+
+已经以 OCI 格式推送过的旧 tag 需要重新推送一次才会在阿里云控制台恢复显示，例如：
+
+```bash
+PUSH_TARGETS=aliyun ./build.sh Dockerfile.debian
+```
+
+推送后可用下面的命令确认媒体类型是 Docker schema2：
+
+```bash
+docker manifest inspect registry.cn-hangzhou.aliyuncs.com/tekintian/ai:llama-cpp-server-alpine | head -n 3
+# 期望: "mediaType": "application/vnd.docker.distribution.manifest.v2+json"
+```
+
 ## CPU 后端说明
 
 镜像以 `-DGGML_BLAS=OFF` 构建，使用 ggml-cpu 自带的 OpenMP 多线程内核，与官方预编译版一致，不依赖 OpenBLAS。

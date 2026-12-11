@@ -148,28 +148,10 @@ if docker build --help 2>/dev/null | grep -q -- '--sbom'; then
   BUILD_FLAGS+=(--sbom=false)
 fi
 
-TAG_ARGS=()
+LOCAL_TAG_ARGS=()
 for tag in "${TAGS[@]}"; do
-  TAG_ARGS+=(-t "${IMAGE}:${tag}")
+  LOCAL_TAG_ARGS+=(-t "${IMAGE}:${tag}")
 done
-
-docker build ${BUILD_FLAGS[@]+"${BUILD_FLAGS[@]}"} \
-  -f "${CTX_DIR}/Dockerfile.build" \
-  ${TAG_ARGS[@]+"${TAG_ARGS[@]}"} \
-  --build-arg BUILD_DATE="${BUILD_DATE}" \
-  --build-arg LLAMA_VERSION="${LLAMA_VERSION}" \
-  --build-arg LLAMA_REPO="${LLAMA_REPO}" \
-  --build-arg LLAMA_REF="${LLAMA_REF}" \
-  "${CTX_DIR}"
-
-if [ -z "${PUSH_TARGETS}" ]; then
-  echo ""
-  echo "构建完成（未配置推送目标）:"
-  for tag in "${TAGS[@]}"; do
-    echo "  ${IMAGE}:${tag}"
-  done
-  exit 0
-fi
 
 # 阿里云同一命名空间下放多个应用，tag 需带 llama-cpp- 前缀
 aliyun_tag() {
@@ -180,38 +162,142 @@ aliyun_tag() {
   esac
 }
 
+has_target() {
+  case " ${PUSH_TARGETS} " in
+    *" $1 "*) return 0 ;;
+    *)        return 1 ;;
+  esac
+}
+
 PUSH_FAILED=()
-PUSHED=()
-push_tag() {
-  local tag="$1" src="${IMAGE}:${1}" dst target seen
-  for target in ${PUSH_TARGETS}; do
-    case "${target}" in
-      dockerhub) dst="${IMAGE}:${tag}" ;;
-      ghcr)      dst="ghcr.io/${IMAGE}:${tag}" ;;
-      aliyun)    dst="${ALIYUN_REGISTRY}/${ALIYUN_NAMESPACE}/${ALIYUN_REPO}:$(aliyun_tag "${tag}")" ;;
-      *)
-        echo "未知推送目标: ${target}" >&2
-        PUSH_FAILED+=("${target}")
-        continue
-        ;;
-    esac
-    # server 与 server-alpine 在阿里云映射到同一 tag，已推过的不重复推送
-    for seen in ${PUSHED[@]+"${PUSHED[@]}"}; do
-      if [ "${seen}" = "${dst}" ]; then
-        continue 2
+for target in ${PUSH_TARGETS}; do
+  case "${target}" in
+    dockerhub|ghcr|aliyun) ;;
+    *) echo "未知推送目标: ${target}" >&2; PUSH_FAILED+=("${target}") ;;
+  esac
+done
+
+# 各仓库目标名，去重后作为推送 tag 列表
+PUSH_NAMES=()
+add_push_name() {
+  local n="$1" seen
+  for seen in ${PUSH_NAMES[@]+"${PUSH_NAMES[@]}"}; do
+    if [ "${seen}" = "${n}" ]; then
+      return 0
+    fi
+  done
+  PUSH_NAMES+=("${n}")
+}
+for tag in "${TAGS[@]}"; do
+  has_target dockerhub && add_push_name "${IMAGE}:${tag}"
+  has_target ghcr      && add_push_name "ghcr.io/${IMAGE}:${tag}"
+  has_target aliyun    && add_push_name "${ALIYUN_REGISTRY}/${ALIYUN_NAMESPACE}/${ALIYUN_REPO}:$(aliyun_tag "${tag}")"
+done
+
+BUILD_ARGS=(
+  --build-arg BUILD_DATE="${BUILD_DATE}"
+  --build-arg LLAMA_VERSION="${LLAMA_VERSION}"
+  --build-arg LLAMA_REPO="${LLAMA_REPO}"
+  --build-arg LLAMA_REF="${LLAMA_REF}"
+)
+
+build_local() {
+  docker build ${BUILD_FLAGS[@]+"${BUILD_FLAGS[@]}"} \
+    -f "${CTX_DIR}/Dockerfile.build" \
+    ${LOCAL_TAG_ARGS[@]+"${LOCAL_TAG_ARGS[@]}"} \
+    ${BUILD_ARGS[@]+"${BUILD_ARGS[@]}"} \
+    "${CTX_DIR}"
+}
+
+# 旧引擎（无 buildx）或 buildx 推送失败时的兜底路径：
+# 先本地构建，再 docker tag + docker push。
+# 旧引擎使用 overlay2 存储，推送产出的本就是 Docker schema2，阿里云可正常识别。
+push_legacy() {
+  local tag target src dst seen
+  local -a done_names=()
+  for tag in "${TAGS[@]}"; do
+    src="${IMAGE}:${tag}"
+    for target in ${PUSH_TARGETS}; do
+      case "${target}" in
+        dockerhub) dst="${IMAGE}:${tag}" ;;
+        ghcr)      dst="ghcr.io/${IMAGE}:${tag}" ;;
+        aliyun)    dst="${ALIYUN_REGISTRY}/${ALIYUN_NAMESPACE}/${ALIYUN_REPO}:$(aliyun_tag "${tag}")" ;;
+        *)         continue ;;
+      esac
+      for seen in ${done_names[@]+"${done_names[@]}"}; do
+        if [ "${seen}" = "${dst}" ]; then
+          continue 2
+        fi
+      done
+      done_names+=("${dst}")
+      echo "==> [${target}] ${dst}"
+      if [ "${dst}" = "${src}" ]; then
+        docker push "${dst}" || PUSH_FAILED+=("${dst}")
+      elif ! docker tag "${src}" "${dst}" || ! docker push "${dst}"; then
+        PUSH_FAILED+=("${dst}")
       fi
     done
-    PUSHED+=("${dst}")
-    echo "==> [${target}] ${dst}"
-    if ! docker tag "${src}" "${dst}" || ! docker push "${dst}"; then
-      PUSH_FAILED+=("${dst}")
-    fi
   done
 }
 
-for tag in "${TAGS[@]}"; do
-  push_tag "${tag}"
-done
+PUSHED_OK=0
+
+# 现代引擎（有 buildx）直接用 buildx 构建并推送，并强制 oci-mediatypes=false：
+# Docker 29 起默认启用 containerd 镜像存储，构建/推送产物是 OCI 媒体类型，
+# 阿里云容器镜像服务的控制台只解析 Docker schema2，OCI 会显示大小为“-”、层信息空白。
+if [ -n "${PUSH_TARGETS}" ] && [ ${#PUSH_NAMES[@]} -gt 0 ] && docker buildx version >/dev/null 2>&1; then
+  BX_FLAGS=()
+  if docker buildx build --help 2>/dev/null | grep -q -- '--provenance'; then
+    BX_FLAGS+=(--provenance=false)
+  fi
+  if docker buildx build --help 2>/dev/null | grep -q -- '--sbom'; then
+    BX_FLAGS+=(--sbom=false)
+  fi
+  NAME_ARGS=()
+  for name in "${PUSH_NAMES[@]}"; do
+    NAME_ARGS+=(-t "${name}")
+  done
+  echo "==> 使用 buildx 构建并直推（Docker schema2 媒体类型，兼容阿里云控制台）"
+  if docker buildx build ${BX_FLAGS[@]+"${BX_FLAGS[@]}"} \
+      -f "${CTX_DIR}/Dockerfile.build" \
+      ${NAME_ARGS[@]} \
+      ${BUILD_ARGS[@]+"${BUILD_ARGS[@]}"} \
+      --output type=image,push=true,oci-mediatypes=false \
+      "${CTX_DIR}"; then
+    PUSHED_OK=1
+    # buildx（docker 驱动）已把镜像加载进本地存储，补上简短本地 tag
+    LOCAL_MISSING=0
+    for tag in "${TAGS[@]}"; do
+      local_name="${IMAGE}:${tag}"
+      if [ "${local_name}" = "${PUSH_NAMES[0]}" ]; then
+        continue
+      fi
+      if ! docker tag "${PUSH_NAMES[0]}" "${local_name}" >/dev/null 2>&1; then
+        LOCAL_MISSING=1
+        break
+      fi
+    done
+    if [ "${LOCAL_MISSING}" = "1" ]; then
+      echo "buildx 产物未加载到本地镜像库，补充一次本地构建以生成本地 tag" >&2
+      build_local || exit 1
+    fi
+  else
+    echo "buildx 推送失败，回退为 docker build + docker push" >&2
+  fi
+fi
+
+if [ "${PUSHED_OK}" != "1" ]; then
+  build_local || exit 1
+  if [ -z "${PUSH_TARGETS}" ]; then
+    echo ""
+    echo "构建完成（未配置推送目标）:"
+    for tag in "${TAGS[@]}"; do
+      echo "  ${IMAGE}:${tag}"
+    done
+    exit 0
+  fi
+  push_legacy
+fi
 
 if [ ${#PUSH_FAILED[@]} -gt 0 ]; then
   echo "" >&2
@@ -223,19 +309,8 @@ fi
 echo ""
 echo "构建并推送完成:"
 for tag in "${TAGS[@]}"; do
-  echo "  docker.io/${IMAGE}:${tag}"
+  echo "  本地: ${IMAGE}:${tag}"
 done
-for tag in "${TAGS[@]}"; do
-  echo "  ghcr.io/${IMAGE}:${tag}"
-done
-ALI_SEEN=()
-for tag in "${TAGS[@]}"; do
-  ali="$(aliyun_tag "${tag}")"
-  for seen in ${ALI_SEEN[@]+"${ALI_SEEN[@]}"}; do
-    if [ "${seen}" = "${ali}" ]; then
-      continue 2
-    fi
-  done
-  ALI_SEEN+=("${ali}")
-  echo "  ${ALIYUN_REGISTRY}/${ALIYUN_NAMESPACE}/${ALIYUN_REPO}:${ali}"
+for name in "${PUSH_NAMES[@]}"; do
+  echo "  远端: ${name}"
 done

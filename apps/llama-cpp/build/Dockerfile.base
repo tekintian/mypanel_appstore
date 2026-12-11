@@ -1,0 +1,52 @@
+ARG ALPINE_VERSION=3.20
+ARG LLAMA_REPO=https://github.com/tekintian/llama.cpp.git
+ARG LLAMA_REF=master
+ARG LLAMA_BUILD_NUMBER
+ARG BUILD_DATE
+ARG IMAGE_URL=https://ai.tekin.cn/
+ARG IMAGE_DOC=https://github.com/tekintian/llama.cpp
+
+FROM tekintian/alpine:${ALPINE_VERSION} AS builder
+ARG ALPINE_VERSION
+ARG LLAMA_REPO
+ARG LLAMA_REF
+ARG LLAMA_BUILD_NUMBER
+
+RUN apk add --no-cache \
+        build-base cmake git ninja pkgconf \
+        linux-headers
+
+WORKDIR /src
+
+COPY . .
+# RUN git clone --depth 1 --branch "${LLAMA_REF}" "${LLAMA_REPO}" . 2>/dev/null || \
+#     ( git clone --depth 1 "${LLAMA_REPO}" . && \
+#       git fetch --depth 1 origin "${LLAMA_REF}" && git checkout FETCH_HEAD )
+
+# 版本信息：浅克隆下 git describe 可能拿不到 tag，用 build number / 环境变量兜底
+RUN if [ -n "${LLAMA_BUILD_NUMBER}" ]; then \
+        echo "b${LLAMA_BUILD_NUMBER}" > /llama_version; \
+    else \
+        (git describe --tags --always --dirty 2>/dev/null || echo "${LLAMA_REF}") > /llama_version; \
+    fi
+
+RUN cmake -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DGGML_NATIVE=OFF \
+        -DGGML_CPU_ALL_VARIANTS=OFF \
+        -DBUILD_SHARED_LIBS=OFF \
+        -DGGML_BLAS=OFF \
+        -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON \
+        -DGGML_SSE3=ON -DGGML_SSE4_1=ON -DGGML_SSE4_2=ON \
+        -DGGML_AVX512=OFF -DGGML_AVX_VNNI=OFF -DGGML_AMX=OFF \
+        -DLLAMA_BUILD_COMMON=ON \
+        -DLLAMA_BUILD_TOOLS=ON \
+        -DLLAMA_BUILD_SERVER=ON \
+        -DLLAMA_BUILD_APP=OFF \
+        -DLLAMA_BUILD_EXAMPLES=OFF \
+        -DLLAMA_BUILD_TESTS=OFF \
+        -DCMAKE_CXX_FLAGS="-Os -ffunction-sections -fdata-sections" \
+        -DCMAKE_C_FLAGS="-Os -ffunction-sections -fdata-sections" \
+        -DCMAKE_EXE_LINKER_FLAGS="-Wl,--gc-sections" \
+    && cmake --build build -t llama-server -j "$(nproc)" \
+    && test -x build/bin/llama-server
